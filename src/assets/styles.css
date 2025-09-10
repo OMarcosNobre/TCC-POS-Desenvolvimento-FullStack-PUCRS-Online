@@ -1,0 +1,701 @@
+/* ==========================================================================
+   VARIÁVEIS GLOBAIS
+   ========================================================================== */
+:root {
+  /* Cores principais */
+  /* --color-sus-default: #d85b26;
+  --color-sus-light: #fafafa;
+  --color-sus-dark: #e06d00;
+  --color-sus-hover: #ffe9d7;
+  --background-dark: #fdeedf;
+  --color-sus-medium: #fdeedf; */
+
+    /* Cores principais */
+  --color-sus-default: #265bd8;
+  --color-sus-light: #e5efff;
+  --color-sus-dark: #002de0;
+  --color-sus-hover: #d7daff;
+  --background-dark: #dfe4fd;
+  --color-sus-medium: #d7daff;
+  --color-sus-submenu: #f1f9ff;
+  --color-sus-black:#0b0b0b;
+  --color-sus-black:#0b0b0b;
+
+  
+  /* Cores de interação */
+  --interactive: var(--color-sus-default);
+  --interactive-lighten: var(--color-sus-light);
+  --interactive-darken: var(--color-sus-dark);
+  --interactive-light: var(--color-sus-default);
+  --interactive-dark: var(--color-sus-dark);
+
+  /* Focus */
+  --focus: rgba(255, 122, 0, 0.2);
+
+  /* Cores de fundo */
+  --bg-pure-white: #ffffff;
+
+  /* Cores de borda */
+  --border-default: #e0e0e0;
+  --border-dark: #d9d9d9;
+
+  /* Tamanhos */
+  --avatar-size: 40px;
+  --header-height: 128px;
+  --sub-header-mg-top: 128px;
+  --sub-header-mg-top-mobile: 112px;
+}
+
+/* ==========================================================================
+   BOTÕES PERSONALIZADOS
+   ========================================================================== */
+.br-button {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  /* Adiciona transição suave */
+
+  /* Estilo padrão */
+  &.primary,
+  &[type="submit"] {
+    background-color: var(--color-sus-default) !important;
+    border-color: var(--color-sus-default) !important;
+
+    /* Estilo hover */
+    &:hover {
+      background-color: var(--color-sus-light) !important;
+      border-color: var(--color-sus-light) !important;
+    }
+
+    /* Estilo quando pressionado */
+    &:active {
+      background-color: var(--color-sus-dark) !important;
+      border-color: var(--color-sus-dark) !important;
+    }
+  }
+}
+
+/* ==========================================================================
+   LAYOUT PRINCIPAL
+   ========================================================================== */
+.template-base {
+  position: relative;
+}
+
+/* Barra lateral */
+.navbar-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  background-color: var(--bg-pure-white);
+}
+
+/* Conteúdo principal */
+.col-md-9 {
+  flex: 1;
+  min-width: 0;
+  /* Evita overflow horizontal */
+}
+
+.main-content {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Sub-header */
+.sub-header {
+  position: fixed;
+  margin-top: var(--sub-header-mg-top);
+  width: 100%;
+  background-color: var(--bg-pure-white);
+  padding-top: 8px;
+  z-index: 99;
+}
+
+/* .vh-100 {
+  height: calc(70vh - var(--header-height)) !important;
+} */
+
+/* ==========================================================================
+   COMPONENTE MENU
+   ========================================================================== */
+
+.submenu .menu-item {
+    padding-left: var(--spacing-scale-5x);
+}
+
+.br-menu {
+  /* Itens do menu */
+  .menu-item {
+    text-decoration: auto;
+    color: var(--color-sus-black); 
+    position: relative;
+    cursor: pointer;
+    border: 1px solid var(--border-default);
+    border-bottom: 1px solid var(--border-default);
+    box-shadow: 0 1px 0 0 var(--border-default);
+
+    /* Estado ativo */
+    &:not(:disabled).router-link-active,
+    &:not(:disabled).router-link-exact-active,
+    &.is-open {
+      background-color: var(--color-sus-default);
+      color: white;
+    }
+
+    &.is-open:hover {
+      background-color: var(--color-sus-dark);
+    }
+
+    &:not(:disabled).router-link-active:hover,
+    &:not(:disabled).router-link-exact-active:hover {
+      background-color: var(--color-sus-dark);
+    }
+  }
+
+  /* Submenus */
+  .submenu {
+    display: none;
+    padding-left: 15px;
+    background-color: var(--color-sus-submenu);
+  }
+
+  .menu-body .menu-folder > .menu-item + ul {
+    background-color: var(--color-sus-submenu);
+  }
+}
+
+/* Ícones de seta */
+.arrow-icon {
+  margin-left: 8px;
+  font-size: 1em;
+  transition: transform 0.3s ease;
+
+  .menu-item.router-link-active &,
+  .menu-item.router-link-exact-active & {
+    transform: rotate(180deg);
+  }
+}
+
+/* ==========================================================================
+   COMPONENTES PERSONALIZADOS
+   ========================================================================== */
+/* Cards */
+.border-acessivel {
+  border: 1px solid var(--border-dark);
+  box-shadow: 0 3px 3px 0 var(--border-default);
+}
+
+/* Separador */
+.line-separator {
+  border-top: 1px solid #eee;
+  width: 100%;
+  margin: 0px;
+  display: flex;
+}
+
+.header-line-separator {
+  border-top: 2px solid #eee;
+  width: 100%;
+  margin: 20px 0px;
+  padding: 16px 0px;
+  position: absolute;
+  left: 0;
+}
+
+.no-shadow {
+  box-shadow: none !important;
+}
+
+/* Avatar SUS */
+.sus-avatar {
+  display: inline-flex;
+  justify-content: center;
+}
+
+.sus-icone {
+  background-color: var(--color-sus-default);
+  border-radius: 8px;
+  color: #ffffff;
+  aspect-ratio: 1/1;
+  width: var(--avatar-size);
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+}
+
+
+/* Classes de cor */
+.tcolor-orange,
+.laranja {
+  color: var(--color-sus-default);
+}
+
+/* ==========================================================================
+   COMPONENTES DO DESIGN SYSTEM PERSONALIZADOS
+   ========================================================================== */
+/* Botões */
+.br-button {
+  &.primary,
+  &[type="submit"] {
+    background-color: var(--color-sus-default) !important;
+    border-color: var(--color-sus-default) !important;
+
+    &:hover {
+      background-color: var(--color-sus-light) !important;
+    }
+
+    &:active {
+      background-color: var(--color-sus-dark) !important;
+    }
+  }
+
+  /* Botões circulares no header */
+  .header-functions &.circle.small {
+    color: var(--color-sus-default) !important;
+    border-color: var(--color-sus-default) !important;
+  }
+}
+
+/* Listas */
+.br-list {
+  .br-item {
+    color: var(--color-sus-default) !important;
+    border-left: 3px solid transparent !important;
+
+    &:hover {
+      background-color: var(--color-sus-light) !important;
+    }
+  }
+}
+
+.br-footer {
+  background-color: var(--background-dark);
+  border-top: 1px solid var(--border-default);
+  box-shadow: 0 -1px 0 0 var(--border-default);
+}
+
+/* ==========================================================================
+   SEÇÕES ESPECÍFICAS
+   ========================================================================== */
+/* Seção de Cards */
+
+/* Garante que os cards tenham largura uniforme */
+.cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.2rem;
+}
+
+.sus-card-info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  height: 100%;
+}
+
+.card-info-text-block {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  height: 100%
+}
+
+
+/* Fallback para navegadores mais antigos */
+@supports not (display: grid) {
+  .cards-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -0.5rem;
+  }
+
+  .cards-wrapper > .sus-card {
+    margin: 0.5rem;
+    flex: 1 0 calc(25% - 1rem);
+    min-width: 250px;
+  }
+}
+
+/* Ajuste para o último card ocupar espaço adequado */
+
+.sus-card {
+  --card-padding: var(--spacing-scale-2x);
+  --card-height-fixed: 250px;
+  background: var(--background);
+  box-shadow: var(--surface-shadow-sm);
+  color: var(--color);
+  /* margin-bottom: var(--spacing-scale-2x); */
+  max-width: 100%;
+  gap: 24px;
+}
+
+/* Seções com altura mínima */
+section {
+  min-height: 60px;
+
+  &#home-padrao-minimo {
+    min-height: 374px;
+  }
+
+  img {
+    &#home-padrao-minimo,
+    &#home-downloads,
+    &#home-componentes {
+      min-height: 330px;
+    }
+  }
+}
+
+/* ==========================================================================
+   BACKGROUNDS GRADIENTES
+   ========================================================================== */
+.bg-gradient-blue-vivid {
+  background-image: linear-gradient(var(--blue-vivid-5), var(--pure-0));
+}
+
+.bg-gradient-mint-cool {
+  background-image: linear-gradient(
+    to bottom,
+    var(--mint-cool-5),
+    var(--pure-0)
+  );
+}
+
+.bg-gradient-indigo-cool-vivid {
+  background-image: linear-gradient(
+    to bottom,
+    var(--indigo-cool-vivid-5),
+    var(--pure-0)
+  );
+}
+
+.bg-gradient-cyan-vivid {
+  background: linear-gradient(
+    to bottom right,
+    var(--pure-0),
+    var(--cyan-vivid-5),
+    var(--cyan-vivid-20)
+  );
+}
+
+.bg-card-pesquisa {
+  background: linear-gradient(
+    135deg,
+    rgb(148, 226, 240, 0.36),
+    rgb(1, 193, 214, 0.36)
+  );
+}
+
+.message-title {
+font-weight: var(--font-weight-medium);
+}
+
+/* ==========================================================================
+   IMAGEM DE BOAS-VINDAS
+   ========================================================================== */
+.bv-image img {
+  max-height: 400px;
+  height: 100%;
+  object-fit: contain;
+}
+
+.sus-main {
+  display: flex;
+  column-gap: var(--spacing-scale-3x);
+}
+
+.br-menu .menu-item:hover {
+  background-image: none;
+  background-color: var(--color-sus-hover);
+  transition: transform 0.3s ease;
+}
+
+.br-menu .menu-item:not(:disabled):not(:disabled):hover {
+  background-image: none;
+  background-color: none;
+  transition: transform 0.3s ease;
+}
+
+.br-button:not(:disabled):not(:disabled):hover {
+  background-image: none;
+  background-color: var(--color-sus-hover) !important;
+}
+
+a.br-item:not(:disabled):hover {
+  background-image: none;
+  background-color: var(--color-sus-hover) !important;
+}
+
+.br-button.sign-in:not(:disabled):not(:disabled):hover,
+.br-sign-in:not(:disabled):not(:disabled):hover {
+  background-image: none;
+  background-color: var(--color-sus-hover) !important;
+}
+
+.pn-3 {
+  padding-left: 66px !important;
+}
+
+.orange {
+  background-color: var(--color-sus-default) !important;
+}
+
+.w-100 {
+  width: 100% !important;
+}
+
+/* Customização da barra de rolagem para navegadores Webkit */
+::-webkit-scrollbar {
+  width: 8px; /* Largura da barra de rolagem */
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Cor do fundo da trilha */
+    border-radius: 0px 4px 4p 0; /* Bordas arredondadas */
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-sus-default); /* Cor do 'polegar' da barra de rolagem */
+  border-radius: 4px; /* Bordas arredondadas */
+  border: #f1f1f1 1px solid; /* Espaçamento ao redor do 'polegar' */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sus-dark); /* Cor do 'polegar' ao passar o mouse */
+}
+
+/* ==========================================================================
+   MEDIA QUERIES
+   ========================================================================== */
+
+@media (min-width: 1280px) {
+  /* Barra lateral */
+  .navbar-sticky {
+    position: sticky;
+    top: var(--header-height);
+    height: auto;
+    max-height: calc(100vh - var(--header-height) - 160px);
+    overflow-y: auto;
+    background-color: var(--bg-pure-white);
+  }
+
+  .header-menu-trigger {
+    display: none !important;
+  }
+    
+  .body-main {
+    flex: 0 0 75%;
+    max-width: 75%;
+  }
+
+  .sidebar-menu {
+    display: block !important;
+    top: 272px; 
+    background-color: #ffffff;
+  }
+
+  .br-list-a {
+    box-shadow: none;
+    display: flex;
+    margin-right: var(--spacing-scale-2x);
+    position: static;
+    color: var(--color-sus-default) !important;
+  }
+}
+
+@media (max-width: 1280px) {
+  section div {
+    text-align: left;
+  }
+}
+
+@media (max-width: 1279.98px){
+  .header-menu-trigger {
+    display: block !important;
+  }
+
+  .sus-main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Expande o conteúdo principal para 12 colunas */
+  .body-main {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    margin-top: 14px;
+  }
+
+  .body-main.hide,
+  .br-footer.hide {
+    display: none !important;
+  }
+
+  .sub-header {
+    margin-top: var(--sub-header-mg-top-mobile);
+  }
+
+  .sidebar-menu {
+    display: none;
+    transition: opacity 0.3s, transform 0.3s;
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  
+  .sidebar-menu.show {
+    display: block;
+    z-index: 2001;
+    position: fixed;
+    margin-top: -152px;
+    margin-left: -40px;
+    opacity: 1;
+    transform: translateX(0);
+    top: 272px; 
+    background-color: #ffffff;
+  }
+
+  .respo-hidder-a {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1200px) {
+  #links-home .sus-card {
+    flex: 1 1 calc(33.333% - 20px);
+  }
+}
+
+@media (max-width: 992px) {
+  #links-home .sus-card {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .sus-card {
+    flex-direction: column; /* Empilha os elementos */
+  }
+
+  .bv-image,
+  .bv-text {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+  }
+
+  .bv-image {
+    order: 1; /* Imagem primeiro */
+    margin-bottom: 1.5rem;
+  }
+
+  .bv-text {
+    order: 2; /* Texto depois */
+    padding: 0 1rem !important;
+  }
+
+  .message-title {
+    font-size: 1.5rem; /* Ajuste opcional para mobile */
+    text-align: center;
+  }
+
+  .message-text {
+    padding-top: 1rem !important;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  #links-home .sus-card {
+    flex: 1 1 100%;
+  }
+
+  #home-padrao-minimo img,
+  #home-downloads img,
+  #home-componentes img {
+    min-height: auto;
+  }
+
+  .img-wc-mobile {
+    display: block;
+  }
+
+  .img-wc {
+    display: none;
+  }
+
+  .sidebar-menu.show {  
+    margin-left: -8px !important;
+  }
+}
+
+@media (min-width: 576px) {
+  .img-wc-mobile {
+    display: none;
+  }
+
+  .img-wc {
+    display: block;
+  }
+}
+
+/* ==========================================================================
+   SOBRESCRITAS DE ESTILO PARA MENU SIDEBAR (SUS)
+   ========================================================================== */
+#sidebar-menu.sus-sidebar-menu {
+  background-color: var(--bg-pure-white); /* Garante que o fundo do sidebar seja branco */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu a.menu-item {
+  color: var(--color-sus-default); /* Cor do texto padrão do item de menu */
+  background-color: var(--bg-pure-white); /* Fundo padrão do item de menu */
+  border: 1px solid var(--border-default); /* Borda padrão */
+  box-shadow: none; /* Remove qualquer sombra padrão do gov.br */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu .menu-item:hover {
+  background-color: var(--color-sus-hover) !important; /* Fundo ao passar o mouse */
+  color: var(--color-sus-dark) !important; /* Cor do texto ao passar o mouse */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu a.menu-item.router-link-active,
+#sidebar-menu.sus-sidebar-menu .br-menu a.menu-item.router-link-exact-active {
+  background-color: var(--color-sus-default) !important; /* Fundo do item ativo */
+  color: var(--bg-pure-white) !important; /* Cor do texto do item ativo */
+  border-color: var(--color-sus-default) !important; /* Borda do item ativo */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu .submenu {
+  background-color: var(--color-sus-submenu) !important; /* Fundo do submenu */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu .menu-body .menu-folder > .menu-item + ul {
+  background-color: var(--color-sus-submenu) !important; /* Fundo do submenu aninhado */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item {
+  color: var(--color-sus-dark); /* Cor do texto dos itens do submenu */
+  background-color: transparent !important; /* Fundo transparente para itens do submenu */
+  border: none !important; /* Remove borda dos itens do submenu */
+  box-shadow: none !important; /* Remove sombra dos itens do submenu */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item:hover {
+  background-color: var(--color-sus-light) !important; /* Fundo ao passar o mouse nos itens do submenu */
+  color: var(--color-sus-dark) !important; /* Cor do texto ao passar o mouse nos itens do submenu */
+}
+
+#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item.router-link-active,
+#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item.router-link-exact-active {
+  background-color: var(--color-sus-default) !important; /* Fundo do item ativo no submenu */
+  color: var(--bg-pure-white) !important; /* Cor do texto do item ativo no submenu */
+}
+
+
+.br-menu a.menu-item:not(:disabled).active {
+    --interactive: var(--bg-pure-white);
+    --interactive-rgb: var(--bg-pure-white);
+    background-color: var(--color-sus-default);
+}
