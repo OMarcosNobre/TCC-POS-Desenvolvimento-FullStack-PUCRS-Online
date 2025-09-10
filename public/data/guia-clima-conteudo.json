@@ -96,6 +96,12 @@
     },
     {
       "label": "Seca",
+      "link": "/seca",
+      "hasSubmenu": false,
+      "icon": "fas fa-sun"
+    }
+  ],
+  "secoes": {
     "equidade-saude": {
       "titulo": "Equidade em Saúde e Mudanças Climáticas",
       "slug": "equidade-saude",

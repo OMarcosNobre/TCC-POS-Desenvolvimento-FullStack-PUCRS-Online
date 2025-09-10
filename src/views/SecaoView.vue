@@ -12,7 +12,7 @@
 
       <div v-else-if="secaoData">
         <!-- Cabeçalho da Seção -->
-        <section class="mb-5">
+        <!-- <section class="mb-5">
           <div class="d-flex align-items-center mb-4">
             <span class="sus-avatar mr-3">
               <span class="sus-icone">
@@ -21,7 +21,7 @@
             </span>
             <h1 class="m-0">{{ secaoData.titulo }}</h1>
           </div>
-        </section>
+        </section> -->
 
         <!-- Conteúdo da Seção -->
         <section v-for="item in secaoData.conteudo" :key="item.id" class="mb-4">

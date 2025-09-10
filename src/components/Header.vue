@@ -2,9 +2,12 @@
   <header class="br-header no-shadow no-shadow mb-0 pb-0" id="header" data-sticky="data-sticky">
     <div class="container-lg">
       <div class="header-top">
-        <div class="header-logo"><img src="/images/guia-mudanca-clima-logo.svg" alt="logo" /><span
-            class="br-divider vertical"
-                        aria-label="A marca conta com um logotipo em forma de um livro aberto com a página da frente fazendo referência a bandeira do Brasil, com um quarta de circulo no canto superior esquerdo na cor azul, seguido de um quarto do losangulo amarelo da bandeira do Brasil, sobre essa parte temos em uma diagonal do canto direito ruperior para o caonta esquerdo inferior três icones minimalistas, um floco de neve branco, uma núvem com risquinhos abaixo indicando chuva e uma estrela de oito pontas com um circulo com bordas vazadas no meio fazendo referencia a um sol, por fim temos, em seguida uma pequena parte verde, fechando assim a ideia da bandeira. Essa página fica sobrepondo uma pagina vermelha. Fechando assim a ideia de um livro entreaberto. Do lado direito do livro temos a parte tipografica da marca. Primeiro em duas linhas com as palavras Guia De, logo abaixo a palavra Mudanças e na linha abaixo a palavra Climáticas, formando a frase Guia de Mudanças Climáticas."></span>
+        <div class="header-logo">
+          <router-link to="/" class="logo-link">
+            <img src="/images/guia-mudanca-clima-logo.svg" alt="Logo Guia de Mudanças Climáticas" />
+            <span class="br-divider vertical"
+                  aria-label="Marca do Guia de Mudanças Climáticas"></span>
+          </router-link>
           <div class="header-sign">Ministério da Saúde</div>
         </div>
         <div class="header-actions">
@@ -67,26 +70,23 @@
               <div class="col-md-12">
                 <nav class="br-breadcrumb">
                   <ol class="crumb-list pl-0 ml-0" role="list">
-                    <li class="crumb home"><a class="br-button circle" href="javascript:void(0)"><span
-                          class="sr-only">Página inicial</span><i class="fas fa-home"></i></a></li>
-                    <!-- <li class="crumb"><i class="icon fas fa-chevron-right"></i><a href="javascript:void(0)">Tela
-                      Anterior</a>
+                    <li class="crumb home">
+                      <router-link class="br-button circle" to="/">
+                        <span class="sr-only">Página inicial</span>
+                        <i class="fas fa-home"></i>
+                      </router-link>
                     </li>
-                    <li class="crumb"><i class="icon fas fa-chevron-right"></i><a href="javascript:void(0)">Tela
-                      Anterior2</a>
+                    <li v-if="currentPage && currentPage !== 'Início'" class="crumb">
+                      <i class="icon fas fa-chevron-right"></i>
+                      <span tabindex="0" aria-current="page">{{ currentPage }}</span>
                     </li>
-                    <li class="crumb"><i class="icon fas fa-chevron-right"></i><a href="javascript:void(0)">Tela
-                      Anterior3</a>
-                    </li>
-                    <li class="crumb"><i class="icon fas fa-chevron-right"></i><a href="javascript:void(0)">Tela
-                      Anterior4</a>
-                    </li> -->
-                    <li class="crumb" data-active="active"><i class="icon fas fa-chevron-right"></i><span tabindex="0"
-                        aria-current="page">Início</span>
+                    <li v-else class="crumb" data-active="active">
+                      <i class="icon fas fa-chevron-right"></i>
+                      <span tabindex="0" aria-current="page">Início</span>
                     </li>
                   </ol>
                 </nav>
-                <h1>Início</h1>
+                <h1>{{ currentPage || 'Início' }}</h1>
               </div>
             </div>
           </div>
@@ -97,8 +97,63 @@
 </template>
 
 <script setup>
+import { ref, watch, onMounted } from 'vue';
+import { useRoute } from 'vue-router';
+import { dataService } from '../services/dataService';
+
 const emit = defineEmits(['toggle-sidebar']);
+const route = useRoute();
+const currentPage = ref('Início');
+
+const updatePageTitle = async () => {
+  try {
+    if (route.path === '/') {
+      currentPage.value = 'Início';
+      return;
+    }
+
+    const secaoSlug = route.params.secao;
+    if (secaoSlug) {
+      const secaoData = await dataService.getSection(secaoSlug);
+      if (secaoData && secaoData.titulo) {
+        currentPage.value = secaoData.titulo;
+      } else {
+        currentPage.value = secaoSlug.split('-').map(word => 
+          word.charAt(0).toUpperCase() + word.slice(1)
+        ).join(' ');
+      }
+    } else {
+      currentPage.value = 'Início';
+    }
+  } catch (error) {
+    console.error('Erro ao carregar título da página:', error);
+    currentPage.value = 'Página';
+  }
+};
+
+// Atualizar quando a rota mudar
+watch(() => route.path, () => {
+  updatePageTitle();
+});
+
+// Atualizar inicialmente
+onMounted(() => {
+  updatePageTitle();
+});
 </script>
+
+<style scoped>
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo-link:hover {
+  opacity: 0.8;
+}
+</style>
 
 <style scoped>
 /* Header specific styles here */
