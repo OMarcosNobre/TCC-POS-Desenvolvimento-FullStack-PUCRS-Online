@@ -7,7 +7,7 @@
   },
   "home": {
     "banner": {
-      "titulo": "Mudanças Climáticas para Profissionais da Saúde",
+      "titulo": "Guia de Mudanças Climáticas",
       "texto": "Olá esse é o Guia de Mudanças Climáticas, uma plataforma feita para facilitar seu dia a dia na gestão em saúde. Aqui você pode acessar informações consolidadas e individualizadas, provenientes da Rede Nacional de Dados em Saúde e Plataformas SUS Digital de forma organizada e acessível para fortalecer a gestão e a tomada de decisões.",
       "image": "/images/guia-mudanca-clima-logo.svg",
       "altText": "Marca do Guia de Mudanças Climáticas"
@@ -57,7 +57,7 @@
       }
     ]
   },
-  "menu": [
+"menu": [
     {
       "label": "Início",
       "link": "/",
