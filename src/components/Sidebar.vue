@@ -19,9 +19,9 @@
           <li v-for="capitulo in navigationStructure" :key="capitulo.id" role="none">
             <a
               href="#"
-              :class="['agnostic-menu-item', { 'is-open': capitulo.isOpen }, { 'active': !route.params.secaoId && (route.params.id === capitulo.id || route.params.capituloId === capitulo.id) }]"
+              :class="['agnostic-menu-item', { 'is-open': capitulo.isOpen }, { 'active': !route.params.secaoSlug && route.params.capituloSlug === capitulo.slug }]"
               role="menuitem"
-              @click.prevent="handleMenuClick(capitulo, `/capitulo/${capitulo.id}`)"
+              @click.prevent="handleMenuClick(capitulo, `/${capitulo.slug}`)"
             >
               <i :class="[capitulo.icone]"></i>
               <span class="content">{{ capitulo.titulo }}</span>
@@ -33,9 +33,9 @@
                 <a
                   v-if="secao.children && secao.children.length > 0"
                   href="#"
-                  :class="['agnostic-menu-item', { 'is-open': secao.isOpen }, { 'active': !route.params.pontoId && route.params.secaoId === secao.id }]"
+                  :class="['agnostic-menu-item', { 'is-open': secao.isOpen }, { 'active': !route.params.pontoSlug && route.params.secaoSlug === secao.slug }]"
                   role="menuitem"
-                  @click.prevent="handleMenuClick(secao, `/capitulo/${capitulo.id}/${secao.id}`)"
+                  @click.prevent="handleMenuClick(secao, `/${capitulo.slug}/${secao.slug}`)"
                 >
                   <i :class="[secao.icone]"></i>
                   <span class="content">{{ secao.titulo }}</span>
@@ -43,9 +43,9 @@
                 </a>
                 <router-link
                   v-else
-                  :to="`/capitulo/${capitulo.id}/${secao.id}`"
+                  :to="`/${capitulo.slug}/${secao.slug}`"
                   class="agnostic-menu-item"
-                  :class="{ 'active': route.params.secaoId === secao.id }"
+                  :class="{ 'active': route.params.secaoSlug === secao.slug }"
                 >
                   <i :class="[secao.icone]"></i>
                   <span class="content">{{ secao.titulo }}</span>
@@ -54,9 +54,9 @@
                 <ul v-if="secao.children && secao.children.length > 0 && secao.isOpen" class="agnostic-submenu">
                   <li v-for="ponto in secao.children" :key="ponto.id" role="none">
                     <router-link
-                      :to="`/capitulo/${capitulo.id}/${secao.id}/${ponto.id}`"
+                      :to="`/${capitulo.slug}/${secao.slug}/${ponto.slug}`"
                       class="agnostic-menu-item"
-                      :class="{ 'active': route.params.pontoId === ponto.id }"
+                      :class="{ 'active': route.params.pontoSlug === ponto.slug }"
                     >
                       <i :class="[ponto.icone || 'fas fa-circle']"></i>
                       <span class="content">{{ ponto.titulo }}</span>
@@ -173,15 +173,14 @@ const handleMenuClick = (clickedItem, path) => {
 };
 
 watch(() => route.path, () => {
-  const chapterId = route.params.id || route.params.capituloId;
-  const secaoId = route.params.secaoId;
+  const { capituloSlug, secaoSlug } = route.params;
 
   navigationStructure.value.forEach(capitulo => {
-    const isChapterActive = capitulo.id === chapterId;
+    const isChapterActive = capitulo.slug === capituloSlug;
     if (isChapterActive) {
       capitulo.isOpen = true;
       capitulo.children?.forEach(secao => {
-        const isSecaoActive = secao.id === secaoId;
+        const isSecaoActive = secao.slug === secaoSlug;
         secao.isOpen = isSecaoActive;
         if (!isSecaoActive) {
           closeAllChildren(secao);
@@ -199,7 +198,6 @@ onMounted(loadNavigationData);
 
 <style scoped>
 .agnostic-sidebar {
-  /* Assuming it's a column in a flex/grid layout */
   position: sticky;
   top: 0;
   height: 100vh;
@@ -214,7 +212,6 @@ onMounted(loadNavigationData);
   margin: 0;
 }
 
-/* Menu Item Styling */
 .agnostic-menu-item {
   display: flex;
   align-items: center;
@@ -237,7 +234,6 @@ onMounted(loadNavigationData);
   border-left-color: #005c91;
 }
 
-/* Icons */
 .agnostic-menu-item i {
   margin-right: 0.75rem;
   width: 20px;
@@ -247,11 +243,7 @@ onMounted(loadNavigationData);
   margin-left: auto;
   transition: transform 0.2s ease;
 }
-.is-open > .agnostic-arrow-icon {
-  /* This might not work directly on the <a> tag, depends on structure */
-}
 
-/* Submenu Styling */
 .agnostic-submenu {
   list-style: none;
   padding-left: 0;
@@ -261,18 +253,17 @@ onMounted(loadNavigationData);
 }
 
 .agnostic-submenu .agnostic-menu-item {
-  padding-left: 1.5rem; /* Indent level 2 */
+  padding-left: 1.5rem;
 }
 
 .agnostic-submenu .agnostic-submenu .agnostic-menu-item {
-  padding-left: 2.5rem; /* Indent level 3 */
+  padding-left: 2.5rem;
 }
 
 .pt-3 {
   padding-top: 1rem;
 }
 
-/* Mobile responsiveness - basic example */
 @media (max-width: 992px) {
   .agnostic-sidebar {
     position: fixed;

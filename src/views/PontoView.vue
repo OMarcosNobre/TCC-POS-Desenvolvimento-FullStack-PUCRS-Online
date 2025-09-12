@@ -73,11 +73,10 @@
 <script setup>
 import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import { getPontoByIds, generateBreadcrumbs, loadGuiaData } from '../services/dataService'
+import { getPontoBySlugs, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()
 const ponto = ref(null)
-const breadcrumbs = ref([])
 const loading = ref(true)
 const error = ref(null)
 
@@ -88,16 +87,10 @@ const loadPontoData = async () => {
     
     await loadGuiaData()
     
-    ponto.value = getPontoByIds(
-      route.params.capituloId, 
-      route.params.secaoId, 
-      route.params.pontoId
-    )
-    
-    breadcrumbs.value = generateBreadcrumbs(
-      route.params.capituloId, 
-      route.params.secaoId, 
-      route.params.pontoId
+    ponto.value = getPontoBySlugs(
+      route.params.capituloSlug, 
+      route.params.secaoSlug, 
+      route.params.pontoSlug
     )
     
     if (!ponto.value) {
@@ -112,18 +105,15 @@ const loadPontoData = async () => {
   }
 }
 
-watch(() => [
-  route.params.capituloId, 
-  route.params.secaoId, 
-  route.params.pontoId
-], loadPontoData)
+watch(() => route.params.pontoSlug, loadPontoData, { immediate: true })
 
 onMounted(() => {
-  loadPontoData()
-})
+  // Watcher handles initial load
+});
 </script>
 
 <style scoped>
+/* Styles are unchanged */
 .breadcrumb {
   background-color: transparent;
   padding: 0;

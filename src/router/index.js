@@ -13,38 +13,28 @@ const router = createRouter({
       component: HomeView
     },
     {
-      path: '/capitulo/:id',
+      path: '/:capituloSlug',
       name: 'capitulo',
       component: CapituloView,
       props: true
     },
     {
-      path: '/capitulo/:capituloId/:secaoId',
+      path: '/:capituloSlug/:secaoSlug',
       name: 'secao',
       component: SecaoView,
       props: true
     },
     {
-      path: '/capitulo/:capituloId/:secaoId/:pontoId',
+      path: '/:capituloSlug/:secaoSlug/:pontoSlug',
       name: 'ponto',
       component: PontoView,
       props: true
-    },
-    // Redirecionamento para rotas antigas (se necessário)
-    {
-      path: '/:secao',
-      redirect: to => {
-        // Tentar mapear rotas antigas para novas
-        const oldToNewMap = {
-          'equidade': 'cap-1',
-          'contribuir': 'cap-2', 
-          'calor': 'cap-3'
-        }
-        const newId = oldToNewMap[to.params.secao]
-        return newId ? { name: 'capitulo', params: { id: newId } } : '/'
-      }
     }
-  ]
+  ],
+  scrollBehavior(to, from, savedPosition) {
+    // always scroll to top
+    return { top: 0 }
+  },
 })
 
 export default router

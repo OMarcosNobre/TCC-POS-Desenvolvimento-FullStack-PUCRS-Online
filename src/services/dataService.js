@@ -1,144 +1,126 @@
 import { ref } from 'vue'
 
-// Estado global do conteúdo
+// Global state
 const guiaData = ref(null)
 const loading = ref(false)
 const error = ref(null)
 
-// Carregar dados do JSON
+// Load data from the new JSON file
 export const loadGuiaData = async () => {
-  if (guiaData.value) return guiaData.value // Já carregado
+  if (guiaData.value) return guiaData.value;
   
-  loading.value = true
-  error.value = null
+  loading.value = true;
+  error.value = null;
   
   try {
-    const response = await fetch('/data/base-clima-guia.json')
+    const response = await fetch('/data/guia-clima-base.json'); // <-- Changed file
     if (!response.ok) {
-      throw new Error(`Erro ao carregar dados: ${response.status}`)
+      throw new Error(`Erro ao carregar dados: ${response.status}`);
     }
-    guiaData.value = await response.json()
-    return guiaData.value
+    guiaData.value = await response.json();
+    return guiaData.value;
   } catch (err) {
-    error.value = err.message
-    console.error('Erro ao carregar dados do guia:', err)
-    throw err
+    error.value = err.message;
+    console.error('Erro ao carregar dados do guia:', err);
+    throw err;
   } finally {
-    loading.value = false
+    loading.value = false;
   }
 }
 
-// Obter dados da capa
+// --- Getters for general data ---
 export const getCapaData = () => {
-  return guiaData.value?.capa || null
+  return guiaData.value?.capa || null;
 }
 
-// Obter todos os capítulos
 export const getCapitulos = () => {
-  return guiaData.value?.capitulos || []
+  return guiaData.value?.capitulos || [];
 }
 
-// Obter capítulo por ID
-export const getCapituloById = (id) => {
-  return getCapitulos().find(cap => cap.id === id) || null
+// --- New functions to get content by SLUG ---
+
+export const getCapituloBySlug = (capituloSlug) => {
+  return getCapitulos().find(c => c.slug === capituloSlug) || null;
 }
 
-// Obter seção por IDs
-export const getSecaoByIds = (capituloId, secaoId) => {
-  const capitulo = getCapituloById(capituloId)
-  if (!capitulo) return null
+export const getSecaoBySlugs = (capituloSlug, secaoSlug) => {
+  const capitulo = getCapituloBySlug(capituloSlug);
+  if (!capitulo) return null;
   
-  return capitulo.secoes?.find(sec => sec.id === secaoId) || null
+  return capitulo.secoes?.find(s => s.slug === secaoSlug) || null;
 }
 
-// Obter ponto por IDs
-export const getPontoByIds = (capituloId, secaoId, pontoId) => {
-  const secao = getSecaoByIds(capituloId, secaoId)
-  if (!secao) return null
-  
-  return secao.pontos?.find(p => p.id === pontoId) || null
+export const getPontoBySlugs = (capituloSlug, secaoSlug, pontoSlug) => {
+  const secao = getSecaoBySlugs(capituloSlug, secaoSlug);
+  if (!secao) return null;
+
+  return secao.pontos?.find(p => p.slug === pontoSlug) || null;
 }
 
-// Gerar estrutura de navegação para sidebar
+
+// --- Navigation and Breadcrumb helpers ---
+
+// getNavigationStructure does not need to change much, as it just restructures the data.
+// The components using it will be responsible for creating links with slugs.
 export const getNavigationStructure = () => {
-  const capitulos = getCapitulos()
+  const capitulos = getCapitulos();
   
-  const structure = capitulos.map(capitulo => ({
-    id: capitulo.id,
-    titulo: capitulo.titulo,
-    icone: capitulo.icone,
+  return capitulos.map(capitulo => ({
+    ...capitulo, // Pass all data including id, slug, titulo, icone
     children: capitulo.secoes?.map(secao => ({
-      id: secao.id,
-      titulo: secao.titulo,
-      icone: secao.icone,
+      ...secao,
       children: secao.pontos?.map(ponto => ({
-        id: ponto.id,
-        titulo: ponto.titulo,
-        icone: ponto.icone
+        ...ponto
       })) || []
     })) || []
-  }))
-  
-  // Log detalhado para verificar a estrutura
-  console.log('Estrutura de navegação gerada:')
-  structure.forEach(capitulo => {
-    console.log(`Capítulo: ${capitulo.titulo} (${capitulo.id})`)
-    capitulo.children?.forEach(secao => {
-      console.log(`  Seção: ${secao.titulo} (${secao.id}) - ${secao.children?.length || 0} pontos`)
-      if (secao.children && secao.children.length > 0) {
-        secao.children.forEach(ponto => {
-          console.log(`    Ponto: ${ponto.titulo} (${ponto.id})`)
-        })
-      }
-    })
-  })
-  return structure
+  }));
 }
 
-// Utilitário para gerar breadcrumbs
-export const generateBreadcrumbs = (capituloId, secaoId, pontoId) => {
-  const breadcrumbs = []
+// generateBreadcrumbs now works with slugs
+export const generateBreadcrumbs = (capituloSlug, secaoSlug, pontoSlug) => {
+  const breadcrumbs = [];
 
-  if (capituloId) {
-    const capitulo = getCapituloById(capituloId)
+  if (capituloSlug) {
+    const capitulo = getCapituloBySlug(capituloSlug);
     if (capitulo) {
       breadcrumbs.push({
         title: capitulo.titulo,
-        to: `/capitulo/${capituloId}`
-      })
+        to: `/${capitulo.slug}`
+      });
     }
   }
 
-  if (secaoId) {
-    const secao = getSecaoByIds(capituloId, secaoId)
+  if (capituloSlug && secaoSlug) {
+    const secao = getSecaoBySlugs(capituloSlug, secaoSlug);
     if (secao) {
       breadcrumbs.push({
         title: secao.titulo,
-        to: `/capitulo/${capituloId}/${secaoId}`
-      })
+        to: `/${capituloSlug}/${secao.slug}`
+      });
     }
   }
 
-  if (pontoId) {
-    const ponto = getPontoByIds(capituloId, secaoId, pontoId)
+  if (capituloSlug && secaoSlug && pontoSlug) {
+    const ponto = getPontoBySlugs(capituloSlug, secaoSlug, pontoSlug);
     if (ponto) {
       breadcrumbs.push({
         title: ponto.titulo,
-        to: `/capitulo/${capituloId}/${secaoId}/${pontoId}`
-      })
+        to: `/${capituloSlug}/${secaoSlug}/${ponto.slug}`
+      });
     }
   }
 
-  return breadcrumbs
+  return breadcrumbs;
 }
 
+// Export all public functions
 export default {
   loadGuiaData,
   getCapaData,
   getCapitulos,
-  getCapituloById,
-  getSecaoByIds,
-  getPontoByIds,
+  getCapituloBySlug,
+  getSecaoBySlugs,
+  getPontoBySlugs,
   getNavigationStructure,
   generateBreadcrumbs,
   loading,

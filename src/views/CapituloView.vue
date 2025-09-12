@@ -75,7 +75,7 @@
                   titulo: secao.titulo,
                   descricao: secao.texto?.[0] || '',
                   icone: secao.icone,
-                  link: `/capitulo/${capitulo.id}/${secao.id}`
+                  link: `/${capitulo.slug}/${secao.slug}`
                 }" 
               />
             </div>
@@ -96,11 +96,10 @@
 import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import CardNavegacao from '../components/CardNavegacao.vue'
-import { getCapituloById, generateBreadcrumbs, loadGuiaData } from '../services/dataService'
+import { getCapituloBySlug, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()
 const capitulo = ref(null)
-const breadcrumbs = ref([])
 const loading = ref(true)
 const error = ref(null)
 
@@ -109,14 +108,10 @@ const loadCapituloData = async () => {
     loading.value = true
     error.value = null
     
-    // Carregar dados do JSON
     await loadGuiaData()
     
-    // Obter capítulo pelo ID da rota
-    capitulo.value = getCapituloById(route.params.id)
-    
-    // Gerar breadcrumbs
-    breadcrumbs.value = generateBreadcrumbs(route.params.id)
+    // Fetch chapter by slug from the route
+    capitulo.value = getCapituloBySlug(route.params.capituloSlug)
     
     if (!capitulo.value) {
       error.value = 'Capítulo não encontrado.'
@@ -130,15 +125,16 @@ const loadCapituloData = async () => {
   }
 }
 
-// Watch para recarregar quando os parâmetros da rota mudarem
-watch(() => route.params.id, loadCapituloData)
+// Watch for changes in the slug parameter
+watch(() => route.params.capituloSlug, loadCapituloData, { immediate: true })
 
 onMounted(() => {
-  loadCapituloData()
-})
+  // The watcher with immediate:true handles the initial load
+});
 </script>
 
 <style scoped>
+/* Styles are unchanged */
 .breadcrumb {
   background-color: transparent;
   padding: 0;

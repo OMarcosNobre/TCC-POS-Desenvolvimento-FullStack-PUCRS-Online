@@ -97,7 +97,7 @@
 <script setup>
 import { ref, watch, onMounted } from 'vue';
 import { useRoute } from 'vue-router';
-import { loadGuiaData, generateBreadcrumbs, getCapituloById } from '../services/dataService';
+import { loadGuiaData, generateBreadcrumbs } from '../services/dataService';
 
 const emit = defineEmits(['toggle-sidebar']);
 const route = useRoute();
@@ -108,22 +108,17 @@ const updatePageData = async () => {
   try {
     await loadGuiaData();
     
-    const { id, capituloId, secaoId, pontoId } = route.params;
+    const { capituloSlug, secaoSlug, pontoSlug } = route.params;
 
     if (route.path === '/') {
       currentPage.value = 'Início';
-      breadcrumbs.value = [{ title: 'Início', to: '/' }];
+      breadcrumbs.value = []; // No breadcrumbs on home, just the static icon
     } else {
-      breadcrumbs.value = generateBreadcrumbs(id || capituloId, secaoId, pontoId);
+      breadcrumbs.value = generateBreadcrumbs(capituloSlug, secaoSlug, pontoSlug);
       if (breadcrumbs.value.length > 0) {
         currentPage.value = breadcrumbs.value[breadcrumbs.value.length - 1].title;
       } else {
-        const capitulo = getCapituloById(id || capituloId);
-        if (capitulo) {
-          currentPage.value = capitulo.titulo;
-        } else {
-          currentPage.value = 'Conteúdo';
-        }
+        currentPage.value = 'Conteúdo'; // Fallback
       }
     }
     

@@ -2,8 +2,8 @@
   <div class="main-content">
     <div>
       <!-- Banner com conteúdo da capa -->
-      <section id="banner-capa">
-        <div class="br-banner" v-if="capaData">
+      <section id="boas-vindas">
+        <div class="sus-card d-flex border-acessivel text-center text-sm-left rounder-md py-4 px-2 mb-4" v-if="capaData">
           <div class="container-lg">
             <div class="info">
               <div class="row">
@@ -61,9 +61,9 @@
                 :card="{
                   id: capitulo.id,
                   titulo: capitulo.titulo,
-                  descricao:'',
+                  descricao: capitulo.texto?.[0] || '',
                   icone: capitulo.icone,
-                  link: `/capitulo/${capitulo.id}`
+                  link: `/${capitulo.slug}`
                 }" 
               />
             </div>

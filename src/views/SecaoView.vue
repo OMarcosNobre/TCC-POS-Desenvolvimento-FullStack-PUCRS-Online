@@ -75,7 +75,7 @@
                   titulo: ponto.titulo,
                   descricao: ponto.texto?.[0] || '',
                   icone: ponto.icone,
-                  link: `/capitulo/${route.params.capituloId}/${route.params.secaoId}/${ponto.id}`
+                  link: `/${route.params.capituloSlug}/${secao.slug}/${ponto.slug}`
                 }" 
               />
             </div>
@@ -96,11 +96,10 @@
 import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import CardNavegacao from '../components/CardNavegacao.vue'
-import { getSecaoByIds, generateBreadcrumbs, loadGuiaData } from '../services/dataService'
+import { getSecaoBySlugs, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()
 const secao = ref(null)
-const breadcrumbs = ref([])
 const loading = ref(true)
 const error = ref(null)
 
@@ -111,9 +110,7 @@ const loadSecaoData = async () => {
     
     await loadGuiaData()
     
-    secao.value = getSecaoByIds(route.params.capituloId, route.params.secaoId)
-    
-    breadcrumbs.value = generateBreadcrumbs(route.params.capituloId, route.params.secaoId)
+    secao.value = getSecaoBySlugs(route.params.capituloSlug, route.params.secaoSlug)
     
     if (!secao.value) {
       error.value = 'Seção não encontrada.'
@@ -127,14 +124,15 @@ const loadSecaoData = async () => {
   }
 }
 
-watch(() => [route.params.capituloId, route.params.secaoId], loadSecaoData)
+watch(() => [route.params.capituloSlug, route.params.secaoSlug], loadSecaoData, { immediate: true })
 
 onMounted(() => {
-  loadSecaoData()
-})
+  // Watcher handles initial load
+});
 </script>
 
 <style scoped>
+/* Styles are unchanged */
 .breadcrumb {
   background-color: transparent;
   padding: 0;
