@@ -9,6 +9,11 @@ import './assets/styles.css' // Import your custom styles
 
 const app = createApp(App)
 
+// Configurar Vue para tratar componentes do GOV.BR como elementos customizados
+app.config.compilerOptions.isCustomElement = (tag) => {
+  return tag.startsWith('br-')
+}
+
 app.use(router)
 
 app.mount('#app')

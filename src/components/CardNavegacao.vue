@@ -9,7 +9,7 @@
       <div class="text-weight-semi-bold text-up-02">{{ card.titulo }}</div>
     </div>
     <div class="card-content py-2 px-0 d-flex justify-content-end">
-      <p class="m-0">{{ card.resumo }}</p>
+      <p class="m-0">{{ card.descricao }}</p>
     </div>
     <span class="line-separator my-2"></span>    
     <div class="card-footer pt-2 pb-0 px-0 d-flex justify-content-end align-items-center">
@@ -31,7 +31,7 @@ defineProps({
       titulo: '',
       icon: '',
       link: '/',
-      resumo: ''
+      descricao: ''
     })
   }
 });

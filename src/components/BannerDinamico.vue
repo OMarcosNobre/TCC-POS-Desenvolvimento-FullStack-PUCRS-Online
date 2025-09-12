@@ -34,7 +34,7 @@
 
 <script setup>
 import { ref, onMounted } from 'vue';
-import { dataService } from '../services/dataService';
+import { getCapaData, loadGuiaData } from '../services/dataService';
 
 const bannerData = ref({
   titulo: 'Guia de Mudanças Climáticas',
@@ -49,10 +49,19 @@ const error = ref(null);
 const loadBannerData = async () => {
   try {
     loading.value = true;
-    const homeData = await dataService.getHomeData();
+    // Carregar dados do JSON
+    await loadGuiaData();
     
-    if (homeData && homeData.banner) {
-      bannerData.value = { ...bannerData.value, ...homeData.banner };
+    // Obter dados da capa
+    const capaData = getCapaData();
+    
+    if (capaData) {
+      bannerData.value = {
+        titulo: capaData.titulo || 'Guia de Mudanças Climáticas',
+        texto: capaData.texto?.[0] || 'Carregando conteúdo...',
+        image: capaData.imagem || '/images/guia-mudanca-clima-logo.svg',
+        altText: capaData.descricaoImagem || 'Marca do Guia de Mudanças Climáticas'
+      };
     }
   } catch (err) {
     console.error('Erro ao carregar banner:', err);

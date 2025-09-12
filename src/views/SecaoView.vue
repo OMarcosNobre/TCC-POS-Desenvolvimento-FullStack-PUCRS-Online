@@ -1,169 +1,182 @@
 <template>
-  <br-content>
-    <div class="main-content">
+  <div class="main-content">
+    <div class="container-lg">
+      <!-- Conteúdo da seção -->
       <div v-if="loading" class="text-center py-5">
         <div class="br-loading"></div>
-        <p>Carregando conteúdo...</p>
+        <p>Carregando seção...</p>
       </div>
 
       <div v-else-if="error" class="alert alert-danger">
         {{ error }}
       </div>
 
-      <div v-else-if="secaoData">
-        <!-- Cabeçalho da Seção -->
-        <!-- <section class="mb-5">
-          <div class="d-flex align-items-center mb-4">
-            <span class="sus-avatar mr-3">
-              <span class="sus-icone">
-                <i :class="secaoData.icon" aria-hidden="true"></i>
-              </span>
-            </span>
-            <h1 class="m-0">{{ secaoData.titulo }}</h1>
-          </div>
-        </section> -->
+      <div v-else-if="!secao" class="alert alert-warning">
+        Seção não encontrada.
+      </div>
 
-        <!-- Conteúdo da Seção -->
-        <section v-for="item in secaoData.conteudo" :key="item.id" class="mb-4">
-          <div class="sus-card-info d-flex flex-md-column border-acessivel rounder-md py-4 px-3 mb-4">
-            <div class="card-info-text-block d-flex flex-md-column col-md-12">
-              <h2 class="h4 mb-3">{{ item.titulo }}</h2>
-              <div v-if="item.tipo === 'texto'" class="conteudo-texto">
-                <p v-for="(paragraph, index) in formatText(item.texto)" :key="index" class="mb-3">
-                  {{ paragraph }}
-                </p>
-              </div>
-              <div v-else-if="item.tipo === 'lista'" class="conteudo-lista">
-                <div v-html="formatList(item.texto)"></div>
-              </div>
+      <div v-else>
+        <!-- Cabeçalho da seção -->
+        <header class="mb-5">
+          <div class="d-flex align-items-center mb-3">
+            <i :class="[secao.icone, 'fa-2x', 'text-primary', 'me-3']"></i>
+            <h1 class="h2 mb-0">{{ secao.titulo }}</h1>
+          </div>
+        </header>
+
+        <!-- Conteúdo textual -->
+        <section v-if="secao.texto && secao.texto.length > 0" class="mb-5">
+          <div class="sus-card-info border-acessivel rounder-md p-4 mb-4">
+            <div v-for="(paragrafo, index) in secao.texto" :key="index" class="card-info-text-block">
+              <div v-html="paragrafo"></div>
             </div>
           </div>
         </section>
-      </div>
 
-      <div v-else class="text-center py-5">
-        <h2>Seção não encontrada</h2>
-        <p>A seção que você está procurando não existe.</p>
-        <router-link to="/" class="br-button">Voltar para o início</router-link>
+        <!-- Listas -->
+        <section v-if="secao.listas && secao.listas.length > 0" class="mb-5">
+          <div v-for="(lista, index) in secao.listas" :key="`lista-${index}`" class="sus-card-info border-acessivel rounder-md p-4 mb-4">
+            <h4 class="h5 mb-3">{{ lista.titulo }}</h4>
+            <ul class="mb-0">
+              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-2">
+                {{ item }}
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Imagem (se houver) -->
+        <section v-if="secao.imagem" class="mb-5">
+          <div class="text-center">
+            <img 
+              :src="secao.imagem" 
+              :alt="secao.descricaoImagem || 'Imagem ilustrativa'" 
+              class="img-fluid rounded shadow"
+              :aria-label="secao.descricaoImagem || 'Imagem ilustrativa'"
+            />
+            <p v-if="secao.descricaoImagem" class="text-muted mt-2 small">
+              {{ secao.descricaoImagem }}
+            </p>
+          </div>
+        </section>
+
+        <!-- Cards de navegação para pontos -->
+        <section v-if="secao.pontos && secao.pontos.length > 0" class="mt-5">
+          <h2 class="h4 mb-4">Pontos</h2>
+          <div class="row">
+            <div 
+              v-for="ponto in secao.pontos" 
+              :key="ponto.id" 
+              class="col-lg-4 col-md-6 mb-4"
+            >
+              <CardNavegacao 
+                :card="{
+                  id: ponto.id,
+                  titulo: ponto.titulo,
+                  descricao: ponto.texto?.[0] || '',
+                  icone: ponto.icone,
+                  link: `/capitulo/${route.params.capituloId}/${route.params.secaoId}/${ponto.id}`
+                }" 
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Mensagem se não houver pontos -->
+        <div v-else class="alert alert-info">
+          <i class="fas fa-info-circle me-2"></i>
+          Esta seção não possui pontos.
+        </div>
       </div>
     </div>
-  </br-content>
+  </div>
 </template>
 
 <script setup>
-import { ref, onMounted, watch } from 'vue';
-import { useRoute } from 'vue-router';
-import { dataService } from '../services/dataService';
+import { ref, onMounted, watch } from 'vue'
+import { useRoute } from 'vue-router'
+import CardNavegacao from '../components/CardNavegacao.vue'
+import { getSecaoByIds, generateBreadcrumbs, loadGuiaData } from '../services/dataService'
 
-const route = useRoute();
-const secaoData = ref(null);
-const loading = ref(true);
-const error = ref(null);
+const route = useRoute()
+const secao = ref(null)
+const breadcrumbs = ref([])
+const loading = ref(true)
+const error = ref(null)
 
-const formatText = (text) => {
-  return text.split('\n\n').filter(paragraph => paragraph.trim());
-};
-
-const formatList = (text) => {
-  return text
-    .split('\n')
-    .map(line => {
-      if (line.trim().startsWith('•')) {
-        return `<li>${line.replace('•', '').trim()}</li>`;
-      }
-      if (line.trim().startsWith('Vulneráveis:') || line.trim().startsWith('Vulnerabilizados:')) {
-        return `<h4 class="mt-3 mb-2">${line.trim()}</h4>`;
-      }
-      return line;
-    })
-    .join('')
-    .replace(/<li>/g, '<ul class="mb-3"><li>')
-    .replace(/<\/li>(?!.*<li>)/g, '</li></ul>')
-    .replace(/<\/li><ul/g, '</li></ul><ul');
-};
-
-const loadSecaoData = async (secaoSlug) => {
+const loadSecaoData = async () => {
   try {
-    loading.value = true;
-    error.value = null;
+    loading.value = true
+    error.value = null
     
-    const data = await dataService.getSection(secaoSlug);
+    await loadGuiaData()
     
-    if (data) {
-      secaoData.value = data;
-    } else {
-      error.value = 'Seção não encontrada';
+    secao.value = getSecaoByIds(route.params.capituloId, route.params.secaoId)
+    
+    breadcrumbs.value = generateBreadcrumbs(route.params.capituloId, route.params.secaoId)
+    
+    if (!secao.value) {
+      error.value = 'Seção não encontrada.'
     }
+    
   } catch (err) {
-    console.error('Erro ao carregar seção:', err);
-    error.value = 'Não foi possível carregar o conteúdo da seção.';
+    console.error('Erro ao carregar dados da seção:', err)
+    error.value = 'Não foi possível carregar o conteúdo da seção.'
   } finally {
-    loading.value = false;
+    loading.value = false
   }
-};
+}
 
-// Carregar dados quando a rota mudar
-watch(() => route.params.secao, (newSecao) => {
-  if (newSecao) {
-    loadSecaoData(newSecao);
-  }
-}, { immediate: true });
+watch(() => [route.params.capituloId, route.params.secaoId], loadSecaoData)
 
-// Carregar dados inicial
 onMounted(() => {
-  if (route.params.secao) {
-    loadSecaoData(route.params.secao);
-  }
-});
+  loadSecaoData()
+})
 </script>
 
 <style scoped>
-.conteudo-texto {
-  line-height: 1.6;
+.breadcrumb {
+  background-color: transparent;
+  padding: 0;
+  margin-bottom: 2rem;
 }
 
-.conteudo-texto p:last-child {
-  margin-bottom: 0;
-}
-
-.conteudo-lista {
-  line-height: 1.6;
-}
-
-.conteudo-lista ul {
-  padding-left: 1.5rem;
-  margin-bottom: 1rem;
-}
-
-.conteudo-lista li {
-  margin-bottom: 0.5rem;
-}
-
-.sus-icone {
-  background-color: var(--color-sus-default);
-  border-radius: 8px;
-  color: #ffffff;
-  width: 60px;
-  height: 60px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.5rem;
+.breadcrumb-item + .breadcrumb-item::before {
+  content: "›";
 }
 
 .sus-card-info {
-  background-color: var(--bg-pure-white);
+  background-color: #f8f9fa;
+  border-left: 4px solid #28a745;
 }
 
-@media (max-width: 768px) {
-  .sus-icone {
-    width: 50px;
-    height: 50px;
-    font-size: 1.2rem;
-  }
-  
-  h1 {
-    font-size: 1.8rem;
-  }
+.sus-card-info h4 {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.sus-card-info ul {
+  padding-left: 1.5rem;
+}
+
+.sus-card-info li {
+  line-height: 1.6;
+  color: #495057;
+}
+
+.text-primary {
+  color: #28a745 !important;
+}
+
+.h2 {
+  color: #28a745;
+  font-weight: 700;
+}
+
+.h4 {
+  color: #28a745;
+  font-weight: 600;
+  border-bottom: 2px solid #dee2e6;
+  padding-bottom: 0.5rem;
 }
 </style>

@@ -12,13 +12,9 @@
         </div>
         <div class="header-actions">
           <div class="header-links dropdown respo-hidder-a">
-            <!-- <button class="br-button circle small" type="button" data-toggle="dropdown"
-              aria-label="Abrir Acesso Rápido"><i class="fas fa-ellipsis-v" aria-hidden="true"></i>
-            </button> -->
             <div class="br-list-a">
                 <a class="br-item" href="javascript:void(0)">Ajuda</a><a class="br-item"
                 href="javascript:void(0)">Dicionário de Termos</a><a class="br-item" href="javascript:void(0)">Regras de Uso</a>
-
             </div>
           </div>
           <span class="br-divider vertical mx-half mx-sm-1 respo-hidder-a"></span>
@@ -46,7 +42,6 @@
           </div>
           <div class="header-info">
             <div class="header-title">Guia de Mudanças Climáticas</div>
-            <!-- <div class="header-subtitle">Subtítulo do Header</div> -->
           </div>
         </div>
         <div class="header-search" id="main-searchbox">
@@ -76,13 +71,16 @@
                         <i class="fas fa-home"></i>
                       </router-link>
                     </li>
-                    <li v-if="currentPage && currentPage !== 'Início'" class="crumb">
+                    <li v-for="(breadcrumb, index) in breadcrumbs" :key="index" class="crumb">
                       <i class="icon fas fa-chevron-right"></i>
-                      <span tabindex="0" aria-current="page">{{ currentPage }}</span>
-                    </li>
-                    <li v-else class="crumb" data-active="active">
-                      <i class="icon fas fa-chevron-right"></i>
-                      <span tabindex="0" aria-current="page">Início</span>
+                      <router-link 
+                        v-if="index < breadcrumbs.length - 1" 
+                        :to="breadcrumb.to"
+                        class="text-decoration-none"
+                      >
+                        {{ breadcrumb.title }}
+                      </router-link>
+                      <span v-else tabindex="0" aria-current="page">{{ breadcrumb.title }}</span>
                     </li>
                   </ol>
                 </nav>
@@ -99,47 +97,46 @@
 <script setup>
 import { ref, watch, onMounted } from 'vue';
 import { useRoute } from 'vue-router';
-import { dataService } from '../services/dataService';
+import { loadGuiaData, generateBreadcrumbs, getCapituloById } from '../services/dataService';
 
 const emit = defineEmits(['toggle-sidebar']);
 const route = useRoute();
 const currentPage = ref('Início');
+const breadcrumbs = ref([]);
 
-const updatePageTitle = async () => {
+const updatePageData = async () => {
   try {
+    await loadGuiaData();
+    
+    const { id, capituloId, secaoId, pontoId } = route.params;
+
     if (route.path === '/') {
       currentPage.value = 'Início';
-      return;
-    }
-
-    const secaoSlug = route.params.secao;
-    if (secaoSlug) {
-      const secaoData = await dataService.getSection(secaoSlug);
-      if (secaoData && secaoData.titulo) {
-        currentPage.value = secaoData.titulo;
-      } else {
-        currentPage.value = secaoSlug.split('-').map(word => 
-          word.charAt(0).toUpperCase() + word.slice(1)
-        ).join(' ');
-      }
+      breadcrumbs.value = [{ title: 'Início', to: '/' }];
     } else {
-      currentPage.value = 'Início';
+      breadcrumbs.value = generateBreadcrumbs(id || capituloId, secaoId, pontoId);
+      if (breadcrumbs.value.length > 0) {
+        currentPage.value = breadcrumbs.value[breadcrumbs.value.length - 1].title;
+      } else {
+        const capitulo = getCapituloById(id || capituloId);
+        if (capitulo) {
+          currentPage.value = capitulo.titulo;
+        } else {
+          currentPage.value = 'Conteúdo';
+        }
+      }
     }
+    
   } catch (error) {
-    console.error('Erro ao carregar título da página:', error);
+    console.error('Erro ao carregar dados da página:', error);
     currentPage.value = 'Página';
+    breadcrumbs.value = [];
   }
 };
 
-// Atualizar quando a rota mudar
-watch(() => route.path, () => {
-  updatePageTitle();
-});
+watch(() => route.path, updatePageData, { immediate: true });
 
-// Atualizar inicialmente
-onMounted(() => {
-  updatePageTitle();
-});
+onMounted(updatePageData);
 </script>
 
 <style scoped>
@@ -153,8 +150,4 @@ onMounted(() => {
 .logo-link:hover {
   opacity: 0.8;
 }
-</style>
-
-<style scoped>
-/* Header specific styles here */
 </style>
