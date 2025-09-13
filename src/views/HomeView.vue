@@ -36,8 +36,8 @@
           {{ error }}
         </div>
 
-        <div v-else class="row">
-          <div v-for="capitulo in capitulos" :key="capitulo.id" class="col-lg-4 col-md-6 mb-4">
+        <div v-else class="cards-wrapper">
+          <div v-for="capitulo in capitulos" :key="capitulo.id" >
             <CardNavegacao :card="{
               id: capitulo.id,
               titulo: capitulo.titulo,

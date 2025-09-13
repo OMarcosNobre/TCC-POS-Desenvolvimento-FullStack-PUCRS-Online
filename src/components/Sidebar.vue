@@ -190,7 +190,7 @@ onMounted(loadNavigationData);
   position: sticky;
   top: var(--header-height);
   height: auto;
-  max-height: calc(100vh - var(--header-height) - 160px);
+  max-height: calc(100vh - 123px - 160px);
   overflow-y: auto;
   background-color: var(--bg-pure-white);
 }
