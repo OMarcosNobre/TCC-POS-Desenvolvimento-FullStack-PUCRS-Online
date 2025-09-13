@@ -3,71 +3,50 @@
     <div>
       <!-- Banner com conteúdo da capa -->
       <section id="boas-vindas">
-        <div class="sus-card d-flex border-acessivel text-center text-sm-left rounder-md py-4 px-2 mb-4" v-if="capaData">
-          <div class="container-lg">
-            <div class="info">
-              <div class="row">
-                <div class="col-lg-6">
-                  <h1 class="title">{{ capaData.titulo }}</h1>
-                  <div class="description">
-                    <p v-for="(paragrafo, index) in capaData.texto" :key="index">{{ paragrafo }}</p>
-                  </div>
-                </div>
-                <div class="col-lg-6 d-flex align-items-center justify-content-center">
-                  <div class="image-container">
-                    <img 
-                      :src="capaData.imagem" 
-                      :alt="capaData.descricaoImagem" 
-                      class="img-fluid rounded"
-                      :aria-label="capaData.descricaoImagem"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="row">
-              <div class="col-md-12">
-                <h1>{{ capaData.titulo }}</h1>
-              </div>
-            </div>
+        <div class="sus-card border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4" v-if="capaData">
+          <div class="col-lg-12 d-flex align-items-center justify-content-center">
+            <img :src="capaData.imagem" :alt="capaData.descricaoImagem" class="img-fluid"
+              :aria-label="capaData.descricaoImagem" />
+          </div>
+          <div class="bv-text d-flex col-md-8 col-lg-12 justify-content-center pb-3">
+            <h2 id="sus-titulo-home" class="py-2 m-0 align-content-center text-center">Seja bem-vindo(a) ao <strong>{{
+                capaData.titulo }}</strong>!
+            </h2>
+          </div>
+          <div class="mb-0">
+            <p id="sus-texto-home" class="message-text py-1 pt-1 pb-0 m-0" v-for="(paragrafo, index) in capaData.texto"
+              :key="index">{{ paragrafo }}</p>
           </div>
         </div>
-        
         <div v-if="loading" class="text-center py-5">
           <div class="br-loading"></div>
           <p>Carregando conteúdo...</p>
         </div>
       </section>
-      
+
       <!-- Cards de Navegação para capítulos -->
       <section id="links-home" class="mt-5">
-          <!-- <h2 class="h4 mb-4">Explore os capítulos</h2> -->
-          <div v-if="loadingCapitulos" class="text-center py-3">
-            <div class="br-loading small"></div>
-            <p>Carregando capítulos...</p>
+        <!-- <h2 class="h4 mb-4">Explore os capítulos</h2> -->
+        <div v-if="loadingCapitulos" class="text-center py-3">
+          <div class="br-loading small"></div>
+          <p>Carregando capítulos...</p>
+        </div>
+
+        <div v-else-if="error" class="alert alert-danger">
+          {{ error }}
+        </div>
+
+        <div v-else class="row">
+          <div v-for="capitulo in capitulos" :key="capitulo.id" class="col-lg-4 col-md-6 mb-4">
+            <CardNavegacao :card="{
+              id: capitulo.id,
+              titulo: capitulo.titulo,
+              descricao: '',
+              icone: capitulo.icone,
+              link: `/${capitulo.slug}`
+            }" />
           </div>
-          
-          <div v-else-if="error" class="alert alert-danger">
-            {{ error }}
-          </div>
-          
-          <div v-else class="row">
-            <div 
-              v-for="capitulo in capitulos" 
-              :key="capitulo.id" 
-              class="col-lg-4 col-md-6 mb-4"
-            >
-              <CardNavegacao 
-                :card="{
-                  id: capitulo.id,
-                  titulo: capitulo.titulo,
-                  descricao: capitulo.texto?.[0] || '',
-                  icone: capitulo.icone,
-                  link: `/${capitulo.slug}`
-                }" 
-              />
-            </div>
-          </div>
+        </div>
       </section>
     </div>
   </div>
@@ -88,16 +67,16 @@ const loadHomeData = async () => {
   try {
     loading.value = true
     loadingCapitulos.value = true
-    
+
     // Carregar dados do JSON
     await loadGuiaData()
-    
+
     // Obter dados da capa
     capaData.value = getCapaData()
-    
+
     // Obter capítulos para navegação
     capitulos.value = getCapitulos()
-    
+
   } catch (err) {
     console.error('Erro ao carregar dados da home:', err)
     error.value = 'Não foi possível carregar o conteúdo da página inicial.'

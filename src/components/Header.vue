@@ -112,7 +112,7 @@ const updatePageData = async () => {
 
     if (route.path === '/') {
       currentPage.value = 'Início';
-      breadcrumbs.value = []; // No breadcrumbs on home, just the static icon
+      breadcrumbs.value = [{ title: 'Início', to: '/' }];
     } else {
       breadcrumbs.value = generateBreadcrumbs(capituloSlug, secaoSlug, pontoSlug);
       if (breadcrumbs.value.length > 0) {

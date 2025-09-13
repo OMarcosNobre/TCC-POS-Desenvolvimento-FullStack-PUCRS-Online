@@ -73,7 +73,7 @@
                 :card="{
                   id: secao.id,
                   titulo: secao.titulo,
-                  descricao: secao.texto?.[0] || '',
+                  descricao: '',
                   icone: secao.icone,
                   link: `/${capitulo.slug}/${secao.slug}`
                 }" 

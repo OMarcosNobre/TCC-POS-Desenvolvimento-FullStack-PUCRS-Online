@@ -5,7 +5,7 @@
       "Que bom ter você aqui!",
       "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. Vamos fortalecer o cuidado com a saúde da população e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
     ],
-    "imagem": "/assets/capa_guia_clima.png",
+    "imagem": "/images/guia-mudanca-clima-logo.svg",
     "descricaoImagem": "marca do Guia de Mudanças Climáticas e Saúde"
   },
   "capitulos": [
@@ -17,7 +17,21 @@
       "texto": [
         "<h4>Introdução</h4>",
         "A equidade, é um dos princípios do SUS que, está profundamente relacionado às mudanças climáticas e contribui para superação das desigualdades geradas por injustiças e pelo racismo ambiental. As populações mais impactadas são as que, em geral, menos contribuem para a degradação ambiental.",
-        "No entanto, devido a processos históricos de opressão e exclusão, vivem e trabalham em condições que as expõem de forma desproporcional aos impactos das mudanças climáticas, como em territórios com infraestrutura urbana e habitacional precária, baixa qualidade do ar, maior exposição ao calor extremo, e vulnerabilidade a doenças transmissíveis, dentre outras."
+        "No entanto, devido a processos históricos de opressão e exclusão, vivem e trabalham em condições que as expõem de forma desproporcional aos impactos das mudanças climáticas, como em territórios com infraestrutura urbana e habitacional precária, baixa qualidade do ar, maior exposição ao calor extremo, e vulnerabilidade a doenças transmissíveis, dentre outras.",
+        "Essas populações são também as mais afetadas pelas consequências de desastres socioambientais, pela insegurança alimentar e nutricional, e pelas barreiras ao acesso a direitos sexuais e reprodutivos, entre outras dimensões da vulnerabilidade social. Diante desse cenário, é imperativo que a equidade seja adotada como eixo estruturante na formulação de políticas e ações voltadas para os impactos das mudanças climáticas sobre a saúde, contribuindo assim para a promoção da justiça climática.",
+        "<h4>Racismo ambiental</h4>",
+        "A expressão racismo ambiental foi criada na década de 1980 pelo Dr. Benjamin Franklin Chavis Jr., em meio a protestos contra depósitos de resíduos tóxicos no condado de Warren, no estado da Carolina do Norte (EUA), onde a maioria da população era negra.",
+        "Ainda hoje a estrutura racista da nossa sociedade, mantém pessoas negras, indígenas, moradoras de áreas periféricas, pessoas em situação de rua e em outras condições de vulnerabilidade vivendo, em sua maioria, em áreas de maior risco de enchentes, deslizamentos de terra, falta de acesso à água potável e ao saneamento básico etc. São essas também as populações mais afetadas pelos impactos das mudanças climáticas, embora não sejam as principais responsáveis pela sua intensificação (Invivo, 2022).",
+        "Essas comunidades geralmente também enfrentam maiores barreiras de acesso a medidas individuais de adaptação à crise climática, como, por exemplo, a instalação de ar condicionado em contextos de calor extremo. É importante salientar, no entanto, que, apesar das desigualdades, essas mesmas comunidades também desenvolvem estratégias resilientes e soluções locais de adaptação em seus territórios, a partir da construção de projetos coletivos, articulações intersetoriais e fortalecimento do desenvolvimento comunitário.",
+        "Dentre as iniciativas já documentadas, destacam-se projetos de reciclagem, hortas comunitárias e ações de educação popular. Essas respostas locais, embora fundamentais, não substituem o papel do Estado na formulação e implementação de políticas públicas de enfrentamento ao racismo ambiental, que assegurem a justiça climática e ambiental. Além dos fatores socioeconômicos, é importante ressaltar que condições de saúde prévias (comorbidades) e hábitos de vida também influenciam a vulnerabilidade aos efeitos climáticos.",
+        "Por fim, o acesso à informação qualificada e oportuna sobre medidas preventivas e de resposta a eventos climáticos extremos é fundamental para o enfrentamento individual e coletivo (BRASIL, 2024e).",
+        "<h4>Gênero e mudanças climáticas</h4>",
+        "Normas sociais, papeis atribuídos e relações de gênero, influenciam de forma decisiva tanto a vulnerabilidade, quanto a capacidade adaptativa, frente aos impactos das mudanças climáticas na saúde. A crise climática, associada ao aprofundamento das desigualdades sociais, é resultado direto da ação humana e da persistência de estruturas históricas de opressão, como o racismo e o colonialismo (Weaver; Gad; Zota, 2023).",
+        "As mulheres representam cerca de 70% dos 1,3 bilhões de pessoas que vivem atualmente em situação de extrema pobreza, e estão desproporcionalmente expostas os efeitos adversos das mudanças climáticas. Isso ocorre, em grande parte, devido às desigualdades estruturais que atravessam suas condições de vida, trabalho e saúde, agravando disparidades de gênero já existentes.",
+        "Durante eventos climáticos extremos, a mortalidade entre mulheres tende a ser maior, reflexo de desigualdades em mobilidade, acesso à informação, recursos econômicos e poder de decisão. As mudanças climáticas também amplificam riscos à saúde de pessoas pertencentes a minorias sexuais e de gênero   devido à discriminação institucionalizada, ao estigma e à violência de gênero, sobretudo em contextos de deslocamento, emergência humanitária e insegurança alimentar (Kilpatrick et al., 2024; Simmonds et al., 2022).",
+        "Assim, é essencial reconhecer que a intersecção entre gênero e mudanças climáticas, demanda políticas públicas sensíveis às desigualdades e baseadas na promoção dos direitos humanos. Incorporar essa perspectiva é indispensável para a construção de estratégias de adaptação e mitigação que sejam justas, inclusivas e eficazes.",
+        "<b>Vulnerabilidades intrínsecas</b>, associadas a características biológicas, fisiológicas, etárias ou individuais como crianças, gestantes, idosos e pessoas com doenças crônicas ou deficiência, que aumentam a suscetibilidade aos impactos climáticos;",
+        "<b>Vulnerabilidades socialmente produzidas</b>, que caracterizam grupos vulnerabilizados,  aqueles submetidos a condições historicamente construídas de desigualdade, exclusão e opressão. Nesse caso, a vulnerabilidade não está no indivíduo, mas em seu contexto social, político e econômico."
       ],
       "listas": [],
       "secoes": [
@@ -551,7 +565,9 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-users-medical",
-          "texto": [],
+          "texto": [
+            "O calor elevado pode ocasionar uma variedade de síndromes clínicas resultantes da interrupção da termorregulação em pessoas expostas. Essas síndromes variam desde uma gravidade leve como edema pelo calor, até gravidade alta no caso de insolação, com a presença de uma disfunção termorreguladora grave."
+          ],
           "listas": [],
           "pontos": []
         },

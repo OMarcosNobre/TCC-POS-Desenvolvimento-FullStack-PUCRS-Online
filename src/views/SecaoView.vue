@@ -73,7 +73,7 @@
                 :card="{
                   id: ponto.id,
                   titulo: ponto.titulo,
-                  descricao: ponto.texto?.[0] || '',
+                  descricao: '',
                   icone: ponto.icone,
                   link: `/${route.params.capituloSlug}/${secao.slug}/${ponto.slug}`
                 }" 

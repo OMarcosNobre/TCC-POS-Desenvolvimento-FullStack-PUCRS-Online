@@ -14,12 +14,14 @@
   --color-sus-default: #265bd8;
   --color-sus-light: #e5efff;
   --color-sus-dark: #002de0;
-  --color-sus-hover: #d7daff;
+  --color-sus-hover: #e5efff;
   --background-dark: #dfe4fd;
   --color-sus-medium: #d7daff;
   --color-sus-submenu: #f1f9ff;
   --color-sus-black:#0b0b0b;
   --color-sus-black:#0b0b0b;
+  --color-sus-white:#ffffff;
+  --color-sus-shadow: rgba(38, 91, 216, 0.2);
 
   
   /* Cores de interação */
@@ -180,6 +182,11 @@
    COMPONENTES PERSONALIZADOS
    ========================================================================== */
 /* Cards */
+
+.card-header {
+  min-height: 68px;
+}
+
 .border-acessivel {
   border: 1px solid var(--border-dark);
   box-shadow: 0 3px 3px 0 var(--border-default);
@@ -330,6 +337,7 @@
   /* margin-bottom: var(--spacing-scale-2x); */
   max-width: 100%;
   gap: 24px;
+  height: 100%;
 }
 
 /* Seções com altura mínima */
@@ -493,7 +501,9 @@ a.br-item:not(:disabled):hover {
 
   .sidebar-menu {
     display: block !important;
-    top: 272px; 
+    position: fixed;
+    top: var(--header-height); 
+    height: calc(100vh - var(--header-height));
     background-color: #ffffff;
   }
 
@@ -504,6 +514,41 @@ a.br-item:not(:disabled):hover {
     position: static;
     color: var(--color-sus-default) !important;
   }
+
+/* Estado padrão (já existente) */
+.sidebar-button {
+  background-color: var(--color-sus-light);
+  color: var(--color-sus-white);
+}
+
+/* Estado ativo (quando clicado/selecionado) */
+.sidebar-button:active,
+.sidebar-button.active {
+  background-color: var(--color-sus-default);
+  color: var(--color-sus-white);
+  transform: translateY(1px);
+}
+
+/* Estado hover (quando o mouse está sobre o botão) */
+.sidebar-button:hover {
+  background-color: var(--color-sus-hover);
+  color: var(--color-sus-white);
+  cursor: pointer;
+}
+
+/* Estado active + hover (quando clicado e com mouse sobre) */
+.sidebar-button:active:hover,
+.sidebar-button.active:hover {
+  background-color: var(--color-sus-dark);
+  color: var(--color-sus-white);
+}
+
+/* Estado focus (quando navegando com teclado) */
+.sidebar-button:focus {
+  outline: 2px solid var(--color-sus-dark);
+  outline-offset: 2px;
+}
+
 }
 
 @media (max-width: 1280px) {
@@ -553,7 +598,8 @@ a.br-item:not(:disabled):hover {
     margin-left: -40px;
     opacity: 1;
     transform: translateX(0);
-    top: 272px; 
+    top: var(--header-height); 
+    height: calc(100vh - var(--header-height));
     background-color: #ffffff;
   }
 
