@@ -320,6 +320,29 @@ onMounted(loadNavigationData);
 
   .agnostic-sidebar.show {
     transform: translateX(0);
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
   }
 }
+
+@media (max-width: 1279.98px) {
+  .agnostic-sidebar {
+    display: none;
+  }
+
+  .agnostic-sidebar.show {
+    display: block;
+    position: fixed;
+    overflow-y: auto;
+    top: 116px;
+    left: 0;
+    z-index: 9999;
+    height: 100vh;
+    max-height: calc(100vh - 120px);
+    width: 100%;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+    background-color: var(--bg-pure-white);
+
+  }
+}
+
 </style>
