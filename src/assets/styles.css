@@ -225,11 +225,33 @@
   height: 40px;
 }
 
-
 /* Classes de cor */
 .tcolor-orange,
 .laranja {
   color: var(--color-sus-default);
+}
+
+/* Reset para h4 dentro do seu conteúdo */
+.card-info-text-block h4 {
+  margin: 0;
+  padding: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  /* border-bottom: 2px solid #dee2e6; */
+  color: var(--color-sus-black);
+}
+
+.sus-card-info h4 {
+  color: var(--color-sus-black);
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin: 0px;
+  padding: 0px;
+}
+
+.sus-card-info {
+  background-color: var(--color-sus-white);
+  /*border-left: 4px solid #1351b4;*/
 }
 
 /* ==========================================================================

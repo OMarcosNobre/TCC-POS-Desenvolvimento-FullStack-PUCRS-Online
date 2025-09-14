@@ -28,7 +28,7 @@
         <section v-if="secao.texto && secao.texto.length > 0" class="mb-5">
           <div class="sus-card-info border-acessivel rounder-md p-4 mb-4">
             <div v-for="(paragrafo, index) in secao.texto" :key="index" class="card-info-text-block">
-              <div v-html="paragrafo"></div>
+              <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
             </div>
           </div>
         </section>
@@ -36,10 +36,10 @@
         <!-- Listas -->
         <section v-if="secao.listas && secao.listas.length > 0" class="mb-5">
           <div v-for="(lista, index) in secao.listas" :key="`lista-${index}`" class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <h4 class="h5 mb-3">{{ lista.titulo }}</h4>
+            <h4 class="mb-0">{{ lista.titulo }}</h4>
             <ul class="mb-0">
-              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-2">
-                {{ item }}
+              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-1">
+                <p class="mb-0">{{ item }}</p>
               </li>
             </ul>
           </div>
@@ -79,10 +79,10 @@
         </section>
 
         <!-- Mensagem se não houver pontos -->
-        <div v-else class="alert alert-info">
+        <!-- <div v-else class="alert alert-info">
           <i class="fas fa-info-circle me-2"></i>
           Esta seção não possui pontos.
-        </div>
+        </div> -->
       </div>
     </div>
   </div>
@@ -137,16 +137,6 @@ onMounted(() => {
 
 .breadcrumb-item + .breadcrumb-item::before {
   content: "›";
-}
-
-.sus-card-info {
-  background-color: #f8f9fa;
-  border-left: 4px solid #28a745;
-}
-
-.sus-card-info h4 {
-  color: #28a745;
-  font-weight: 600;
 }
 
 .sus-card-info ul {

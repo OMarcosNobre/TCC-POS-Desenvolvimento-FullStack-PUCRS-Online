@@ -28,7 +28,7 @@
         <section v-if="capitulo.texto && capitulo.texto.length > 0" class="mb-5">
           <div class="sus-card-info border-acessivel rounder-md p-4 mb-4">
             <div v-for="(paragrafo, index) in capitulo.texto" :key="index" class="card-info-text-block">
-              <div v-html="paragrafo"></div>
+              <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
             </div>
           </div>
         </section>
@@ -36,10 +36,10 @@
         <!-- Listas -->
         <section v-if="capitulo.listas && capitulo.listas.length > 0" class="mb-5">
           <div v-for="(lista, index) in capitulo.listas" :key="`lista-${index}`" class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <h4 class="h5 mb-3">{{ lista.titulo }}</h4>
+            <h4 class="mb-0">{{ lista.titulo }}</h4>
             <ul class="mb-0">
-              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-2">
-                {{ item }}
+              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-1">
+                <p class="mb-0">{{ item }}</p>
               </li>
             </ul>
           </div>
@@ -141,16 +141,6 @@ onMounted(() => {
   content: "›";
 }
 
-.sus-card-info {
-  background-color: #f8f9fa;
-  border-left: 4px solid #1351b4;
-}
-
-.sus-card-info h4 {
-  color: #1351b4;
-  font-weight: 600;
-}
-
 .sus-card-info ul {
   padding-left: 1.5rem;
 }
@@ -169,10 +159,4 @@ onMounted(() => {
   font-weight: 700;
 }
 
-.h4 {
-  color: #1351b4;
-  font-weight: 600;
-  border-bottom: 2px solid #dee2e6;
-  padding-bottom: 0.5rem;
-}
 </style>

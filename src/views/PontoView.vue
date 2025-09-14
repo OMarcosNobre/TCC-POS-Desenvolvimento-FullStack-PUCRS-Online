@@ -1,6 +1,6 @@
 <template>
   <div class="main-content">
-    <div class="container-lg">
+    <div class="container-lg px-0 py-0">
       <!-- Conteúdo do ponto -->
       <div v-if="loading" class="text-center py-5">
         <div class="br-loading"></div>
@@ -28,7 +28,7 @@
         <section v-if="ponto.texto && ponto.texto.length > 0" class="mb-5">
           <div class="sus-card-info border-acessivel rounder-md p-4 mb-4">
             <div v-for="(paragrafo, index) in ponto.texto" :key="index" class="card-info-text-block">
-              <div v-html="paragrafo"></div>
+              <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
             </div>
           </div>
         </section>
@@ -36,10 +36,10 @@
         <!-- Listas -->
         <section v-if="ponto.listas && ponto.listas.length > 0" class="mb-5">
           <div v-for="(lista, index) in ponto.listas" :key="`lista-${index}`" class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <h4 class="h5 mb-3">{{ lista.titulo }}</h4>
+            <h4 class="mb-0">{{ lista.titulo }}</h4>
             <ul class="mb-0">
               <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-2">
-                {{ item }}
+                <p class="mb-0">{{ item }}</p>
               </li>
             </ul>
           </div>
@@ -59,12 +59,6 @@
             </p>
           </div>
         </section>
-
-        <!-- Mensagem de finalização -->
-        <div class="alert alert-success mt-5">
-          <i class="fas fa-check-circle me-2"></i>
-          Você chegou ao final deste conteúdo. Use o menu lateral para navegar para outras seções.
-        </div>
       </div>
     </div>
   </div>
@@ -122,16 +116,6 @@ onMounted(() => {
 
 .breadcrumb-item + .breadcrumb-item::before {
   content: "›";
-}
-
-.sus-card-info {
-  background-color: #f8f9fa;
-  border-left: 4px solid #6f42c1;
-}
-
-.sus-card-info h4 {
-  color: #6f42c1;
-  font-weight: 600;
 }
 
 .sus-card-info ul {
