@@ -18,16 +18,16 @@
               :key="index">{{ paragrafo }}</p>
           </div>
         </div>
-        <div v-if="loading" class="text-center py-5">
+        <div v-if="loading" class="text-center py-5" style="height: 260px; width: 100%; display: flex; justify-content: center; align-items: center; background-color: #f8f9fa;">
           <div class="br-loading"></div>
           <p>Carregando conteúdo...</p>
         </div>
       </section>
 
       <!-- Cards de Navegação para capítulos -->
-      <section id="links-home" class="mt-5">
+      <section id="links-home" class="mt-0 px-0 py-0">
         <!-- <h2 class="h4 mb-4">Explore os capítulos</h2> -->
-        <div v-if="loadingCapitulos" class="text-center py-3">
+        <div v-if="loadingCapitulos" class="text-center py-3" style="height: 260px; width: 100%; display: flex; justify-content: center; align-items: center; background-color: #f8f9fa;">
           <div class="br-loading small"></div>
           <p>Carregando capítulos...</p>
         </div>

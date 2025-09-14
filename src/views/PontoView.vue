@@ -17,12 +17,12 @@
 
       <div v-else>
         <!-- Cabeçalho do ponto -->
-        <header class="mb-5">
+        <!-- <header class="mb-5">
           <div class="d-flex align-items-center mb-3">
             <i :class="[ponto.icone, 'fa-2x', 'text-primary', 'me-3']"></i>
             <h1 class="h2 mb-0">{{ ponto.titulo }}</h1>
           </div>
-        </header>
+        </header> -->
 
         <!-- Conteúdo textual -->
         <section v-if="ponto.texto && ponto.texto.length > 0" class="mb-5">

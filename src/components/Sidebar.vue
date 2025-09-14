@@ -202,7 +202,9 @@ const checkStickyBehavior = () => {
     
     // Se a altura do sidebar for menor que a altura do conteúdo principal,
     // não precisa de sticky pois não vai sobrepor o footer
-    shouldSticky.value = sidebarHeight > bodyMainHeight;
+    // shouldSticky.value = sidebarHeight > bodyMainHeight;
+    const availableHeight = window.innerHeight - headerHeight - footerHeight;
+    shouldSticky.value = sidebarHeight > availableHeight;
   });
 };
 

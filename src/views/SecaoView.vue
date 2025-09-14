@@ -1,6 +1,6 @@
 <template>
   <div class="main-content">
-    <div class="container-lg">
+    <div class="container-lg px-0 py-0">
       <!-- Conteúdo da seção -->
       <div v-if="loading" class="text-center py-5">
         <div class="br-loading"></div>
@@ -17,12 +17,12 @@
 
       <div v-else>
         <!-- Cabeçalho da seção -->
-        <header class="mb-5">
+        <!-- <header class="mb-5">
           <div class="d-flex align-items-center mb-3">
             <i :class="[secao.icone, 'fa-2x', 'text-primary', 'me-3']"></i>
             <h1 class="h2 mb-0">{{ secao.titulo }}</h1>
           </div>
-        </header>
+        </header> -->
 
         <!-- Conteúdo textual -->
         <section v-if="secao.texto && secao.texto.length > 0" class="mb-5">
@@ -61,14 +61,10 @@
         </section>
 
         <!-- Cards de navegação para pontos -->
-        <section v-if="secao.pontos && secao.pontos.length > 0" class="mt-5">
-          <h2 class="h4 mb-4">Pontos</h2>
-          <div class="row">
-            <div 
-              v-for="ponto in secao.pontos" 
-              :key="ponto.id" 
-              class="col-lg-4 col-md-6 mb-4"
-            >
+        <section v-if="secao.pontos && secao.pontos.length > 0" class="mt-0">
+          <!-- <h2 class="h4 mb-4">Pontos</h2> -->
+          <div class="cards-wrapper">
+            <div v-for="ponto in secao.pontos" :key="ponto.id">
               <CardNavegacao 
                 :card="{
                   id: ponto.id,
