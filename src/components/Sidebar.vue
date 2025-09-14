@@ -1,5 +1,5 @@
 <template>
-    <div :class="['agnostic-sidebar', { 'show': isOpen }]">
+    <div :class="['agnostic-sidebar', { 'show': isOpen, 'sticky-disabled': !shouldSticky }]">
       <div class="agnostic-menu-container">
         <nav class="agnostic-menu-body">
 
@@ -10,7 +10,7 @@
 
           <ul v-else class="agnostic-menu-list">
             <li role="none">
-              <router-link to="/" class="agnostic-menu-item" :class="{ 'active': route.path === '/' }">
+              <router-link to="/" class="agnostic-menu-item" :class="{ 'active': route.path === '/' }" @click="onMenuItemClick">
                 <i class="fas fa-home"></i>
                 <span class="content">Início</span>
               </router-link>
@@ -37,7 +37,7 @@
                     <i :class="['fas', secao.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
                   </a>
                   <router-link v-else :to="`/${capitulo.slug}/${secao.slug}`" class="agnostic-menu-item"
-                    :class="{ 'active': route.params.secaoSlug === secao.slug }">
+                    :class="{ 'active': route.params.secaoSlug === secao.slug }" @click="onMenuItemClick">
                     <i :class="[secao.icone]"></i>
                     <span class="content">{{ secao.titulo }}</span>
                   </router-link>
@@ -45,7 +45,7 @@
                   <ul v-if="secao.children && secao.children.length > 0 && secao.isOpen" class="agnostic-submenu mb-0">
                     <li v-for="ponto in secao.children" :key="ponto.id" role="none">
                       <router-link :to="`/${capitulo.slug}/${secao.slug}/${ponto.slug}`" class="agnostic-menu-item"
-                        :class="{ 'active': route.params.pontoSlug === ponto.slug }">
+                        :class="{ 'active': route.params.pontoSlug === ponto.slug }" @click="onMenuItemClick">
                         <i :class="[ponto.icone || 'fas fa-circle']"></i>
                         <span class="content">{{ ponto.titulo }}</span>
                       </router-link>
@@ -58,19 +58,19 @@
 
           <ul class="agnostic-menu-list pt-3">
             <li role="none">
-              <router-link class="agnostic-menu-item" to="/ajuda" role="menuitem">
+              <router-link class="agnostic-menu-item" to="/ajuda" role="menuitem" @click="onMenuItemClick">
                 <i class="fas fa-question-circle"></i>
                 <span class="content">Ajuda</span>
               </router-link>
             </li>
             <li role="none">
-              <router-link class="agnostic-menu-item" to="/dicionario" role="menuitem">
+              <router-link class="agnostic-menu-item" to="/dicionario" role="menuitem" @click="onMenuItemClick">
                 <i class="fas fa-book"></i>
                 <span class="content">Dicionário de termos</span>
               </router-link>
             </li>
             <li role="none">
-              <router-link class="agnostic-menu-item" to="/regras" role="menuitem">
+              <router-link class="agnostic-menu-item" to="/regras" role="menuitem" @click="onMenuItemClick">
                 <i class="fas fa-file-alt"></i>
                 <span class="content">Regras de uso</span>
               </router-link>
@@ -82,16 +82,22 @@
 </template>
 
 <script setup>
-import { ref, onMounted, watch, nextTick } from 'vue'
+import { ref, onMounted, watch, nextTick, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { getNavigationStructure, loadGuiaData } from '../services/dataService'
 
 const props = defineProps({ isOpen: Boolean })
+const emit = defineEmits(['menu-item-clicked'])
 const route = useRoute()
 const router = useRouter()
 
+const onMenuItemClick = () => {
+  emit('menu-item-clicked')
+}
+
 const navigationStructure = ref([])
 const loading = ref(true)
+const shouldSticky = ref(true)
 
 const loadNavigationData = async () => {
   try {
@@ -125,6 +131,7 @@ const closeAllChildren = (item) => {
 };
 
 const handleMenuClick = (clickedItem, path) => {
+  onMenuItemClick();
   if (clickedItem.isOpen) {
     if (route.path !== path) {
       router.push(path);
@@ -158,6 +165,7 @@ const handleMenuClick = (clickedItem, path) => {
       router.push(path);
     }
   });
+
 };
 
 watch(() => route.path, () => {
@@ -181,7 +189,35 @@ watch(() => route.path, () => {
   });
 }, { immediate: true });
 
-onMounted(loadNavigationData);
+// Função simples para verificar se deve aplicar sticky
+const checkStickyBehavior = () => {
+  nextTick(() => {
+    const sidebar = document.querySelector('.agnostic-sidebar');
+    const bodyMain = document.querySelector('#body-main');
+    
+    if (!sidebar || !bodyMain) return;
+    
+    const sidebarHeight = sidebar.scrollHeight;
+    const bodyMainHeight = bodyMain.scrollHeight;
+    
+    // Se a altura do sidebar for menor que a altura do conteúdo principal,
+    // não precisa de sticky pois não vai sobrepor o footer
+    shouldSticky.value = sidebarHeight > bodyMainHeight;
+  });
+};
+
+// Verifica o comportamento sticky quando a navegação carrega
+watch(() => navigationStructure.value, () => {
+  nextTick(() => {
+    checkStickyBehavior();
+  });
+}, { deep: true });
+
+onMounted(() => {
+  loadNavigationData();
+  // Verifica após um pequeno delay para garantir que o DOM esteja renderizado
+  setTimeout(checkStickyBehavior, 100);
+});
 </script>
 
 <style scoped>
@@ -190,9 +226,20 @@ onMounted(loadNavigationData);
   position: sticky;
   top: var(--header-height);
   height: auto;
-  max-height: calc(100vh - 123px - 160px);
+  max-height: calc(100vh - var(--header-height) - 1px);
+  /*max-height: calc(100vh - var(--header-height) - 160px);*/
   overflow-y: auto;
   background-color: var(--bg-pure-white);
+}
+
+/* Previne que o sidebar suba quando o conteúdo é curto */
+.agnostic-sidebar.sticky-disabled {
+  position: static;
+  max-height: none;
+}
+
+.agnostic-sidebar:has(.agnostic-menu-list:not(:empty)) {
+  align-self: flex-start;
 }
 
 .agnostic-menu-container,

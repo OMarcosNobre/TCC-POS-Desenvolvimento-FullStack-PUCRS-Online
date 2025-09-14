@@ -82,14 +82,6 @@
   position: relative;
 }
 
-/* Barra lateral */
-.navbar-sticky {
-  position: sticky;
-  top: 0;
-  height: 100vh;
-  overflow-y: auto;
-  background-color: var(--bg-pure-white);
-}
 
 /* Conteúdo principal */
 .col-md-9 {
@@ -357,45 +349,6 @@ section {
   }
 }
 
-/* ==========================================================================
-   BACKGROUNDS GRADIENTES
-   ========================================================================== */
-.bg-gradient-blue-vivid {
-  background-image: linear-gradient(var(--blue-vivid-5), var(--pure-0));
-}
-
-.bg-gradient-mint-cool {
-  background-image: linear-gradient(
-    to bottom,
-    var(--mint-cool-5),
-    var(--pure-0)
-  );
-}
-
-.bg-gradient-indigo-cool-vivid {
-  background-image: linear-gradient(
-    to bottom,
-    var(--indigo-cool-vivid-5),
-    var(--pure-0)
-  );
-}
-
-.bg-gradient-cyan-vivid {
-  background: linear-gradient(
-    to bottom right,
-    var(--pure-0),
-    var(--cyan-vivid-5),
-    var(--cyan-vivid-20)
-  );
-}
-
-.bg-card-pesquisa {
-  background: linear-gradient(
-    135deg,
-    rgb(148, 226, 240, 0.36),
-    rgb(1, 193, 214, 0.36)
-  );
-}
 
 .message-title {
 font-weight: var(--font-weight-medium);
@@ -480,16 +433,6 @@ a.br-item:not(:disabled):hover {
    ========================================================================== */
 
 @media (min-width: 1280px) {
-  /* Barra lateral */
-  .navbar-sticky {
-    position: sticky;
-    top: var(--header-height);
-    height: auto;
-    max-height: calc(100vh - var(--header-height) - 160px);
-    overflow-y: auto;
-    background-color: var(--bg-pure-white);
-  }
-
   .header-menu-trigger {
     display: none !important;
   }
@@ -499,14 +442,6 @@ a.br-item:not(:disabled):hover {
     max-width: 75%;
   }
 
-  .sidebar-menu {
-    display: block !important;
-    position: fixed;
-    top: var(--header-height); 
-    height: calc(100vh - var(--header-height));
-    background-color: #ffffff;
-  }
-
   .br-list-a {
     box-shadow: none;
     display: flex;
@@ -514,41 +449,6 @@ a.br-item:not(:disabled):hover {
     position: static;
     color: var(--color-sus-default) !important;
   }
-
-/* Estado padrão (já existente) */
-.sidebar-button {
-  background-color: var(--color-sus-light);
-  color: var(--color-sus-white);
-}
-
-/* Estado ativo (quando clicado/selecionado) */
-.sidebar-button:active,
-.sidebar-button.active {
-  background-color: var(--color-sus-default);
-  color: var(--color-sus-white);
-  transform: translateY(1px);
-}
-
-/* Estado hover (quando o mouse está sobre o botão) */
-.sidebar-button:hover {
-  background-color: var(--color-sus-hover);
-  color: var(--color-sus-white);
-  cursor: pointer;
-}
-
-/* Estado active + hover (quando clicado e com mouse sobre) */
-.sidebar-button:active:hover,
-.sidebar-button.active:hover {
-  background-color: var(--color-sus-dark);
-  color: var(--color-sus-white);
-}
-
-/* Estado focus (quando navegando com teclado) */
-.sidebar-button:focus {
-  outline: 2px solid var(--color-sus-dark);
-  outline-offset: 2px;
-}
-
 }
 
 @media (max-width: 1280px) {
@@ -581,26 +481,6 @@ a.br-item:not(:disabled):hover {
 
   .sub-header {
     margin-top: var(--sub-header-mg-top-mobile);
-  }
-
-  .sidebar-menu {
-    display: none;
-    transition: opacity 0.3s, transform 0.3s;
-    opacity: 0;
-    transform: translateX(-20px);
-  }
-  
-  .sidebar-menu.show {
-    display: block;
-    z-index: 2001;
-    position: fixed;
-    margin-top: -152px;
-    margin-left: -40px;
-    opacity: 1;
-    transform: translateX(0);
-    top: var(--header-height); 
-    height: calc(100vh - var(--header-height));
-    background-color: #ffffff;
   }
 
   .respo-hidder-a {
@@ -663,85 +543,4 @@ a.br-item:not(:disabled):hover {
   #home-componentes img {
     min-height: auto;
   }
-
-  .img-wc-mobile {
-    display: block;
-  }
-
-  .img-wc {
-    display: none;
-  }
-
-  .sidebar-menu.show {  
-    margin-left: -8px !important;
-  }
-}
-
-@media (min-width: 576px) {
-  .img-wc-mobile {
-    display: none;
-  }
-
-  .img-wc {
-    display: block;
-  }
-}
-
-/* ==========================================================================
-   SOBRESCRITAS DE ESTILO PARA MENU SIDEBAR (SUS)
-   ========================================================================== */
-#sidebar-menu.sus-sidebar-menu {
-  background-color: var(--bg-pure-white); /* Garante que o fundo do sidebar seja branco */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu a.menu-item {
-  color: var(--color-sus-default); /* Cor do texto padrão do item de menu */
-  background-color: var(--bg-pure-white); /* Fundo padrão do item de menu */
-  border: 1px solid var(--border-default); /* Borda padrão */
-  box-shadow: none; /* Remove qualquer sombra padrão do gov.br */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu .menu-item:hover {
-  background-color: var(--color-sus-hover) !important; /* Fundo ao passar o mouse */
-  color: var(--color-sus-dark) !important; /* Cor do texto ao passar o mouse */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu a.menu-item.router-link-active,
-#sidebar-menu.sus-sidebar-menu .br-menu a.menu-item.router-link-exact-active {
-  background-color: var(--color-sus-default) !important; /* Fundo do item ativo */
-  color: var(--bg-pure-white) !important; /* Cor do texto do item ativo */
-  border-color: var(--color-sus-default) !important; /* Borda do item ativo */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu .submenu {
-  background-color: var(--color-sus-submenu) !important; /* Fundo do submenu */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu .menu-body .menu-folder > .menu-item + ul {
-  background-color: var(--color-sus-submenu) !important; /* Fundo do submenu aninhado */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item {
-  color: var(--color-sus-dark); /* Cor do texto dos itens do submenu */
-  background-color: transparent !important; /* Fundo transparente para itens do submenu */
-  border: none !important; /* Remove borda dos itens do submenu */
-  box-shadow: none !important; /* Remove sombra dos itens do submenu */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item:hover {
-  background-color: var(--color-sus-light) !important; /* Fundo ao passar o mouse nos itens do submenu */
-  color: var(--color-sus-dark) !important; /* Cor do texto ao passar o mouse nos itens do submenu */
-}
-
-#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item.router-link-active,
-#sidebar-menu.sus-sidebar-menu .br-menu .submenu .menu-item.router-link-exact-active {
-  background-color: var(--color-sus-default) !important; /* Fundo do item ativo no submenu */
-  color: var(--bg-pure-white) !important; /* Cor do texto do item ativo no submenu */
-}
-
-
-.br-menu a.menu-item:not(:disabled).active {
-    --interactive: var(--bg-pure-white);
-    --interactive-rgb: var(--bg-pure-white);
-    background-color: var(--color-sus-default);
 }
