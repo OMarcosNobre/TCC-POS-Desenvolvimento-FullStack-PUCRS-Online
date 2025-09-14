@@ -56,7 +56,7 @@
             </li>
           </ul>
 
-          <ul class="agnostic-menu-list pt-3">
+          <!-- <ul class="agnostic-menu-list pt-3">
             <li role="none">
               <router-link class="agnostic-menu-item" to="/ajuda" role="menuitem" @click="onMenuItemClick">
                 <i class="fas fa-question-circle"></i>
@@ -75,7 +75,7 @@
                 <span class="content">Regras de uso</span>
               </router-link>
             </li>
-          </ul>
+          </ul> -->
         </nav>
       </div>
     </div>

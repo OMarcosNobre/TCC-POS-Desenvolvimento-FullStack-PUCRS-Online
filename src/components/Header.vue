@@ -11,26 +11,30 @@
           <div class="header-sign">Ministério da Saúde</div>
         </div>
         <div class="header-actions">
-          <div class="header-links dropdown respo-hidder-a">
+          <!-- <div class="header-links dropdown respo-hidder-a">
             <div class="br-list-a">
                 <a class="br-item" href="javascript:void(0)">Ajuda</a><a class="br-item"
                 href="javascript:void(0)">Dicionário de Termos</a><a class="br-item" href="javascript:void(0)">Regras de Uso</a>
             </div>
           </div>
-          <span class="br-divider vertical mx-half mx-sm-1 respo-hidder-a"></span>
+          <span class="br-divider vertical mx-half mx-sm-1 respo-hidder-a"></span> -->
+          <a class="link-contraste" id="setConstrast">
+						<span class="fas fa-adjust" aria-hidden="true"></span>
+						<span class="sr-only">Mudar para o modo de alto contraste</span>
+					</a>
           <div class="header-search-trigger">
             <button class="br-button circle" type="button" aria-label="Abrir Busca" data-toggle="search"
               data-target=".header-search"><i class="fas fa-search" aria-hidden="true"></i>
             </button>
           </div>
-          <div class="header-login">
+          <!-- <div class="header-login">
             <div class="header-sign-in">
               <button class="br-sign-in small" type="button" data-trigger="login"><i class="fas fa-user"
                   aria-hidden="true"></i><span class="d-sm-inline">Entrar</span>
               </button>
             </div>
             <div class="header-avatar"></div>
-          </div>
+          </div> -->
         </div>
       </div>
       <div class="header-bottom">
