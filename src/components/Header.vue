@@ -18,7 +18,7 @@
             </div>
           </div>
           <span class="br-divider vertical mx-half mx-sm-1 respo-hidder-a"></span> -->
-          <a class="link-contraste" id="setConstrast" @click="toggleHighContrast">
+          <a class="link-contraste rounded-full" id="setConstrast" @click="toggleHighContrast">
 						<span class="fas fa-adjust" aria-hidden="true"></span>
 						<span class="sr-only">Mudar para o modo de alto contraste</span>
 					</a>
