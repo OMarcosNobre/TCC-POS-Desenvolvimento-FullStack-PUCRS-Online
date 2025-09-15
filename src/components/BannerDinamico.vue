@@ -9,7 +9,7 @@
       {{ error }}
     </div>
     
-    <div v-else class="sus-card d-flex border-acessivel text-center text-sm-left rounder-md py-4 px-2 mb-4">
+    <div v-else class="sus-card-info d-flex border-acessivel text-center text-sm-left rounder-md py-4 px-2 mb-4">
       <div id="capa-home" class="bv-image d-flex justify-content-center align-items-center col-md-5">
         <img 
           :src="bannerData.image" 

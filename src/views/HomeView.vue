@@ -3,20 +3,16 @@
     <div>
       <!-- Banner com conteúdo da capa -->
       <section id="boas-vindas">
-        <div class="sus-card border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4" v-if="capaData">
+        <div class="sus-card-info border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4" v-if="capaData">
           <div class="col-lg-12 d-flex align-items-center justify-content-center">
             <img :src="capaData.imagem" :alt="capaData.descricaoImagem" class="img-fluid"
               :aria-label="capaData.descricaoImagem" />
           </div>
-          <div class="bv-text d-flex col-md-8 col-lg-12 justify-content-center pb-3">
-            <h2 id="sus-titulo-home" class="py-2 m-0 align-content-center text-center">Seja bem-vindo(a) ao <strong>{{
-                capaData.titulo }}</strong>!
-            </h2>
-          </div>
-          <div class="mb-0">
-            <p id="sus-texto-home" class="message-text py-1 pt-1 pb-0 m-0" v-for="(paragrafo, index) in capaData.texto"
-              :key="index">{{ paragrafo }}</p>
-          </div>
+          <h2 id="sus-titulo-home" class="py-0 m-0 align-content-center text-center">Seja bem-vindo(a) ao <strong>{{
+              capaData.titulo }}</strong>!
+          </h2>
+          <p id="sus-texto-home" class="message-text py-0 pt-0 pb-0 m-0" v-for="(paragrafo, index) in capaData.texto"
+          :key="index">{{ paragrafo }}</p>
         </div>
         <div v-if="loading" class="text-center py-5" style="height: 260px; width: 100%; display: flex; justify-content: center; align-items: center; background-color: #f8f9fa;">
           <div class="br-loading"></div>

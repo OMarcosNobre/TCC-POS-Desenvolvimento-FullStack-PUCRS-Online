@@ -149,6 +149,12 @@ const updatePageData = async () => {
     if (route.path === '/') {
       currentPage.value = 'Início';
       breadcrumbs.value = [{ title: 'Início', to: '/' }];
+    } else if (route.path === '/busca') {
+      currentPage.value = 'Resultados da Busca';
+      breadcrumbs.value = [
+        { title: 'Início', to: '/' },
+        { title: 'Busca', to: '/busca' }
+      ];
     } else {
       breadcrumbs.value = generateBreadcrumbs(capituloSlug, secaoSlug, pontoSlug);
       if (breadcrumbs.value.length > 0) {
