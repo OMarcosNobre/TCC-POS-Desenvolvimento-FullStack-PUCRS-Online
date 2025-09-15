@@ -5,7 +5,7 @@
       <section id="boas-vindas">
         <div class="sus-card-info border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4" v-if="capaData">
           <div class="col-lg-12 d-flex align-items-center justify-content-center">
-            <img :src="capaData.imagem" :alt="capaData.descricaoImagem" class="img-fluid"
+            <img :src="capaData.imagem" :alt="capaData.descricaoImagem" class="img-fluid col-11 col-md-9 col-lg-7 col-xl-6 mb-3 mb-md-0 me-md-4"
               :aria-label="capaData.descricaoImagem" />
           </div>
           <h2 id="sus-titulo-home" class="py-0 m-0 align-content-center text-center">Seja bem-vindo(a) ao <strong>{{
