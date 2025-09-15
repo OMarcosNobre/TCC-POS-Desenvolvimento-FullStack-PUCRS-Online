@@ -51,9 +51,16 @@
         <div class="header-search" id="main-searchbox">
           <div class="br-input has-icon">
             <label for="searchbox">Texto da pesquisa</label>
-            <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?" />
-            <button class="br-button circle small laranja" type="button" aria-label="Pesquisar"><i
-                class="fas fa-search" aria-hidden="true"></i>
+            <input 
+              id="searchbox" 
+              class="sus-input-field" 
+              type="text" 
+              placeholder="O que você procura?" 
+              v-model="searchTerm"
+              @keypress="handleKeyPress"
+            />
+            <button class="br-button circle small laranja" type="button" aria-label="Pesquisar" @click="handleSearchClick">
+              <i class="fas fa-search" aria-hidden="true"></i>
             </button>
           </div>
           <button class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
@@ -100,14 +107,16 @@
 
 <script setup>
 import { ref, watch, onMounted } from 'vue';
-import { useRoute } from 'vue-router';
+import { useRoute, useRouter } from 'vue-router';
 import { loadGuiaData, generateBreadcrumbs } from '../services/dataService';
 
 const emit = defineEmits(['toggle-sidebar']);
 const route = useRoute();
+const router = useRouter();
 const currentPage = ref('Início');
 const breadcrumbs = ref([]);
 const isHighContrast = ref(false);
+const searchTerm = ref('');
 
 // Função para alternar o tema de alto contraste
 const toggleHighContrast = () => {
@@ -157,6 +166,30 @@ const updatePageData = async () => {
 };
 
 watch(() => route.path, updatePageData, { immediate: true });
+
+// Função para executar a busca
+const performSearch = () => {
+  const term = searchTerm.value.trim();
+  if (!term) return;
+
+  // Navegar para a página de resultados
+  router.push({
+    path: '/busca',
+    query: { q: term }
+  });
+};
+
+// Handler para tecla Enter no input
+const handleKeyPress = (event) => {
+  if (event.key === 'Enter') {
+    performSearch();
+  }
+};
+
+// Handler para clique no botão de pesquisa
+const handleSearchClick = () => {
+  performSearch();
+};
 
 onMounted(() => {
   updatePageData();
