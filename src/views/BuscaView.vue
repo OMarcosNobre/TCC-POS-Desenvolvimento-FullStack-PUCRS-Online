@@ -22,21 +22,22 @@
             <div class="results-grid">
               <div v-for="(result, index) in results" :key="index" class="sus-card h-fixed border-acessivel text-center text-sm-left rounder-md p-3">
                 <div class="card-body">
-                  <div class="d-flex flex-direction-column align-items-start mb-2">
-                    <span class="badge me-2" :class="getBadgeClass(result.type)">
-                      {{ getTypeLabel(result.type) }}
-                    </span>
-                    <h5 class="card-title mb-0 flex-grow-1">
+                  <div class="d-flex align-items-start mb-2">
+                    <h5 class="card-title mb-0 flex-grow-1 p-0 my-0">
                       <router-link :to="result.link" class="text-decoration-none">
                         {{ result.title }}
                       </router-link>
                     </h5>
+                    <span class="badge me-2" :class="getBadgeClass(result.type)">
+                      {{ getTypeLabel(result.type) }}
+                    </span>
                   </div>
-                  <p class="card-text text-muted mb-2">{{ result.content }}</p>
-                  <router-link :to="result.link" class="btn btn-sm btn-primary">
-                    Ver conteúdo
-                    <i class="fas fa-arrow-right ms-1"></i>
-                  </router-link>
+                  <div class="d-flex align-items-end justify-content-between mb-2">
+                    <p class="card-text text-muted mb-2 col-10">{{ result.content }}</p>
+                    <router-link :to="result.link" class="btn btn-sm btn-primary rounder-lg pl-3 py-2 pr-2 mt-3 col-2 text-center">
+                      Mais Detalhes
+                    </router-link>
+                  </div>
                 </div>
               </div>
             </div>
@@ -152,6 +153,7 @@ onMounted(() => {
   font-size: 0.7rem;
   padding: 0.35rem 0.6rem;
   border-radius: 30px;
+  color: #ffffff;
 }
 
 .results-grid {
