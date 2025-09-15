@@ -3,14 +3,6 @@
    ========================================================================== */
 :root {
   /* Cores principais */
-  /* --color-sus-default: #d85b26;
-  --color-sus-light: #fafafa;
-  --color-sus-dark: #e06d00;
-  --color-sus-hover: #ffe9d7;
-  --background-dark: #fdeedf;
-  --color-sus-medium: #fdeedf; */
-
-    /* Cores principais */
   --color-sus-default: #265bd8;
   --color-sus-light: #e5efff;
   --color-sus-dark: #002de0;
@@ -18,12 +10,14 @@
   --background-dark: #dfe4fd;
   --color-sus-medium: #d7daff;
   --color-sus-submenu: #f1f9ff;
-  --color-sus-black:#0b0b0b;
-  --color-sus-black:#0b0b0b;
-  --color-sus-white:#ffffff;
+  --color-sus-black: #0b0b0b;
+  --color-sus-bg: #ffffff;
   --color-sus-shadow: rgba(38, 91, 216, 0.2);
+  --color-sus-text: #0b0b0b;
+  --blue-button-color-text: #ffffff;
+  --blue-button-color-isopen: #5884eb;
 
-  
+
   /* Cores de interação */
   --interactive: var(--color-sus-default);
   --interactive-lighten: var(--color-sus-light);
@@ -36,16 +30,85 @@
 
   /* Cores de fundo */
   --bg-pure-white: #ffffff;
+  --bg-color: #ffffff;
 
   /* Cores de borda */
   --border-default: #e0e0e0;
   --border-dark: #d9d9d9;
+  --border-separador: #e0e0e0;
 
   /* Tamanhos */
   --avatar-size: 40px;
   --header-height: 272px;
   --sub-header-mg-top: 128px;
   --sub-header-mg-top-mobile: 112px;
+}
+
+/* ==========================================================================
+   TEMA DE ALTO CONTRASTE
+   ========================================================================== */
+:root[data-theme="high-contrast"] {
+  /* Cores principais - alto contraste */
+  --color-sus-default: #ffeb3b;
+  --color-sus-light: #000000;
+  --color-sus-dark: #ffffff;
+  --color-sus-hover: #333333;
+  --background-dark: #000000;
+  --color-sus-medium: #222222;
+  --color-sus-submenu: #111111;
+  --color-sus-black: #ffffff;
+  --color-sus-bg: #000000;
+  --color-sus-shadow: rgba(255, 255, 0, 0.8);
+  --color-sus-text: #ffffff;
+  --blue-button-color-text: #000000;
+  --blue-button-color-isopen: #cccc6a;
+
+  /* Cores de interação */
+  --interactive: #ffeb3b;
+  --interactive-lighten: #333300;
+  --interactive-darken: #ffffff;
+  --interactive-light: #ffeb3b;
+  --interactive-dark: #ffffff;
+
+  /* Focus */
+  --focus: rgba(255, 255, 0, 0.8);
+
+  /* Cores de fundo */
+  --bg-pure-white: #000000;
+  --bg-color: #000000;
+
+  /* Cores de borda */
+  --border-default: none;
+  --border-dark: #ffffff;
+  --border-separador: #c0c0c0;
+}
+
+.bg-app{
+  background-color: var(--color-sus-bg);
+  transition: all .15s ease;
+}
+
+/* Estilo do botão de alto contraste */
+.link-contraste {
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.link-contraste:hover {
+  background-color: var(--color-sus-hover);
+}
+
+/* Indicador visual do tema ativo */
+[data-theme="high-contrast"] .link-contraste {
+  background-color: var(--color-sus-default);
+  color: var(--color-sus-bg) !important;
+}
+
+[data-theme="high-contrast"] .link-contraste:hover {
+  background-color: var(--color-sus-dark);
+  color: var(--color-sus-black) !important;
 }
 
 /* ==========================================================================
@@ -82,7 +145,6 @@
   position: relative;
 }
 
-
 /* Conteúdo principal */
 .col-md-9 {
   flex: 1;
@@ -105,16 +167,24 @@
   z-index: 99;
 }
 
-/* .vh-100 {
-  height: calc(70vh - var(--header-height)) !important;
-} */
+.h1, h1 {
+    color: var(--color-sus-text);
+    margin-top: 0;
+}
+
+.h2, h2 {
+    color: var(--color-sus-text);
+}
+
+.p, p {
+    color: var(--color-sus-text);
+}
 
 /* ==========================================================================
    COMPONENTE MENU
    ========================================================================== */
-
 .submenu .menu-item {
-    padding-left: var(--spacing-scale-5x);
+  padding-left: var(--spacing-scale-5x);
 }
 
 .br-menu {
@@ -174,7 +244,6 @@
    COMPONENTES PERSONALIZADOS
    ========================================================================== */
 /* Cards */
-
 .card-header {
   min-height: 68px;
 }
@@ -186,14 +255,14 @@
 
 /* Separador */
 .line-separator {
-  border-top: 1px solid #eee;
+  border-top: 1px solid var(--border-separador);
   width: 100%;
   margin: 0px;
   display: flex;
 }
 
 .header-line-separator {
-  border-top: 2px solid #eee;
+  border-top: 1.6px solid var(--border-separador);
   width: 100%;
   margin: 20px 0px;
   padding: 16px 0px;
@@ -237,8 +306,18 @@
   padding: 0;
   font-size: 1.2rem;
   font-weight: 600;
-  /* border-bottom: 2px solid #dee2e6; */
   color: var(--color-sus-black);
+}
+
+.sus-input-field {
+  border: 1px solid var(--color-sus-medium); 
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  color: var(--color-sus-text);
+  background-color: var(--color-sus-bg);
 }
 
 .sus-card-info h4 {
@@ -250,14 +329,45 @@
 }
 
 .sus-card-info {
-  background-color: var(--color-sus-white);
-  /*border-left: 4px solid #1351b4;*/
+  background-color: var(--color-sus-bg);
 }
+
 
 /* ==========================================================================
    COMPONENTES DO DESIGN SYSTEM PERSONALIZADOS
    ========================================================================== */
 /* Botões */
+.br-header {
+background-color: var(--color-sus-bg);
+    position: sticky;
+    top: 0;
+    z-index: var(--z-index-layer-2);
+}
+
+.br-header .header-menu .header-title {
+    color: var(--color-sus-text);
+    font-size: var(--header-title-size);
+}
+
+.br-header .header-logo .header-sign {
+    color: var(--color-sus-text);
+    /* display: none; */
+    font-weight: 500;
+    overflow: hidden;
+}
+
+.br-breadcrumb .crumb-list {
+    align-items: center;
+    border: 0;
+    display: flex;
+    list-style: none;
+    margin: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0 0 0 var(--spacing-scale-base);
+    color: var(--color-sus-text);
+}
+
 .br-button {
   &.primary,
   &[type="submit"] {
@@ -294,9 +404,43 @@
 
 .br-footer {
   background-color: var(--background-dark);
-  border-top: 1px solid var(--border-default);
+  border-top: 1px solid var(--border-separador);
   box-shadow: 0 -1px 0 0 var(--border-default);
+  color:var(  --blue-button-color-text );
 }
+
+.br-header .header-search {
+    display: flex;
+    padding: 0;
+    position: static;
+    background-color: var(--color-sus-bg);
+  }
+  
+  .br-header .header-search .br-input input:not(:focus), .br-header.compact .header-search .br-input input:not(:focus)
+  {
+    border:1px solid var(--border-separador);
+    border-radius: 8px;
+    background: var(--color-sus-light);
+    color: var(--color-sus-text);
+}
+
+/* Estilo específico para o campo de busca */
+.br-header .header-search .br-input input {
+  color: var(--color-sus-text) !important;
+  background-color: var(--color-sus-light) !important;
+  border-color: var(--border-separador) !important;
+}
+
+.br-header .header-search .br-input input::placeholder {
+  color: var(--color-sus-text);
+  opacity: 0.7;
+}
+
+.br-header .header-search .br-input input:focus {
+  border-color: var(--color-sus-default) !important;
+  box-shadow: 0 0 0 2px var(--focus) !important;
+}
+
 
 /* ==========================================================================
    SEÇÕES ESPECÍFICAS
@@ -308,6 +452,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 1.2rem;
+  background-color: var(--color-sus-bg);
 }
 
 .sus-card-info {
@@ -321,9 +466,8 @@
   display: flex;
   flex-direction: column;
   row-gap: 1rem;
-  height: 100%
+  height: 100%;
 }
-
 
 /* Fallback para navegadores mais antigos */
 @supports not (display: grid) {
@@ -341,14 +485,12 @@
 }
 
 /* Ajuste para o último card ocupar espaço adequado */
-
 .sus-card {
   --card-padding: var(--spacing-scale-2x);
   --card-height-fixed: 250px;
-  background: var(--background);
+  background: var(--color-sus-bg);
   box-shadow: var(--surface-shadow-sm);
-  color: var(--color);
-  /* margin-bottom: var(--spacing-scale-2x); */
+  color: var(--color-sus-text) !important;
   max-width: 100%;
   gap: 24px;
   height: 100%;
@@ -371,9 +513,8 @@ section {
   }
 }
 
-
 .message-title {
-font-weight: var(--font-weight-medium);
+  font-weight: var(--font-weight-medium);
 }
 
 /* ==========================================================================
@@ -432,28 +573,27 @@ a.br-item:not(:disabled):hover {
 
 /* Customização da barra de rolagem para navegadores Webkit */
 ::-webkit-scrollbar {
-  width: 8px; /* Largura da barra de rolagem */
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f1f1; /* Cor do fundo da trilha */
-    border-radius: 0px 4px 4p 0; /* Bordas arredondadas */
+  background: #f1f1f1;
+  border-radius: 0px 4px 4px 0;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-sus-default); /* Cor do 'polegar' da barra de rolagem */
-  border-radius: 4px; /* Bordas arredondadas */
-  border: #f1f1f1 1px solid; /* Espaçamento ao redor do 'polegar' */
+  background: var(--color-sus-default);
+  border-radius: 4px;
+  border: #f1f1f1 1px solid;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-sus-dark); /* Cor do 'polegar' ao passar o mouse */
+  background: var(--color-sus-dark);
 }
 
 /* ==========================================================================
    MEDIA QUERIES
    ========================================================================== */
-
 @media (min-width: 1280px) {
   .header-menu-trigger {
     display: none !important;
@@ -523,8 +663,14 @@ a.br-item:not(:disabled):hover {
 }
 
 @media (max-width: 768px) {
+  .br-header .header-bottom{
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+  }
+
   .sus-card {
-    flex-direction: column; /* Empilha os elementos */
+    flex-direction: column;
   }
 
   .bv-image,
@@ -535,17 +681,18 @@ a.br-item:not(:disabled):hover {
   }
 
   .bv-image {
-    order: 1; /* Imagem primeiro */
+    order: 1;
     margin-bottom: 1.5rem;
   }
 
   .bv-text {
-    order: 2; /* Texto depois */
+    order: 2;
     padding: 0 1rem !important;
+    color:var(--color-sus-text);
   }
 
   .message-title {
-    font-size: 1.5rem; /* Ajuste opcional para mobile */
+    font-size: 1.5rem;
     text-align: center;
   }
 
@@ -564,5 +711,84 @@ a.br-item:not(:disabled):hover {
   #home-downloads img,
   #home-componentes img {
     min-height: auto;
+  }
+}
+
+/* ==========================================================================
+   ESTILOS ESPECÍFICOS PARA HEADER-LOGO EM TELAS PEQUENAS
+   ========================================================================== */
+@media (max-width: 768px) {
+  
+
+
+  .br-header .header-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 60px; /* Altura mínima aumentada */
+  }
+
+  .br-header .header-logo .logo-link {
+    flex-shrink: 0;
+  }
+
+  .br-header .header-logo .logo-link img {
+    max-height: 64px; /* Aumenta o tamanho da logo */
+    width: auto;
+    object-fit: contain;
+  }
+
+  .br-header .header-logo .header-sign {
+    font-size: 0.9rem; /* Ajusta o tamanho da fonte */
+    line-height: 1.2;
+    max-width: 180px; /* Limita a largura do texto */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .br-header .header-top {
+    padding: 8px 0; /* Aumenta o padding vertical */
+    min-height: 100px; /* Altura mínima aumentada */
+  }
+
+  .br-header .header-actions {
+    gap: 12px; /* Aumenta o espaçamento entre os ícones */
+  }
+
+  .link-contraste {
+    padding: 8px; /* Aumenta o tamanho do botão de contraste */
+  }
+
+
+  .br-header .header-search {
+    margin-top: 8px;
+    width: 100%;
+  }
+
+  .br-header .header-search .br-input {
+    width: 100%;
+  }
+
+  .br-header .header-search .br-input input {
+    font-size: 16px; /* Previne zoom no iOS */
+    min-height: 44px; /* Tamanho mínimo de toque acessível */
+  }
+
+}
+
+@media (max-width: 480px) {
+  .br-header .header-logo .logo-link img {
+    max-height: 60px; /* Ajuste fino para telas muito pequenas */
+  }
+
+  .br-header .header-logo .header-sign {
+    font-size: 0.8rem; /* Reduz um pouco a fonte em telas muito pequenas */
+    max-width: 100px;
+  }
+
+  .br-header .header-top {
+    padding: 6px 0;
+    min-height: 65px;
   }
 }

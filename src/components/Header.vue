@@ -18,15 +18,15 @@
             </div>
           </div>
           <span class="br-divider vertical mx-half mx-sm-1 respo-hidder-a"></span> -->
-          <a class="link-contraste" id="setConstrast">
+          <a class="link-contraste" id="setConstrast" @click="toggleHighContrast">
 						<span class="fas fa-adjust" aria-hidden="true"></span>
 						<span class="sr-only">Mudar para o modo de alto contraste</span>
 					</a>
-          <div class="header-search-trigger">
+          <!-- <div class="header-search-trigger">
             <button class="br-button circle" type="button" aria-label="Abrir Busca" data-toggle="search"
               data-target=".header-search"><i class="fas fa-search" aria-hidden="true"></i>
             </button>
-          </div>
+          </div> -->
           <!-- <div class="header-login">
             <div class="header-sign-in">
               <button class="br-sign-in small" type="button" data-trigger="login"><i class="fas fa-user"
@@ -51,7 +51,7 @@
         <div class="header-search" id="main-searchbox">
           <div class="br-input has-icon">
             <label for="searchbox">Texto da pesquisa</label>
-            <input id="searchbox" type="text" placeholder="O que você procura?" />
+            <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?" />
             <button class="br-button circle small laranja" type="button" aria-label="Pesquisar"><i
                 class="fas fa-search" aria-hidden="true"></i>
             </button>
@@ -107,6 +107,29 @@ const emit = defineEmits(['toggle-sidebar']);
 const route = useRoute();
 const currentPage = ref('Início');
 const breadcrumbs = ref([]);
+const isHighContrast = ref(false);
+
+// Função para alternar o tema de alto contraste
+const toggleHighContrast = () => {
+  isHighContrast.value = !isHighContrast.value;
+  
+  if (isHighContrast.value) {
+    document.documentElement.setAttribute('data-theme', 'high-contrast');
+    localStorage.setItem('theme', 'high-contrast');
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+    localStorage.setItem('theme', 'normal');
+  }
+};
+
+// Verificar tema salvo no carregamento
+const checkSavedTheme = () => {
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'high-contrast') {
+    isHighContrast.value = true;
+    document.documentElement.setAttribute('data-theme', 'high-contrast');
+  }
+};
 
 const updatePageData = async () => {
   try {
@@ -135,7 +158,10 @@ const updatePageData = async () => {
 
 watch(() => route.path, updatePageData, { immediate: true });
 
-onMounted(updatePageData);
+onMounted(() => {
+  updatePageData();
+  checkSavedTheme();
+});
 </script>
 
 <style scoped>

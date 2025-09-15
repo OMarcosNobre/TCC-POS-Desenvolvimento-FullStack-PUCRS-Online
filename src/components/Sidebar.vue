@@ -11,7 +11,7 @@
           <ul v-else class="agnostic-menu-list">
             <li role="none">
               <router-link to="/" class="agnostic-menu-item" :class="{ 'active': route.path === '/' }" @click="onMenuItemClick">
-                <i class="fas fa-home"></i>
+                <!-- <i class="fas fa-home"></i> -->
                 <span class="content">Início</span>
               </router-link>
             </li>
@@ -20,7 +20,7 @@
               <a href="#"
                 :class="['agnostic-menu-item', { 'is-open': capitulo.isOpen }, { 'active': !route.params.secaoSlug && route.params.capituloSlug === capitulo.slug }]"
                 role="menuitem" @click.prevent="handleMenuClick(capitulo, `/${capitulo.slug}`)">
-                <i :class="[capitulo.icone]"></i>
+                <!-- <i :class="[capitulo.icone]"></i> -->
                 <span class="content">{{ capitulo.titulo }}</span>
                 <i v-if="capitulo.children && capitulo.children.length > 0"
                   :class="['fas', capitulo.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
@@ -32,13 +32,13 @@
                   <a v-if="secao.children && secao.children.length > 0" href="#"
                     :class="['agnostic-menu-item', { 'is-open': secao.isOpen }, { 'active': !route.params.pontoSlug && route.params.secaoSlug === secao.slug }]"
                     role="menuitem" @click.prevent="handleMenuClick(secao, `/${capitulo.slug}/${secao.slug}`)">
-                    <i :class="[secao.icone]"></i>
+                    <!-- <i :class="[secao.icone]"></i> -->
                     <span class="content">{{ secao.titulo }}</span>
                     <i :class="['fas', secao.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
                   </a>
                   <router-link v-else :to="`/${capitulo.slug}/${secao.slug}`" class="agnostic-menu-item"
                     :class="{ 'active': route.params.secaoSlug === secao.slug }" @click="onMenuItemClick">
-                    <i :class="[secao.icone]"></i>
+                    <!-- <i :class="[secao.icone]"></i> -->
                     <span class="content">{{ secao.titulo }}</span>
                   </router-link>
 
@@ -46,7 +46,7 @@
                     <li v-for="ponto in secao.children" :key="ponto.id" role="none">
                       <router-link :to="`/${capitulo.slug}/${secao.slug}/${ponto.slug}`" class="agnostic-menu-item"
                         :class="{ 'active': route.params.pontoSlug === ponto.slug }" @click="onMenuItemClick">
-                        <i :class="[ponto.icone || 'fas fa-circle']"></i>
+                        <!-- <i :class="[ponto.icone || 'fas fa-circle']"></i> -->
                         <span class="content">{{ ponto.titulo }}</span>
                       </router-link>
                     </li>
@@ -264,7 +264,7 @@ onMounted(() => {
   transition: background-color 0.2s ease;
   cursor: pointer;
   /*border-left: 4px solid transparent;*/
-  /*background-color: var( --color-sus-white);*/
+  /*background-color: var( --blue-button-color-text);*/
   min-height: 62px;
   border: 1px solid var(--border-dark);
   /*margin: 1px 3px 0px 3px;*/
@@ -280,14 +280,14 @@ onMounted(() => {
 .agnostic-menu-item.active {
   font-weight: 600;
   background-color: var(--color-sus-default);
-  color: var(--color-sus-white);
+  color: var(--blue-button-color-text);
   transition: transform 0.3s ease-in-out;
 }
 
 .agnostic-menu-item.is-open {
   font-weight: 600;
-  background-color: #5884eb;
-  color: var(--color-sus-white);
+  background-color: var(--blue-button-color-isopen);
+  color: var(--blue-button-color-text);
 
 }
 
@@ -315,13 +315,13 @@ onMounted(() => {
 .agnostic-submenu.active.is-open {
   background-color: var(--color-sus-default);
   font-weight: 600;
-  color: var(--color-sus-white);
+  color: var(--blue-button-color-text);
 }
 
 .agnostic-submenu.is-open {
   font-weight: 600;
-  background-color: #5884eb;
-  color: var(--color-sus-white);
+  background-color: var(--blue-button-color-isopen);
+  color: var(--blue-button-color-text);
 }
 
 
@@ -335,14 +335,14 @@ onMounted(() => {
   padding-left: 1.5rem;
   font-weight: 600;
   background-color: var(--color-sus-default);
-  color: var(--color-sus-white);
+  color: var(--blue-button-color-text);
 }
 
 .agnostic-submenu .agnostic-menu-item.is-open {
   padding-left: 1.5rem;
   font-weight: 600;
-  background-color: #5884eb;
-  color: var(--color-sus-white);
+  background-color: var(--blue-button-color-isopen);
+  color: var(--blue-button-color-text);
 }
 
 
