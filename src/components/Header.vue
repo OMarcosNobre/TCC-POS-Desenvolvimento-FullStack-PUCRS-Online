@@ -48,9 +48,18 @@
             <div class="header-title">Guia de Mudanças Climáticas</div>
           </div>
         </div>
-        <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
+          <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
           <div class="br-input has-icon">
             <label for="searchbox">Texto da pesquisa</label>
+            <button 
+              v-if="searchTerm" 
+              class="br-button circle small search-clear" 
+              type="button" 
+              aria-label="Limpar busca"
+              @click="clearSearch"
+            >
+              <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
             <input 
               id="searchbox" 
               class="sus-input-field" 
@@ -188,18 +197,36 @@ const performSearch = () => {
     path: '/busca',
     query: { q: term }
   });
+  
+  // Limpar o campo de busca após a pesquisa
+  searchTerm.value = '';
 };
 
 // Handler para tecla Enter no input
 const handleKeyPress = (event) => {
   if (event.key === 'Enter') {
     performSearch();
+    
+    // Em mobile, após buscar com Enter, esconder o campo de busca e mostrar o menu
+    if (isMobile.value) {
+      isSearchVisible.value = false;
+    }
   }
 };
 
 // Handler para clique no botão de pesquisa
 const handleSearchClick = () => {
   performSearch();
+  
+  // Em mobile, após buscar, esconder o campo de busca e mostrar o menu
+  if (isMobile.value) {
+    isSearchVisible.value = false;
+  }
+};
+
+// Função para limpar o campo de busca
+const clearSearch = () => {
+  searchTerm.value = '';
 };
 
 // Função para alternar a visibilidade da busca
@@ -241,5 +268,29 @@ onMounted(() => {
 
 .logo-link:hover {
   opacity: 0.8;
+}
+
+/* Estilos para o botão de limpar busca */
+.br-input.has-icon {
+  position: relative;
+}
+
+.search-clear {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.br-input.has-icon input {
+  padding-left: 40px !important;
+}
+
+.br-input.has-icon .br-button.circle.small.laranja {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
 }
 </style>
