@@ -11,9 +11,9 @@
           <ul v-else class="agnostic-menu-list">
             <!-- Botão de fechar menu (apenas mobile) -->
             <li v-if="isMobile" role="none">
-              <a href="#" class="agnostic-menu-item close-menu-btn" @click.prevent="onMenuItemClick">
+              <a href="#" class="agnostic-menu-item " @click.prevent="onMenuItemClick">
                 <i class="fas fa-times"></i>
-                <span class="content">Fechar menu</span>
+                <span class="content">{{ capaTitle }}</span>
               </a>
             </li>
             
@@ -137,7 +137,7 @@
 <script setup>
 import { ref, onMounted, watch, nextTick, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { getNavigationStructure, loadGuiaData } from '../services/dataService'
+import { getNavigationStructure, loadGuiaData, getCapaData } from '../services/dataService'
 
 const props = defineProps({ isOpen: Boolean })
 const emit = defineEmits(['menu-item-clicked'])
@@ -152,6 +152,7 @@ const navigationStructure = ref([])
 const loading = ref(true)
 const shouldSticky = ref(true)
 const isMobile = ref(window.innerWidth < 1280)
+const capaTitle = ref('Guia de Mudanças Climáticas')
 
 const loadNavigationData = async () => {
   try {
@@ -167,6 +168,10 @@ const loadNavigationData = async () => {
         children: secao.children || []
       })) || []
     }))
+    
+    // Carregar título da capa
+    const capaData = getCapaData()
+    capaTitle.value = capaData?.titulo || 'Guia de Mudanças Climáticas'
   } catch (error) {
     console.error('Erro ao carregar navegação:', error)
   } finally {

@@ -45,7 +45,7 @@
             </button>
           </div>
           <div class="header-info">
-            <div class="header-title">Guia de Mudanças Climáticas</div>
+            <div class="header-title">{{ capaTitle }}</div>
           </div>
         </div>
           <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
@@ -120,13 +120,14 @@
 <script setup>
 import { ref, watch, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import { loadGuiaData, generateBreadcrumbs } from '../services/dataService';
+import { loadGuiaData, generateBreadcrumbs, getCapaData } from '../services/dataService';
 
 const emit = defineEmits(['toggle-sidebar']);
 const route = useRoute();
 const router = useRouter();
 const currentPage = ref('Início');
 const breadcrumbs = ref([]);
+const capaTitle = ref('Guia de Mudanças Climáticas');
 const isHighContrast = ref(false);
 const searchTerm = ref('');
 const isSearchVisible = ref(false);
@@ -161,15 +162,20 @@ const updatePageData = async () => {
     const { capituloSlug, secaoSlug, pontoSlug } = route.params;
 
     if (route.path === '/') {
+      // Usar o título da capa quando estiver na página inicial
+      const capaData = getCapaData();
+      capaTitle.value = capaData?.titulo || 'Guia de Mudanças Climáticas';
       currentPage.value = 'Início';
       breadcrumbs.value = [{ title: 'Início', to: '/' }];
     } else if (route.path === '/busca') {
+      capaTitle.value = 'Guia de Mudanças Climáticas';
       currentPage.value = 'Resultados da Busca';
       breadcrumbs.value = [
         { title: 'Início', to: '/' },
         { title: 'Busca', to: '/busca' }
       ];
     } else {
+      capaTitle.value = 'Guia de Mudanças Climáticas';
       breadcrumbs.value = generateBreadcrumbs(capituloSlug, secaoSlug, pontoSlug);
       if (breadcrumbs.value.length > 0) {
         currentPage.value = breadcrumbs.value[breadcrumbs.value.length - 1].title;
@@ -180,6 +186,7 @@ const updatePageData = async () => {
     
   } catch (error) {
     console.error('Erro ao carregar dados da página:', error);
+    capaTitle.value = 'Guia de Mudanças Climáticas';
     currentPage.value = 'Página';
     breadcrumbs.value = [];
   }
