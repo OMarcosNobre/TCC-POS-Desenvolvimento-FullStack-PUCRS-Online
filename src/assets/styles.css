@@ -704,6 +704,10 @@ a.br-item:not(:disabled):hover {
 }
 
 @media (max-width: 768px) {
+  .title-breadcrumb {
+    display: none;
+  }
+
   .br-header .header-bottom {
     display: flex;
     flex-direction: column;

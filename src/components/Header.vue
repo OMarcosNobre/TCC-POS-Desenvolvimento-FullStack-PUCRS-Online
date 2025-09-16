@@ -107,7 +107,7 @@
                     </li>
                   </ol>
                 </nav>
-                <h1>{{ currentPage || 'Início' }}</h1>
+                <h1 class="title-breadcrumb">{{ currentPage || 'Início' }}</h1>
               </div>
             </div>
           </div>
