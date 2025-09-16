@@ -248,10 +248,9 @@ const checkMobile = () => {
   if (!isMobile.value) {
     isSearchVisible.value = true;
   } else {
-    // Se for mobile e busca não estava visível, esconder menu
-    if (!isSearchVisible.value) {
-      // Lógica para mostrar menu quando busca não está visível
-    }
+    // Se for mobile, garantir que a busca esteja escondida por padrão
+    // e o menu esteja visível por padrão
+    isSearchVisible.value = false;
   }
 };
 
