@@ -9,6 +9,14 @@
           </div>
 
           <ul v-else class="agnostic-menu-list">
+            <!-- Botão de fechar menu (apenas mobile) -->
+            <li v-if="isMobile" role="none">
+              <a href="#" class="agnostic-menu-item close-menu-btn" @click.prevent="onMenuItemClick">
+                <i class="fas fa-times"></i>
+                <span class="content">Fechar menu</span>
+              </a>
+            </li>
+            
             <li role="none">
               <router-link to="/" class="agnostic-menu-item" :class="{ 'active': route.path === '/' }" @click="onMenuItemClick">
                 <!-- <i class="fas fa-home"></i> -->
@@ -17,25 +25,59 @@
             </li>
 
             <li v-for="capitulo in navigationStructure" :key="capitulo.id" role="none">
-              <a href="#"
+              <!-- Botão Desktop (≥1280px) - comportamento atual -->
+              <a v-if="!isMobile"
+                href="#"
                 :class="['agnostic-menu-item', { 'is-open': capitulo.isOpen }, { 'active': !route.params.secaoSlug && route.params.capituloSlug === capitulo.slug }]"
                 role="menuitem" @click.prevent="handleMenuClick(capitulo, `/${capitulo.slug}`)">
-                <!-- <i :class="[capitulo.icone]"></i> -->
                 <span class="content">{{ capitulo.titulo }}</span>
                 <i v-if="capitulo.children && capitulo.children.length > 0"
                   :class="['fas', capitulo.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
               </a>
 
+              <!-- Botões Mobile (<1280px) -->
+              <div v-else class="mobile-buttons-container">
+                <!-- Botão único: Mostrar conteúdo interno -->
+                <a v-if="capitulo.children && capitulo.children.length > 0"
+                  href="#"
+                  :class="['agnostic-menu-item', { 'is-open': capitulo.isOpen }]"
+                  role="menuitem" @click.prevent="toggleContent(capitulo)">
+                  <span class="content">{{ capitulo.titulo }}</span>
+                  <i :class="['fas', capitulo.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
+                </a>
+                
+                <!-- Para capítulos sem filhos, manter comportamento normal -->
+                <a v-else
+                  href="#"
+                  :class="['agnostic-menu-item', { 'active': !route.params.secaoSlug && route.params.capituloSlug === capitulo.slug }]"
+                  role="menuitem" @click.prevent="navigateToPage(`/${capitulo.slug}`)">
+                  <span class="content">{{ capitulo.titulo }}</span>
+                </a>
+              </div>
+
               <ul v-if="capitulo.children && capitulo.children.length > 0 && capitulo.isOpen"
                 class="agnostic-submenu mb-0">
+                
+                <!-- Botão de navegação para o capítulo (dentro do accordion) -->
+                <li v-if="isMobile" role="none">
+                  <router-link :to="`/${capitulo.slug}`" class="agnostic-menu-item mobile-page-btn-inside"
+                    :class="{ 'active': !route.params.secaoSlug && route.params.capituloSlug === capitulo.slug }"
+                    @click="onMenuItemClick">
+                    <span class="content">{{ capitulo.titulo }}</span>
+                    <i class="fas fa-external-link-alt agnostic-arrow-icon"></i>
+                  </router-link>
+                </li>
+                
                 <li v-for="secao in capitulo.children" :key="secao.id" role="none">
+                  <!-- Seção com filhos: comportamento de toggle em mobile, navegação em desktop -->
                   <a v-if="secao.children && secao.children.length > 0" href="#"
                     :class="['agnostic-menu-item', { 'is-open': secao.isOpen }, { 'active': !route.params.pontoSlug && route.params.secaoSlug === secao.slug }]"
-                    role="menuitem" @click.prevent="handleMenuClick(secao, `/${capitulo.slug}/${secao.slug}`)">
+                    role="menuitem" @click.prevent="isMobile ? toggleContent(secao) : handleMenuClick(secao, `/${capitulo.slug}/${secao.slug}`)">
                     <!-- <i :class="[secao.icone]"></i> -->
                     <span class="content">{{ secao.titulo }}</span>
                     <i :class="['fas', secao.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
                   </a>
+                  <!-- Seção sem filhos: navega normalmente -->
                   <router-link v-else :to="`/${capitulo.slug}/${secao.slug}`" class="agnostic-menu-item"
                     :class="{ 'active': route.params.secaoSlug === secao.slug }" @click="onMenuItemClick">
                     <!-- <i :class="[secao.icone]"></i> -->
@@ -43,6 +85,17 @@
                   </router-link>
 
                   <ul v-if="secao.children && secao.children.length > 0 && secao.isOpen" class="agnostic-submenu mb-0">
+                    
+                    <!-- Botão de navegação para a seção (dentro do accordion) -->
+                    <li v-if="isMobile" role="none">
+                      <router-link :to="`/${capitulo.slug}/${secao.slug}`" class="agnostic-menu-item mobile-page-btn-inside"
+                        :class="{ 'active': !route.params.pontoSlug && route.params.secaoSlug === secao.slug }"
+                        @click="onMenuItemClick">
+                        <span class="content">{{ secao.titulo }}</span>
+                        <i class="fas fa-external-link-alt agnostic-arrow-icon"></i>
+                      </router-link>
+                    </li>
+                    
                     <li v-for="ponto in secao.children" :key="ponto.id" role="none">
                       <router-link :to="`/${capitulo.slug}/${secao.slug}/${ponto.slug}`" class="agnostic-menu-item"
                         :class="{ 'active': route.params.pontoSlug === ponto.slug }" @click="onMenuItemClick">
@@ -98,6 +151,7 @@ const onMenuItemClick = () => {
 const navigationStructure = ref([])
 const loading = ref(true)
 const shouldSticky = ref(true)
+const isMobile = ref(window.innerWidth < 1280)
 
 const loadNavigationData = async () => {
   try {
@@ -128,6 +182,44 @@ const closeAllChildren = (item) => {
       closeAllChildren(child);
     }
   });
+};
+
+// Função para toggle apenas do conteúdo (mobile)
+const toggleContent = (clickedItem) => {
+  // Fechar apenas itens do mesmo nível (irmãos)
+  if (navigationStructure.value.includes(clickedItem)) {
+    // É um capítulo - fechar outros capítulos
+    navigationStructure.value.forEach(item => {
+      if (item !== clickedItem && item.isOpen) {
+        item.isOpen = false;
+        closeAllChildren(item);
+      }
+    });
+  } else {
+    // É uma seção - fechar outras seções do mesmo capítulo
+    for (const capitulo of navigationStructure.value) {
+      if (capitulo.children?.includes(clickedItem)) {
+        capitulo.children.forEach(secao => {
+          if (secao !== clickedItem && secao.isOpen) {
+            secao.isOpen = false;
+            closeAllChildren(secao);
+          }
+        });
+        break;
+      }
+    }
+  }
+  
+  // Alternar o estado do item clicado
+  clickedItem.isOpen = !clickedItem.isOpen;
+};
+
+// Função para navegar para página (mobile)
+const navigateToPage = (path) => {
+  onMenuItemClick();
+  if (route.path !== path) {
+    router.push(path);
+  }
 };
 
 const handleMenuClick = (clickedItem, path) => {
@@ -219,6 +311,18 @@ onMounted(() => {
   loadNavigationData();
   // Verifica após um pequeno delay para garantir que o DOM esteja renderizado
   setTimeout(checkStickyBehavior, 100);
+  
+  // Adicionar listener para redimensionamento
+  window.addEventListener('resize', () => {
+    isMobile.value = window.innerWidth < 1280;
+  });
+});
+
+onUnmounted(() => {
+  // Remover listener ao desmontar
+  window.removeEventListener('resize', () => {
+    isMobile.value = window.innerWidth < 1280;
+  });
 });
 </script>
 
@@ -355,6 +459,45 @@ onMounted(() => {
   padding-top: 1rem;
 }
 
+/* Estilos para os botões mobile */
+.mobile-buttons-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+/* Estilos para botões dentro do accordion */
+.mobile-page-btn-inside {
+  background-color: var(--color-sus-submenu-light);
+  font-style: italic;
+  border-left: 3px solid var(--color-sus-default);
+  margin: 4px 8px;
+  border-radius: 4px;
+}
+
+.mobile-page-btn-inside:hover {
+  background-color: var(--color-sus-hover-light);
+}
+
+.mobile-page-btn-inside.active {
+  background-color: var(--color-sus-default);
+  color: var(--blue-button-color-text);
+  font-style: normal;
+}
+
+/* Estilos para o botão de fechar menu */
+.close-menu-btn {
+  background-color: var(--color-danger-light);
+  color: var(--color-danger);
+  font-weight: 600;
+  border-bottom: 2px solid var(--color-danger);
+}
+
+.close-menu-btn:hover {
+  background-color: var(--color-danger);
+  color: white;
+}
+
 @media (max-width: 992px) {
   .agnostic-sidebar {
     position: fixed;
@@ -382,11 +525,11 @@ onMounted(() => {
     display: block;
     position: fixed;
     overflow-y: auto;
-    top: 116px;
+    top: 0px;
     left: 0;
     z-index: 9999;
     height: 100vh;
-    max-height: calc(100vh - 120px);
+    max-height: calc(100vh - 0px);
     width: 100%;
     transition: cubic-bezier(0.075, 0.82, 0.165, 1);
     background-color: var(--bg-pure-white);
