@@ -3,7 +3,10 @@
     <div class="container-lg">
       <div class="d-sm-block">
         <div class="row align-items-end justify-content-between pt-0 pb-5">
-          <div class="logo-footer-gov col assigns text-center text-md-right">
+          <a href="https://www.saude.gov.br" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="logo-footer-gov col assigns text-center text-md-right">
             <!-- Marca normal -->
             <img class="footer-logo normal-logo" 
                  src="/images/Nova-marca-Gov+Saude-Ago-25-colorida-padrao.png" 
@@ -13,7 +16,7 @@
             <img class="footer-logo high-contrast-logo" 
                  src="/images/Nova-marca-Gov+Saude-Ago-25-mono-branca.png" 
                  alt="Ministério da Saúde - Alto Contraste" />
-          </div>
+          </a>
         </div>
       </div>
     </div>
