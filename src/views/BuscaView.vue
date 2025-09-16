@@ -20,7 +20,7 @@
         <div class="row">
           <div class="col-md-12">
             <div class="results-grid">
-              <div v-for="(result, index) in results" :key="index" class="sus-card h-fixed border-acessivel text-center text-sm-left rounder-md p-3">
+              <div v-for="(result, index) in results" :key="index" class="sus-card h-fixed border-acessivel text-left text-sm-left rounder-md p-3">
                 <div class="card-body">
                   <div class="d-flex align-items-start mb-2">
                     <h5 class="card-title mb-0 flex-grow-1 p-0 my-0">
@@ -28,13 +28,13 @@
                         {{ result.title }}
                       </router-link>
                     </h5>
-                    <span class="badge me-2" :class="getBadgeClass(result.type)">
+                    <span class="badge me-2 ml-1" :class="getBadgeClass(result.type)">
                       {{ getTypeLabel(result.type) }}
                     </span>
                   </div>
-                  <div class="d-flex align-items-end justify-content-between mb-2">
-                    <p class="card-text text-muted mb-2 col-10">{{ result.content }}</p>
-                    <router-link :to="result.link" class="btn btn-sm btn-primary rounder-lg pl-3 py-2 pr-2 mt-3 col-2 text-center">
+                  <div class="d-flex flex-column flex-sm-row align-items-end justify-content-between mb-2">
+                    <p class="card-text text-muted mb-2 px-0 col-12 col-sm-10 col-md-10">{{ result.content }}</p>
+                    <router-link :to="result.link" class="btn btn-sm btn-primary rounder-lg py-2 px-1 mt-3 mt-md-0 col-12 col-sm-3 col-md-2 text-center">
                       Mais Detalhes
                     </router-link>
                   </div>
