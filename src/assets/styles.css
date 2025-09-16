@@ -805,6 +805,8 @@ a.br-item:not(:disabled):hover {
     width: 100%;
     background-color: var(--color-sus-bg);
     transition: all 0.15s ease;
+    margin-top: -11px;
+    margin-bottom: -14px;
   }
 
   .br-header .header-search .br-input input {

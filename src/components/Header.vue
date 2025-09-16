@@ -22,11 +22,11 @@
 						<span class="fas fa-adjust" aria-hidden="true"></span>
 						<span class="sr-only">Mudar para o modo de alto contraste</span>
 					</a>
-          <!-- <div class="header-search-trigger">
-            <button class="br-button circle" type="button" aria-label="Abrir Busca" data-toggle="search"
-              data-target=".header-search"><i class="fas fa-search" aria-hidden="true"></i>
+          <div class="header-search-trigger" :class="{ 'd-none': !isMobile }">
+            <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
+              <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
             </button>
-          </div> -->
+          </div>
           <!-- <div class="header-login">
             <div class="header-sign-in">
               <button class="br-sign-in small" type="button" data-trigger="login"><i class="fas fa-user"
@@ -38,7 +38,7 @@
         </div>
       </div>
       <div class="header-bottom">
-        <div class="header-menu">
+        <div class="header-menu" :class="{ 'd-none': isMobile && isSearchVisible }">
           <div class="header-menu-trigger" id="header-navigation">
             <button class="br-button small circle" type="button" aria-label="Menu"
               id="navigation" @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
@@ -48,7 +48,7 @@
             <div class="header-title">Guia de Mudanças Climáticas</div>
           </div>
         </div>
-        <div class="header-search" id="main-searchbox">
+        <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
           <div class="br-input has-icon">
             <label for="searchbox">Texto da pesquisa</label>
             <input 
@@ -63,7 +63,10 @@
               <i class="fas fa-search" aria-hidden="true"></i>
             </button>
           </div>
-          <button class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
+          <button v-if="isMobile" class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
+            @click="toggleSearch"><i class="fas fa-times" aria-hidden="true"></i>
+          </button>
+          <button v-else class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
             data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
           </button>
         </div>
@@ -117,6 +120,8 @@ const currentPage = ref('Início');
 const breadcrumbs = ref([]);
 const isHighContrast = ref(false);
 const searchTerm = ref('');
+const isSearchVisible = ref(false);
+const isMobile = ref(window.innerWidth < 768);
 
 // Função para alternar o tema de alto contraste
 const toggleHighContrast = () => {
@@ -197,9 +202,32 @@ const handleSearchClick = () => {
   performSearch();
 };
 
+// Função para alternar a visibilidade da busca
+const toggleSearch = () => {
+  isSearchVisible.value = !isSearchVisible.value;
+};
+
+// Função para verificar se está em mobile
+const checkMobile = () => {
+  isMobile.value = window.innerWidth < 768;
+  // Se não for mobile, garantir que a busca esteja visível
+  if (!isMobile.value) {
+    isSearchVisible.value = true;
+  } else {
+    // Se for mobile e busca não estava visível, esconder menu
+    if (!isSearchVisible.value) {
+      // Lógica para mostrar menu quando busca não está visível
+    }
+  }
+};
+
 onMounted(() => {
   updatePageData();
   checkSavedTheme();
+  checkMobile();
+  
+  // Adicionar listener para redimensionamento
+  window.addEventListener('resize', checkMobile);
 });
 </script>
 
