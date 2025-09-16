@@ -473,6 +473,11 @@ p {
   box-shadow: 0 0 0 2px var(--focus) !important;
 }
 
+.br-footer .assigns img {
+    max-height: 300px;
+    max-width: 100%;
+}
+
 /* ==========================================================================
    SEÇÕES ESPECÍFICAS
    ========================================================================== */
@@ -850,4 +855,21 @@ a.br-item:not(:disabled):hover {
 
 [data-theme="high-contrast"] img {
   filter: grayscale(100%) brightness(70%) invert(100%);
+}
+
+/* Adicionar exceção para a logo do footer */
+[data-theme="high-contrast"] .footer-logo {
+  filter: none !important;
+}
+
+/* Garantir posicionamento correto */
+[data-theme="high-contrast"] .assigns {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 767.98px) {
+  [data-theme="high-contrast"] .assigns {
+    justify-content: center;
+  }
 }

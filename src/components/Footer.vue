@@ -3,10 +3,16 @@
     <div class="container-lg">
       <div class="d-sm-block">
         <div class="row align-items-end justify-content-between pt-0 pb-5">
-          <div class="col assigns text-right">
-            <img class="ml-4" src="/images/Marca-SUS.png" alt="Imagem" />
-            <img class="ml-4" src="/images/Marca-MS.png" alt="Imagem" />
-            <img class="ml-4" src="/images/Marca-GOVBR.png" alt="Imagem" />
+          <div class="logo-footer-gov col assigns text-center text-md-right">
+            <!-- Marca normal -->
+            <img class="footer-logo normal-logo" 
+                 src="/images/Nova-marca-Gov+Saude-Ago-25-colorida-padrao.png" 
+                 alt="Ministério da Saúde" />
+            
+            <!-- Marca alto contraste -->
+            <img class="footer-logo high-contrast-logo" 
+                 src="/images/Nova-marca-Gov+Saude-Ago-25-mono-branca.png" 
+                 alt="Ministério da Saúde - Alto Contraste" />
           </div>
         </div>
       </div>
@@ -17,14 +23,47 @@
           à&nbsp;<strong>licença de uso.</strong></div>
       </div>
     </div>
-
   </footer>
 </template>
 
 <script setup>
-// Footer logic here
+// Lógica de alto contraste pode ser compartilhada com Header se necessário
 </script>
 
 <style scoped>
-/* Footer specific styles here */
+.footer-logo {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Esconder marca de alto contraste por padrão */
+.high-contrast-logo {
+  display: none;
+}
+
+/* Mostrar marca de alto contraste quando o tema for ativado */
+[data-theme="high-contrast"] .normal-logo {
+  display: none;
+}
+
+[data-theme="high-contrast"] .high-contrast-logo {
+  display: block;
+}
+
+/* Responsividade - Centralizar em mobile */
+@media (max-width: 767.98px) {
+  .text-right.text-md-center {
+    text-align: center !important;
+  }
+  
+  .assigns {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .ml-4 {
+    margin-left: 0 !important;
+  }
+}
 </style>
