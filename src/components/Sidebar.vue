@@ -60,11 +60,11 @@
                 
                 <!-- Botão de navegação para o capítulo (dentro do accordion) -->
                 <li v-if="isMobile" role="none">
-                  <router-link :to="`/${capitulo.slug}`" class="agnostic-menu-item mobile-page-btn-inside"
+                  <router-link :to="`/${capitulo.slug}`" class="agnostic-menu-item"
                     :class="{ 'active': !route.params.secaoSlug && route.params.capituloSlug === capitulo.slug }"
                     @click="onMenuItemClick">
                     <span class="content">{{ capitulo.titulo }}</span>
-                    <i class="fas fa-external-link-alt agnostic-arrow-icon"></i>
+                    <!-- <i class="fas fa-external-link-alt agnostic-arrow-icon"></i> -->
                   </router-link>
                 </li>
                 
@@ -88,11 +88,11 @@
                     
                     <!-- Botão de navegação para a seção (dentro do accordion) -->
                     <li v-if="isMobile" role="none">
-                      <router-link :to="`/${capitulo.slug}/${secao.slug}`" class="agnostic-menu-item mobile-page-btn-inside"
+                      <router-link :to="`/${capitulo.slug}/${secao.slug}`" class="agnostic-menu-item"
                         :class="{ 'active': !route.params.pontoSlug && route.params.secaoSlug === secao.slug }"
                         @click="onMenuItemClick">
                         <span class="content">{{ secao.titulo }}</span>
-                        <i class="fas fa-external-link-alt agnostic-arrow-icon"></i>
+                        <!-- <i class="fas fa-external-link-alt agnostic-arrow-icon"></i> -->
                       </router-link>
                     </li>
                     
@@ -469,25 +469,6 @@ onUnmounted(() => {
   display: flex;
   flex-direction: column;
   gap: 1px;
-}
-
-/* Estilos para botões dentro do accordion */
-.mobile-page-btn-inside {
-  background-color: var(--color-sus-submenu-light);
-  font-style: italic;
-  border-left: 3px solid var(--color-sus-default);
-  margin: 4px 8px;
-  border-radius: 4px;
-}
-
-.mobile-page-btn-inside:hover {
-  background-color: var(--color-sus-hover-light);
-}
-
-.mobile-page-btn-inside.active {
-  background-color: var(--color-sus-default);
-  color: var(--blue-button-color-text);
-  font-style: normal;
 }
 
 /* Estilos para o botão de fechar menu */
