@@ -534,20 +534,8 @@ p {
 }
 
 .sus-card:hover {
-  transform: translateY(-2px);
+  transform: translateY(3px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-
-.sus-card {
-  --card-padding: var(--spacing-scale-2x);
-  --card-height-fixed: 250px;
-  background: var(--color-sus-bg);
-  box-shadow: var(--surface-shadow-sm);
-  color: var(--color-sus-text) !important;
-  max-width: 100%;
-  gap: 24px;
-  height: 100%;
-  transition: all 0.3s ease;
 }
 
 /* Seções com altura mínima */

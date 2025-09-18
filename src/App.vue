@@ -35,23 +35,3 @@ const closeSidebar = () => {
   isSidebarOpen.value = false;
 };
 </script>
-
-<style scoped>
-/* Basic styling for layout, will be replaced by actual CSS */
-.template-base {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
-main {
-  flex-grow: 1;
-  display: flex;
-}
-
-.sus-main {
-  display: flex;
-  width: 100%;
-}
-
-</style>
