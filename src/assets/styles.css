@@ -863,12 +863,3 @@ a.br-item:not(:disabled):hover {
     justify-content: center;
   }
 }
-
-.blockquote {
-    background-color: var(--color-sus-aspas);
-    border-left: 4px solid var(--blue-button-color-isopen);
-    font-style: italic;
-    margin: var(--spacing-scale-2x) 0;
-    padding: var(--spacing-scale-2x);
-    position: relative;
-}
