@@ -12,11 +12,15 @@ pages:
 
   script:
     - npm install
-    - npm run build:gitlab
-    # Remove a pasta 'public' original para evitar conflitos
+    # Usa o build padrão, sem modo
+    - npm run build
+    # Remove a pasta public antiga
     - rm -rf public
-    # Renomeia a pasta 'dist' (que contém o site construído) para 'public'
+    # Renomeia dist para public
     - mv dist public
+    # Copia o index.html para 404.html. Isso faz com que qualquer rota
+    # não encontrada sirva o app Vue, permitindo que o Vue Router funcione.
+    - cp public/index.html public/404.html
 
   artifacts:
     paths:

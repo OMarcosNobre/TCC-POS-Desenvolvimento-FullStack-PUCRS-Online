@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:gitlab": "vite build --mode gitlab",
     "preview": "vite preview"
   },
   "dependencies": {
