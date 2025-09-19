@@ -1,6 +1,6 @@
 # Define a imagem Docker que será usada para rodar os comandos.
 # Usaremos uma imagem oficial do Node.js na versão 18.
-image: node:18
+image: node:20
 
 # Define o nome do job. 'pages' é um nome especial que ativa o GitLab Pages.
 pages:
