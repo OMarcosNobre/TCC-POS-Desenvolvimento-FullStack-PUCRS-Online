@@ -1,12 +1,8 @@
-# Define a imagem Docker que será usada para rodar os comandos.
-# Usaremos uma imagem oficial do Node.js na versão 18.
 image: node:20
 
-# Define o nome do job. 'pages' é um nome especial que ativa o GitLab Pages.
 pages:
   stage: deploy
   
-  # Armazena os arquivos baixados (node_modules) entre os jobs para acelerar o processo.
   cache:
     key:
       files:
@@ -14,22 +10,17 @@ pages:
     paths:
       - node_modules/
 
-  # Os comandos que serão executados para construir o site.
   script:
-    # 1. Instala as dependências do projeto.
     - npm install
-    # 2. Constrói o site estático. O Vite gera tudo na pasta 'dist'.
     - npm run build:gitlab
-    # 3. O GitLab Pages exige que os arquivos do site estejam em uma pasta chamada 'public'.
-    #    Este comando move o conteúdo da pasta 'dist' para uma pasta 'public'.
+    # Remove a pasta 'public' original para evitar conflitos
+    - rm -rf public
+    # Renomeia a pasta 'dist' (que contém o site construído) para 'public'
     - mv dist public
 
-  # Define quais arquivos devem ser salvos e publicados como o site.
   artifacts:
     paths:
-      # A pasta que o GitLab Pages irá publicar.
       - public
       
-  # Define que este job só deve ser executado na branch 'main'.
   rules:
     - if: $CI_COMMIT_BRANCH == "main"
