@@ -24,41 +24,8 @@
           </div>
         </header> -->
 
-        <!-- Conteúdo textual -->
-        <section v-if="ponto.texto && ponto.texto.length > 0" class="mb-5">
-          <div class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <div v-for="(paragrafo, index) in ponto.texto" :key="index" class="card-info-text-block">
-              <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Listas -->
-        <section v-if="ponto.listas && ponto.listas.length > 0" class="mb-5">
-          <div v-for="(lista, index) in ponto.listas" :key="`lista-${index}`" class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <h4 class="mb-0">{{ lista.titulo }}</h4>
-            <ul class="mb-0">
-              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-2">
-                <p class="mb-0">{{ item }}</p>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- Imagem (se houver) -->
-        <section v-if="ponto.imagem" class="mb-5">
-          <div class="text-center">
-            <img 
-              :src="ponto.imagem" 
-              :alt="ponto.descricaoImagem || 'Imagem ilustrativa'" 
-              class="img-fluid rounded shadow"
-              :aria-label="ponto.descricaoImagem || 'Imagem ilustrativa'"
-            />
-            <p v-if="ponto.descricaoImagem" class="text-muted mt-2 small">
-              {{ ponto.descricaoImagem }}
-            </p>
-          </div>
-        </section>
+        <!-- Conteúdo sequencial usando o ContentRenderer -->
+        <ContentRenderer v-if="ponto.conteudo && ponto.conteudo.length > 0" :conteudo="ponto.conteudo" />
       </div>
     </div>
   </div>
@@ -67,6 +34,7 @@
 <script setup>
 import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
+import ContentRenderer from '../components/ContentRenderer.vue'
 import { getPontoBySlugs, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()

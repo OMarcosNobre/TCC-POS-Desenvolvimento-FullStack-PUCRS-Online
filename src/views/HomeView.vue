@@ -3,17 +3,23 @@
     <div>
       <!-- Banner com conteúdo da capa -->
       <section id="boas-vindas">
-        <div class="sus-card-info border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4" v-if="capaData">
-          <div class="col-lg-12 d-flex align-items-center justify-content-center">
-            <img :src="capaData.imagem" :alt="capaData.descricaoImagem" class="img-fluid col-11 col-md-9 col-lg-7 col-xl-6 mb-3 mb-md-0 me-md-4"
-              :aria-label="capaData.descricaoImagem" />
+        <div class="sus-card-info border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4" v-if="capaData && capaData.conteudo">
+          <!-- Imagem da capa (primeira imagem encontrada no conteúdo) -->
+          <div v-if="capaImagem" class="col-lg-12 d-flex align-items-center justify-content-center">
+            <img :src="capaImagem.src" :alt="capaImagem.alt" class="img-fluid col-11 col-md-9 col-lg-7 col-xl-6 mb-3 mb-md-0 me-md-4"
+              :aria-label="capaImagem.alt" />
           </div>
+          
           <h2 id="sus-titulo-home" class="py-0 m-0 align-content-center text-center">Seja bem-vindo(a) ao <strong>{{
               capaData.titulo }}</strong>!
           </h2>
-          <p id="sus-texto-home" class="message-text py-0 pt-0 pb-0 m-0" v-for="(paragrafo, index) in capaData.texto"
-          :key="index">{{ paragrafo }}</p>
+          
+          <!-- Texto da capa (todos os textos encontrados no conteúdo) -->
+          <p v-for="(texto, index) in capaTextos" :key="index" 
+             id="sus-texto-home" 
+             class="message-text py-0 pt-0 pb-0 m-0">{{ texto }}</p>
         </div>
+        
         <div v-if="loading" class="text-center py-5" style="height: 260px; width: 100%; display: flex; justify-content: center; align-items: center; background-color: #f8f9fa;">
           <div class="br-loading"></div>
           <p>Carregando conteúdo...</p>
@@ -49,8 +55,9 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, computed } from 'vue'
 import CardNavegacao from '../components/CardNavegacao.vue'
+import ContentRenderer from '../components/ContentRenderer.vue'
 import { getCapaData, getCapitulos, loadGuiaData } from '../services/dataService'
 
 const capaData = ref(null)
@@ -58,6 +65,19 @@ const capitulos = ref([])
 const loading = ref(true)
 const loadingCapitulos = ref(true)
 const error = ref(null)
+
+// Extrair imagem da capa do conteúdo sequencial
+const capaImagem = computed(() => {
+  if (!capaData.value?.conteudo) return null;
+  return capaData.value.conteudo.find(item => item.tipo === 'imagem')?.dados || null;
+})
+
+// Extrair todos os textos da capa do conteúdo sequencial
+const capaTextos = computed(() => {
+  if (!capaData.value?.conteudo) return [];
+  const textoItems = capaData.value.conteudo.filter(item => item.tipo === 'texto');
+  return textoItems.flatMap(item => item.dados);
+})
 
 const loadHomeData = async () => {
   try {

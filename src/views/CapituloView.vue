@@ -24,41 +24,8 @@
           </div>
         </header> -->
 
-        <!-- Conteúdo textual -->
-        <section v-if="capitulo.texto && capitulo.texto.length > 0" class="mb-5">
-          <div class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <div v-for="(paragrafo, index) in capitulo.texto" :key="index" class="card-info-text-block">
-              <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Listas -->
-        <section v-if="capitulo.listas && capitulo.listas.length > 0" class="mb-5">
-          <div v-for="(lista, index) in capitulo.listas" :key="`lista-${index}`" class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <h4 class="mb-0">{{ lista.titulo }}</h4>
-            <ul class="mb-0">
-              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-1">
-                <p class="mb-0">{{ item }}</p>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- Imagem (se houver) -->
-        <section v-if="capitulo.imagem" class="mb-5">
-          <div class="text-center">
-            <img 
-              :src="capitulo.imagem" 
-              :alt="capitulo.descricaoImagem || 'Imagem ilustrativa'" 
-              class="img-fluid rounded shadow"
-              :aria-label="capitulo.descricaoImagem || 'Imagem ilustrativa'"
-            />
-            <p v-if="capitulo.descricaoImagem" class="text-muted mt-2 small">
-              {{ capitulo.descricaoImagem }}
-            </p>
-          </div>
-        </section>
+        <!-- Conteúdo sequencial usando o ContentRenderer -->
+        <ContentRenderer v-if="capitulo.conteudo && capitulo.conteudo.length > 0" :conteudo="capitulo.conteudo" />
 
         <!-- Cards de navegação para seções -->
         <section v-if="capitulo.secoes && capitulo.secoes.length > 0" class="mt-0">
@@ -92,6 +59,7 @@
 import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import CardNavegacao from '../components/CardNavegacao.vue'
+import ContentRenderer from '../components/ContentRenderer.vue'
 import { getCapituloBySlug, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()

@@ -1,83 +1,119 @@
 {
   "capa": {
     "titulo": "Guia de Mudanças Clímáticas",
-    "texto": [
-      "Que bom ter você aqui!",
-      "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. Vamos fortalecer o cuidado com a saúde da população e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
-    ],
-    "imagem": "/images/guia-mudanca-clima-logo.svg",
-    "descricaoImagem": "marca do Guia de Mudanças Climáticas e Saúde"
+    "conteudo": [
+      {
+        "tipo": "texto",
+        "dados": [
+          "Que bom ter você aqui!",
+          "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. Vamos fortalecer o cuidado com a saúde da população e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
+        ]
+      },
+      {
+        "tipo": "imagem",
+        "dados": {
+          "src": "/images/guia-mudanca-clima-logo.svg",
+          "alt": "marca do Guia de Mudanças Climáticas e Saúde"
+        }
+      }
+    ]
   },
   "capitulos": [
     {
       "id": "cap-1",
       "slug": "equidade-em-saude-e-mudancas-climaticas",
       "titulo": "Equidade em Saúde e Mudanças Climáticas",
-      "icone": "fas fa-users",
-      "texto": [
-        "<h4>Introdução</h4>",
-        "A equidade, é um dos princípios do SUS que, está profundamente relacionado às mudanças climáticas e contribui para superação das desigualdades geradas por injustiças e pelo racismo ambiental. As populações mais impactadas são as que, em geral, menos contribuem para a degradação ambiental.",
-        "No entanto, devido a processos históricos de opressão e exclusão, vivem e trabalham em condições que as expõem de forma desproporcional aos impactos das mudanças climáticas, como em territórios com infraestrutura urbana e habitacional precária, baixa qualidade do ar, maior exposição ao calor extremo, e vulnerabilidade a doenças transmissíveis, dentre outras.",
-        "Essas populações são também as mais afetadas pelas consequências de desastres socioambientais, pela insegurança alimentar e nutricional, e pelas barreiras ao acesso a direitos sexuais e reprodutivos, entre outras dimensões da vulnerabilidade social. Diante desse cenário, é imperativo que a equidade seja adotada como eixo estruturante na formulação de políticas e ações voltadas para os impactos das mudanças climáticas sobre a saúde, contribuindo assim para a promoção da justiça climática.",
-        "<h4>Racismo ambiental</h4>",
-        "A expressão racismo ambiental foi criada na década de 1980 pelo Dr. Benjamin Franklin Chavis Jr., em meio a protestos contra depósitos de resíduos tóxicos no condado de Warren, no estado da Carolina do Norte (EUA), onde a maioria da população era negra.",
-        "Ainda hoje a estrutura racista da nossa sociedade, mantém pessoas negras, indígenas, moradoras de áreas periféricas, pessoas em situação de rua e em outras condições de vulnerabilidade vivendo, em sua maioria, em áreas de maior risco de enchentes, deslizamentos de terra, falta de acesso à água potável e ao saneamento básico etc. São essas também as populações mais afetadas pelos impactos das mudanças climáticas, embora não sejam as principais responsáveis pela sua intensificação (Invivo, 2022).",
-        "Essas comunidades geralmente também enfrentam maiores barreiras de acesso a medidas individuais de adaptação à crise climática, como, por exemplo, a instalação de ar condicionado em contextos de calor extremo. É importante salientar, no entanto, que, apesar das desigualdades, essas mesmas comunidades também desenvolvem estratégias resilientes e soluções locais de adaptação em seus territórios, a partir da construção de projetos coletivos, articulações intersetoriais e fortalecimento do desenvolvimento comunitário.",
-        "Dentre as iniciativas já documentadas, destacam-se projetos de reciclagem, hortas comunitárias e ações de educação popular. Essas respostas locais, embora fundamentais, não substituem o papel do Estado na formulação e implementação de políticas públicas de enfrentamento ao racismo ambiental, que assegurem a justiça climática e ambiental. Além dos fatores socioeconômicos, é importante ressaltar que condições de saúde prévias (comorbidades) e hábitos de vida também influenciam a vulnerabilidade aos efeitos climáticos.",
-        "Por fim, o acesso à informação qualificada e oportuna sobre medidas preventivas e de resposta a eventos climáticos extremos é fundamental para o enfrentamento individual e coletivo (BRASIL, 2024e).",
-        "<h4>Gênero e mudanças climáticas</h4>",
-        "Normas sociais, papeis atribuídos e relações de gênero, influenciam de forma decisiva tanto a vulnerabilidade, quanto a capacidade adaptativa, frente aos impactos das mudanças climáticas na saúde. A crise climática, associada ao aprofundamento das desigualdades sociais, é resultado direto da ação humana e da persistência de estruturas históricas de opressão, como o racismo e o colonialismo (Weaver; Gad; Zota, 2023).",
-        "As mulheres representam cerca de 70% dos 1,3 bilhões de pessoas que vivem atualmente em situação de extrema pobreza, e estão desproporcionalmente expostas os efeitos adversos das mudanças climáticas. Isso ocorre, em grande parte, devido às desigualdades estruturais que atravessam suas condições de vida, trabalho e saúde, agravando disparidades de gênero já existentes.",
-        "Durante eventos climáticos extremos, a mortalidade entre mulheres tende a ser maior, reflexo de desigualdades em mobilidade, acesso à informação, recursos econômicos e poder de decisão. As mudanças climáticas também amplificam riscos à saúde de pessoas pertencentes a minorias sexuais e de gênero   devido à discriminação institucionalizada, ao estigma e à violência de gênero, sobretudo em contextos de deslocamento, emergência humanitária e insegurança alimentar (Kilpatrick et al., 2024; Simmonds et al., 2022).",
-        "Assim, é essencial reconhecer que a intersecção entre gênero e mudanças climáticas, demanda políticas públicas sensíveis às desigualdades e baseadas na promoção dos direitos humanos. Incorporar essa perspectiva é indispensável para a construção de estratégias de adaptação e mitigação que sejam justas, inclusivas e eficazes.",
-        "<b>Vulnerabilidades intrínsecas</b>, associadas a características biológicas, fisiológicas, etárias ou individuais como crianças, gestantes, idosos e pessoas com doenças crônicas ou deficiência, que aumentam a suscetibilidade aos impactos climáticos;",
-        "<b>Vulnerabilidades socialmente produzidas</b>, que caracterizam grupos vulnerabilizados,  aqueles submetidos a condições historicamente construídas de desigualdade, exclusão e opressão. Nesse caso, a vulnerabilidade não está no indivíduo, mas em seu contexto social, político e econômico."
+      "icone": "fas fa-userls",
+      "conteudo": [
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/19850436_6196832.jpg",
+            "alt": "Foto legal"
+          }
+        },
+        {
+          "tipo": "link",
+          "dados": {
+            "titulo": "Para saber ainda mais clique aqui",
+            "url": "https://www.google.com/"
+          }
+        },
+        {
+          "tipo": "aspas",
+          "dados": "- Esse é um treco de texto um pouco diferente que chamamos de aspas"
+        },
+        {
+          "tipo": "texto",
+          "dados": [
+            "A equidade, é um dos princípios do SUS que, está profundamente relacionado às mudanças climáticas e contribui para superação das desigualdades geradas por injustiças e pelo racismo ambiental. As populações mais impactadas são as que, em geral, menos contribuem para a degradação ambiental.",
+            "No entanto, devido a processos históricos de opressão e exclusão, vivem e trabalham em condições que as expõem de forma desproporcional aos impactos das mudanças climáticas, como em territórios com infraestrutura urbana e habitacional precária, baixa qualidade do ar, maior exposição ao calor extremo, e vulnerabilidade a doenças transmissíveis, dentre outras.",
+            "Essas populações são também as mais afetadas pelas consequências de desastres socioambientais, pela insegurança alimentar e nutricional, e pelas barreiras ao acesso a direitos sexuais e reprodutivos, entre outras dimensões da vulnerabilidade social. Diante desse cenário, é imperativo que a equidade seja adotada como eixo estruturante na formulação de políticas e ações voltadas para os impactos das mudanças climáticas sobre a saúde, contribuindo assim para a promoção da justiça climática.",
+            "<h4>Racismo ambiental</h4>",
+            "A expressão racismo ambiental foi criada na década de 1980 pelo Dr. Benjamin Franklin Chavis Jr., em meio a protestos contra depósitos de resíduos tóxicos no condado de Warren, no estado da Carolina do Norte (EUA), onde a maioria da população era negra.",
+            "Ainda hoje a estrutura racista da nossa sociedade, mantém pessoas negras, indígenas, moradoras de áreas periféricas, pessoas em situação de rua e em outras condições de vulnerabilidade vivendo, em sua maioria, em áreas de maior risco de enchentes, deslizamentos de terra, falta de acesso à água potável e ao saneamento básico etc. São essas também as populações mais afetadas pelos impactos das mudanças climáticas, embora não sejam as principais responsáveis pela sua intensificação (Invivo, 2022).",
+            "Essas comunidades geralmente também enfrentam maiores barreiras de acesso a medidas individuais de adaptação à crise climática, como, por exemplo, a instalação de ar condicionado em contextos de calor extremo. É importante salientar, no entanto, que, apesar das desigualdades, essas mesmas comunidades também desenvolvem estratégias resilientes e soluções locais de adaptação em seus territórios, a partir da construção de projetos coletivos, articulações intersetoriais e fortalecimento do desenvolvimento comunitário.",
+            "Dentre as iniciativas já documentadas, destacam-se projetos de reciclagem, hortas comunitárias e ações de educação popular. Essas respostas locais, embora fundamentais, não substituem o papel do Estado na formulação e implementação de políticas públicas de enfrentamento ao racismo ambiental, que assegurem a justiça climática e ambiental. Além dos fatores socioeconômicos, é importante ressaltar que condições de saúde prévias (comorbidades) e hábitos de vida também influenciam a vulnerabilidade aos efeitos climáticos.",
+            "Por fim, o acesso à informação qualificada e oportuna sobre medidas preventivas e de resposta a eventos climáticos extremos é fundamental para o enfrentamento individual e coletivo (BRASIL, 2024e).",
+            "<h4>Gênero e mudanças climáticas</h4>",
+            "Normas sociais, papeis atribuídos e relações de gênero, influenciam de forma decisiva tanto a vulnerabilidade, quanto a capacidade adaptativa, frente aos impactos das mudanças climáticas na saúde. A crise climática, associada ao aprofundamento das desigualdades sociais, é resultado direto da ação humana e da persistência de estruturas históricas de opressão, como o racismo e o colonialismo (Weaver; Gad; Zota, 2023).",
+            "As mulheres representam cerca de 70% dos 1,3 bilhões de pessoas que vivem atualmente em situação de extrema pobreza, e estão desproporcionalmente expostas os efeitos adversos das mudanças climáticas. Isso ocorre, em grande parte, devido às desigualdades estruturais que atravessam suas condições de vida, trabalho e saúde, agravando disparidades de gênero já existentes.",
+            "Durante eventos climáticos extremos, a mortalidade entre mulheres tende a ser maior, reflexo de desigualdades em mobilidade, acesso à informação, recursos econômicos e poder de decisão. As mudanças climáticas também amplificam riscos à saúde de pessoas pertencentes a minorias sexuais e de gênero   devido à discriminação institucionalizada, ao estigma e à violência de gênero, sobretudo em contextos de deslocamento, emergência humanitária e insegurança alimentar (Kilpatrick et al., 2024; Simmonds et al., 2022).",
+            "Assim, é essencial reconhecer que a intersecção entre gênero e mudanças climáticas, demanda políticas públicas sensíveis às desigualdades e baseadas na promoção dos direitos humanos. Incorporar essa perspectiva é indispensável para a construção de estratégias de adaptação e mitigação que sejam justas, inclusivas e eficazes.",
+            "<b>Vulnerabilidades intrínsecas</b>, associadas a características biológicas, fisiológicas, etárias ou individuais como crianças, gestantes, idosos e pessoas com doenças crônicas ou deficiência, que aumentam a suscetibilidade aos impactos climáticos;",
+            "<b>Vulnerabilidades socialmente produzidas</b>, que caracterizam grupos vulnerabilizados,  aqueles submetidos a condições historicamente construídas de desigualdade, exclusão e opressão. Nesse caso, a vulnerabilidade não está no indivíduo, mas em seu contexto social, político e econômico."
+          ]
+        }
       ],
-      "listas": [],
       "secoes": [
         {
           "id": "cap-1-1",
           "slug": "populacoes-e-individuos-de-maior-risco",
           "titulo": "Populações e indivíduos de maior risco",
           "icone": "fas fa-users",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Vulneráveis",
-              "itens": [
-                "Crianças e pessoas idosas;",
-                "Gestantes;",
-                "Pessoas com doenças crônicas e comorbidades;",
-                "Pessoas com transtorno mental, principalmente as formas graves;",
-                "Pessoas com transtorno do desenvolvimento intelectual;",
-                "Pessoas dependentes de drogas ilícitas ou álcool;",
-                "Pessoas acamadas ou com mobilidade limitada e em cuidados paliativos;",
-                "População indígena menor de 5 anos;",
-                "População indígena isolada e/ou de recente contato."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Vulneráveis",
+                "itens": [
+                  "Crianças e pessoas idosas;",
+                  "Gestantes;",
+                  "Pessoas com doenças crônicas e comorbidades;",
+                  "Pessoas com transtorno mental, principalmente as formas graves;",
+                  "Pessoas com transtorno do desenvolvimento intelectual;",
+                  "Pessoas dependentes de drogas ilícitas ou álcool;",
+                  "Pessoas acamadas ou com mobilidade limitada e em cuidados paliativos;",
+                  "População indígena menor de 5 anos;",
+                  "População indígena isolada e/ou de recente contato."
+                ]
+              }
             },
             {
-              "titulo": "Vulnerabilizados:",
-              "itens": [
-                "Mulheres;",
-                "População LGBTQIA+;",
-                "População negra;",
-                "População indígena;",
-                "Povos e Comunidades Tradicionais;",
-                "Pessoas em maior risco de insegurança alimentar e nutricional e hídrica;",
-                "Pessoas em situação de rua;",
-                "Populações do campo, floresta e águas;",
-                "Populações que vivem em localidades de difícil acesso geográfico;",
-                "Pessoas em situação de vulnerabilidade socioeconômica;",
-                "Pessoas que vivem em comunidades periféricas e/ou em ilhas urbanas de calor, com menor acesso a áreas verdes;",
-                "Pessoas que vivem em áreas propensas a alagamentos e deslizamentos;",
-                "Pessoas que vivem ou trabalham em áreas costeiras sob risco de fenômenos meteorológicos extremos;",
-                "Pessoas que vivem ou trabalham próximas a locais com índices de qualidade do ar considerados prejudiciais à saúde humana;",
-                "Trabalhadores expostos à poluição do ar em situações de queimadas (como bombeiros e brigadistas) e ao tráfego intenso (como motoristas);",
-                "Pessoas sem acesso a ambientes climatizados;",
-                "Trabalhadores ao ar livre e expostos ao sol;",
-                "Trabalhadores do campo, das águas e das florestas."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Vulnerabilizados:",
+                "itens": [
+                  "Mulheres;",
+                  "População LGBTQIA+;",
+                  "População negra;",
+                  "População indígena;",
+                  "Povos e Comunidades Tradicionais;",
+                  "Pessoas em maior risco de insegurança alimentar e nutricional e hídrica;",
+                  "Pessoas em situação de rua;",
+                  "Populações do campo, floresta e águas;",
+                  "Populações que vivem em localidades de difícil acesso geográfico;",
+                  "Pessoas em situação de vulnerabilidade socioeconômica;",
+                  "Pessoas que vivem em comunidades periféricas e/ou em ilhas urbanas de calor, com menor acesso a áreas verdes;",
+                  "Pessoas que vivem em áreas propensas a alagamentos e deslizamentos;",
+                  "Pessoas que vivem ou trabalham em áreas costeiras sob risco de fenômenos meteorológicos extremos;",
+                  "Pessoas que vivem ou trabalham próximas a locais com índices de qualidade do ar considerados prejudiciais à saúde humana;",
+                  "Trabalhadores expostos à poluição do ar em situações de queimadas (como bombeiros e brigadistas) e ao tráfego intenso (como motoristas);",
+                  "Pessoas sem acesso a ambientes climatizados;",
+                  "Trabalhadores ao ar livre e expostos ao sol;",
+                  "Trabalhadores do campo, das águas e das florestas."
+                ]
+              }
             }
           ],
           "pontos": []
@@ -87,39 +123,50 @@
           "slug": "impacto-aos-servicos-de-saude",
           "titulo": "Impacto aos serviços de saúde",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Sobrecarga e demanda assistencial:",
-              "itens": [
-                "Aumento da demanda por atendimento, exigindo a readequação de recursos humanos, físicos, estruturais e de insumos;",
-                "Mudança no perfil epidemiológico de doenças transmissíveis e acidentes por animais peçonhentos, exigindo adaptação dos protocolos assistenciais e intensificação da vigilância epidemiológica;",
-                "Aumento da pressão sobre os trabalhadores da saúde, que também são afetados pela crise climática e enfrentam jornadas mais intensas, escassez de insumos, estresse físico e emocional, além de riscos relacionados a doenças transmissíveis e falta de infraestrutura adequada."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Sobrecarga e demanda assistencial:",
+                "itens": [
+                  "Aumento da demanda por atendimento, exigindo a readequação de recursos humanos, físicos, estruturais e de insumos;",
+                  "Mudança no perfil epidemiológico de doenças transmissíveis e acidentes por animais peçonhentos, exigindo adaptação dos protocolos assistenciais e intensificação da vigilância epidemiológica;",
+                  "Aumento da pressão sobre os trabalhadores da saúde, que também são afetados pela crise climática e enfrentam jornadas mais intensas, escassez de insumos, estresse físico e emocional, além de riscos relacionados a doenças transmissíveis e falta de infraestrutura adequada."
+                ]
+              }
             },
             {
-              "titulo": "Barreiras de acesso e logística:",
-              "itens": [
-                "Dificuldades logísticas para transporte fluvial e aéreo em áreas indígenas, rurais e ribeirinhas devido à seca, estiagem, inundações ou incêndios florestais;",
-                "Interrupção de comunicações por falhas no acesso à internet e telefonia durante eventos climáticos extremos;",
-                "Falta de acesso à água potável nas unidades de saúde durante secas ou inundações;",
-                "Interrupções no fornecimento de energia elétrica e outros serviços essenciais, comprometendo o funcionamento de equipamentos, conservação de medicamentos e atendimento emergencial."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Barreiras de acesso e logística:",
+                "itens": [
+                  "Dificuldades logísticas para transporte fluvial e aéreo em áreas indígenas, rurais e ribeirinhas devido à seca, estiagem, inundações ou incêndios florestais;",
+                  "Interrupção de comunicações por falhas no acesso à internet e telefonia durante eventos climáticos extremos;",
+                  "Falta de acesso à água potável nas unidades de saúde durante secas ou inundações;",
+                  "Interrupções no fornecimento de energia elétrica e outros serviços essenciais, comprometendo o funcionamento de equipamentos, conservação de medicamentos e atendimento emergencial."
+                ]
+              }
             },
             {
-              "titulo": "Falhas na cadeia de suprimentos e infraestrutura:",
-              "itens": [
-                "Comprometimento do abastecimento de medicamentos, insumos e equipamentos durante emergências climáticas;",
-                "Falhas no sistema de ar-condicionado em períodos de calor extremo, prejudicando o conforto térmico e o armazenamento de medicamentos e insumos sensíveis;",
-                "Alagamentos e danos estruturais em unidades de saúde não adaptadas para resistir a ventos fortes, enchentes ou calor extremo, evidenciando a falta de resiliência urbana."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Falhas na cadeia de suprimentos e infraestrutura:",
+                "itens": [
+                  "Comprometimento do abastecimento de medicamentos, insumos e equipamentos durante emergências climáticas;",
+                  "Falhas no sistema de ar-condicionado em períodos de calor extremo, prejudicando o conforto térmico e o armazenamento de medicamentos e insumos sensíveis;",
+                  "Alagamentos e danos estruturais em unidades de saúde não adaptadas para resistir a ventos fortes, enchentes ou calor extremo, evidenciando a falta de resiliência urbana."
+                ]
+              }
             },
             {
-              "titulo": "Vulnerabilidades territoriais:",
-              "itens": [
-                "A intensidade dos danos aos serviços de saúde é agravada por desigualdades socioeconômicas, condições demográficas e fatores geográficos específicos de cada território;",
-                "Impactos climáticos sobre o território — como destruição de moradias, deslocamento populacional ou insegurança alimentar — afetam diretamente a capacidade de resposta e a pressão sobre os serviços de saúde locais."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Vulnerabilidades territoriais:",
+                "itens": [
+                  "A intensidade dos danos aos serviços de saúde é agravada por desigualdades socioeconômicas, condições demográficas e fatores geográficos específicos de cada território;",
+                  "Impactos climáticos sobre o território — como destruição de moradias, deslocamento populacional ou insegurança alimentar — afetam diretamente a capacidade de resposta e a pressão sobre os serviços de saúde locais."
+                ]
+              }
             }
           ],
           "pontos": []
@@ -129,65 +176,82 @@
           "slug": "recomendacoes-para-os-servicos-de-saude",
           "titulo": "Recomendações para os serviços de saúde",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Fortalecimento institucional e da capacidade de adaptação:",
-              "itens": [
-                "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
-                "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
-                "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
-                "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
-                "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Fortalecimento institucional e da capacidade de adaptação:",
+                "itens": [
+                  "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
+                  "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
+                  "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
+                  "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
+                  "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
+                ]
+              }
             },
             {
-              "titulo": "Promoção de práticas clínicas sustentáveis e baseadas em evidência",
-              "itens": [
-                "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
-                "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
-                "Priorizar medicamentos eficazes que também tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
-                "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Promoção de práticas clínicas sustentáveis e baseadas em evidência",
+                "itens": [
+                  "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
+                  "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
+                  "Priorizar medicamentos eficazes que também tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
+                  "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
+                ]
+              }
             },
             {
-              "titulo": "Educação, formação e comunicação em saúde:",
-              "itens": [
-                "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
-                "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
-                "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
-                "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
-                "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária. ."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Educação, formação e comunicação em saúde:",
+                "itens": [
+                  "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
+                  "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
+                  "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
+                  "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
+                  "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária. ."
+                ]
+              }
             },
             {
-              "titulo": "Infraestrutura e sustentabilidade dos serviços:",
-              "itens": [
-                "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
-                "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
-                "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
-                "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
-                "Reduzir a peada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
-                "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Infraestrutura e sustentabilidade dos serviços:",
+                "itens": [
+                  "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
+                  "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
+                  "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
+                  "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
+                  "Reduzir a peada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
+                  "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
+                ]
+              }
             },
             {
-              "titulo": "Pesquisa, financiamento e intersetorialidade:",
-              "itens": [
-                "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
-                "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
-                "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Pesquisa, financiamento e intersetorialidade:",
+                "itens": [
+                  "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
+                  "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
+                  "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
+                ]
+              }
             },
             {
-              "titulo": "Organização e processo de trabalho:",
-              "itens": [
-                "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
-                "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
-                "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
-                "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
-                "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Organização e processo de trabalho:",
+                "itens": [
+                  "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
+                  "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
+                  "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
+                  "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
+                  "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
+                ]
+              }
             }
           ],
           "pontos": []
@@ -197,10 +261,14 @@
           "slug": "mudancas-climaticas-e-migracoes",
           "titulo": "Mudanças climáticas e migrações",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "As mudanças climáticas intensificam os fatores ambientais que impactam a migração de pessoas. Mudanças nos padrões climáticos e eventos climáticos extremos, como ciclones, enchentes, secas prolongadas e incêndios florestais, podem forçar as pessoas a se deslocarem de seus territórios. E podem afetar a migração por meio de seus efeitos adversos nos fatores socioeconômicos, incluindo o comprometimento da produção, impactos negativos na saúde pública, além do surgimento ou intensificação de conflitos (IOM, 2025)."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "As mudanças climáticas intensificam os fatores ambientais que impactam a migração de pessoas. Mudanças nos padrões climáticos e eventos climáticos extremos, como ciclones, enchentes, secas prolongadas e incêndios florestais, podem forçar as pessoas a se deslocarem de seus territórios. E podem afetar a migração por meio de seus efeitos adversos nos fatores socioeconômicos, incluindo o comprometimento da produção, impactos negativos na saúde pública, além do surgimento ou intensificação de conflitos (IOM, 2025)."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         }
       ]
@@ -210,34 +278,35 @@
       "slug": "como-podemos-contribuir",
       "titulo": "Como podemos contribuir",
       "icone": "fas fa-users-medical",
-      "texto": [],
-      "listas": [],
+      "conteudo": [],
       "secoes": [
         {
           "id": "cap-2-1",
           "slug": "atencao-a-saude",
           "titulo": "Atenção à Saúde",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Atenção à Saúde",
-              "itens": [
-                "Identificar e prestar atendimento qualificado e em rede aos agravos à saúde atribuíveis às mudanças climáticas;",
-                "Atentar para os alertas precoces de fenômenos meteorológicos e previsões de surtos de doenças sensíveis ao clima, organizando atendimento para responder em contextos individuais e comunitários;",
-                "Aprimorar os procedimentos de atenção e monitoramento da saúde durante ondas de calor, considerando o aumento dos riscos associados;",
-                "Qualificar o atendimento às pessoas expostas aos extremos de temperatura, extremos de precipitação e a poluição do ar.",
-                "Identificar por meio da análise da situação de saúde as populações expostas ou vulneráveis às mudanças climáticas e reconhecer estratégias de adaptação desenvolvidas pela sociedade civil e pela comunidade;",
-                "Contribuir na promoção e comunicação em saúde para a população sobre os impactos das mudanças climáticas na saúde, destacando cobenefícios para a saúde associados ao meio ambiente e outros setores;",
-                "Participar de programas de educação continuada e formação de profissionais promovendo a compreensão da relação entre mudanças climáticas e saúde;",
-                "Sensibilizar a equipe para a importância de um cuidado integral durante eventos meteorológicos extremos, considerando aspectos individuais, emocionais, sociais, culturais, espirituais e ambientais;",
-                "Promover ações coletivas de autocuidado e prevenção ao esgotamento dos profissionais da saúde, respeitando os próprios limites e os dos colegas, contribuindo para adaptações necessárias na organização do trabalho devido às mudanças climáticas;",
-                "Contribuir para a construção de Planos de Adaptação à Mudança do Clima do Setor Saúde desenvolvidos no âmbito dos estados, Distrito Federal e municípios;",
-                "Dialogar com os diferentes setores do governo e da sociedade civil, reconhecendo a saúde como elemento central afetada e necessária para responder aos impactos climáticos;",
-                "Refletir e promover novas formas de viver alinhadas ao enfoque ecossistêmico, especialmente os saberes dos povos originários e comunidades tradicionais brasileiras;",
-                "Estimular o respeito e a reconexão com a natureza como estratégia para promoção de uma saúde integral;",
-                "Realizar a notificação compulsória, preenchendo a ficha individual e/ou de surto, conforme cada situação, e dar início à investigação epidemiológica dos casos suspeitos ou confirmados de doenças, agravos ou eventos de saúde pública identificados durante o atendimento."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Atenção à Saúde",
+                "itens": [
+                  "Identificar e prestar atendimento qualificado e em rede aos agravos à saúde atribuíveis às mudanças climáticas;",
+                  "Atentar para os alertas precoces de fenômenos meteorológicos e previsões de surtos de doenças sensíveis ao clima, organizando atendimento para responder em contextos individuais e comunitários;",
+                  "Aprimorar os procedimentos de atenção e monitoramento da saúde durante ondas de calor, considerando o aumento dos riscos associados;",
+                  "Qualificar o atendimento às pessoas expostas aos extremos de temperatura, extremos de precipitação e a poluição do ar.",
+                  "Identificar por meio da análise da situação de saúde as populações expostas ou vulneráveis às mudanças climáticas e reconhecer estratégias de adaptação desenvolvidas pela sociedade civil e pela comunidade;",
+                  "Contribuir na promoção e comunicação em saúde para a população sobre os impactos das mudanças climáticas na saúde, destacando cobenefícios para a saúde associados ao meio ambiente e outros setores;",
+                  "Participar de programas de educação continuada e formação de profissionais promovendo a compreensão da relação entre mudanças climáticas e saúde;",
+                  "Sensibilizar a equipe para a importância de um cuidado integral durante eventos meteorológicos extremos, considerando aspectos individuais, emocionais, sociais, culturais, espirituais e ambientais;",
+                  "Promover ações coletivas de autocuidado e prevenção ao esgotamento dos profissionais da saúde, respeitando os próprios limites e os dos colegas, contribuindo para adaptações necessárias na organização do trabalho devido às mudanças climáticas;",
+                  "Contribuir para a construção de Planos de Adaptação à Mudança do Clima do Setor Saúde desenvolvidos no âmbito dos estados, Distrito Federal e municípios;",
+                  "Dialogar com os diferentes setores do governo e da sociedade civil, reconhecendo a saúde como elemento central afetada e necessária para responder aos impactos climáticos;",
+                  "Refletir e promover novas formas de viver alinhadas ao enfoque ecossistêmico, especialmente os saberes dos povos originários e comunidades tradicionais brasileiras;",
+                  "Estimular o respeito e a reconexão com a natureza como estratégia para promoção de uma saúde integral;",
+                  "Realizar a notificação compulsória, preenchendo a ficha individual e/ou de surto, conforme cada situação, e dar início à investigação epidemiológica dos casos suspeitos ou confirmados de doenças, agravos ou eventos de saúde pública identificados durante o atendimento."
+                ]
+              }
             }
           ],
           "pontos": []
@@ -247,23 +316,25 @@
           "slug": "vigilancia-em-saude",
           "titulo": "Vigilância em Saúde",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Vigilância em Saúde",
-              "itens": [
-                "Estabelecer uma vigilância em saúde que considere as variáveis climáticas e os efeitos de suas alterações para a saúde da população e para os serviços de saúde;",
-                "Realizar vigilância epidemiológica de doenças e agravos sensíveis ao clima, como os acidentes por animais peçonhentos, determinadas doenças de transmissão vetorial (malária, dengue, zika), doenças relacionadas ao calor (estresse por calor e insolação), doenças transmissíveis (leptospirose), doenças causadas ou agravadas pela poluição do ar (asma, acidentes vasculares cerebrais), etc.;",
-                "Estabelecer sistemas de alerta e medidas de proteção e adaptação para eventos meteorológicos extremos, e previsão de surtos de doenças;",
-                "Elaborar intervenções e contribuir para a conscientização dos serviços de gestão de acordo com as condições apresentadas, em especial da APS, somado à atenção e identificação dos grupos de maior risco;",
-                "Priorizar a disseminação de informações em saúde relacionadas aos riscos das mudanças climáticas e às medidas de prevenção, proteção e adaptação, junto a grupos em situação de maior vulnerabilidade e que enfrentam barreiras de acesso à saúde. Essa comunicação pode ocorrer por meio da APS, priorizando ações comunitárias in loco, como visitas domiciliares realizadas por enfermeiros, médicos de família, profissionais de equipes e-Multi, agentes comunitários de saúde e agentes de combate a endemias;",
-                "Participar e coordenar a elaboração e implementação de Planos de Adaptação à Mudança do Clima do Setor Saúde;",
-                "Participar e coordenar a elaboração de Planos de Contingência para eventos climáticos extremos;",
-                "Colaborar com pesquisas científicas e educação continuada destinadas a compreender melhor os efeitos das mudanças climáticas na saúde e desenvolver medidas eficazes de prevenção;",
-                "Promover intersetorialmente, juntamente com o governo e as autoridades municipais, a redução dos riscos por meio da prevenção e recuperação dos territórios (reflorestamento urbano, proteção de áreas costeiras, restrições em áreas propensas a enchentes etc.) e melhor preparação e adaptação às mudanças climáticas;",
-                "Possibilitar a notificação de agravos relacionados à crise ambiental e climática, através dos sistemas de informação, para melhor qualificação dos dados;",
-                "Apoiar as comunidades em ações locais de adaptação e redução de impactos das mudanças climáticas na saúde comunitária."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Vigilância em Saúde",
+                "itens": [
+                  "Estabelecer uma vigilância em saúde que considere as variáveis climáticas e os efeitos de suas alterações para a saúde da população e para os serviços de saúde;",
+                  "Realizar vigilância epidemiológica de doenças e agravos sensíveis ao clima, como os acidentes por animais peçonhentos, determinadas doenças de transmissão vetorial (malária, dengue, zika), doenças relacionadas ao calor (estresse por calor e insolação), doenças transmissíveis (leptospirose), doenças causadas ou agravadas pela poluição do ar (asma, acidentes vasculares cerebrais), etc.;",
+                  "Estabelecer sistemas de alerta e medidas de proteção e adaptação para eventos meteorológicos extremos, e previsão de surtos de doenças;",
+                  "Elaborar intervenções e contribuir para a conscientização dos serviços de gestão de acordo com as condições apresentadas, em especial da APS, somado à atenção e identificação dos grupos de maior risco;",
+                  "Priorizar a disseminação de informações em saúde relacionadas aos riscos das mudanças climáticas e às medidas de prevenção, proteção e adaptação, junto a grupos em situação de maior vulnerabilidade e que enfrentam barreiras de acesso à saúde. Essa comunicação pode ocorrer por meio da APS, priorizando ações comunitárias in loco, como visitas domiciliares realizadas por enfermeiros, médicos de família, profissionais de equipes e-Multi, agentes comunitários de saúde e agentes de combate a endemias;",
+                  "Participar e coordenar a elaboração e implementação de Planos de Adaptação à Mudança do Clima do Setor Saúde;",
+                  "Participar e coordenar a elaboração de Planos de Contingência para eventos climáticos extremos;",
+                  "Colaborar com pesquisas científicas e educação continuada destinadas a compreender melhor os efeitos das mudanças climáticas na saúde e desenvolver medidas eficazes de prevenção;",
+                  "Promover intersetorialmente, juntamente com o governo e as autoridades municipais, a redução dos riscos por meio da prevenção e recuperação dos territórios (reflorestamento urbano, proteção de áreas costeiras, restrições em áreas propensas a enchentes etc.) e melhor preparação e adaptação às mudanças climáticas;",
+                  "Possibilitar a notificação de agravos relacionados à crise ambiental e climática, através dos sistemas de informação, para melhor qualificação dos dados;",
+                  "Apoiar as comunidades em ações locais de adaptação e redução de impactos das mudanças climáticas na saúde comunitária."
+                ]
+              }
             }
           ],
           "pontos": []
@@ -273,72 +344,92 @@
           "slug": "gestao-em-saude",
           "titulo": "Gestão em Saúde",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Gestão em Saúde",
-              "itens": [
-                "Preparar os serviços de saúde para se adaptarem ao aumento da temperatura, por meio de ambientes de trabalho adequadamente climatizados, incluindo, sempre que possível, o desenvolvimento de áreas verdes nos ambientes de atendimento à população. Além disso, contribuir para a formação e atuação de profissionais de saúde qualificados para as situações sensíveis às mudanças climáticas;"
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Gestão em Saúde",
+                "itens": [
+                  "Preparar os serviços de saúde para se adaptarem ao aumento da temperatura, por meio de ambientes de trabalho adequadamente climatizados, incluindo, sempre que possível, o desenvolvimento de áreas verdes nos ambientes de atendimento à população. Além disso, contribuir para a formação e atuação de profissionais de saúde qualificados para as situações sensíveis às mudanças climáticas;"
+                ]
+              }
             },
             {
-              "titulo": "Entre as ações para sistemas de saúde mais resilientes recomenda-se:",
-              "itens": [
-                "Fortalecimento institucional e da capacidade de adaptação;",
-                "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
-                "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
-                "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
-                "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
-                "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Entre as ações para sistemas de saúde mais resilientes recomenda-se:",
+                "itens": [
+                  "Fortalecimento institucional e da capacidade de adaptação;",
+                  "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
+                  "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
+                  "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
+                  "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
+                  "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
+                ]
+              }
             },
             {
-              "titulo": "Promoção de práticas clínicas sustentáveis e baseadas em evidência:",
-              "itens": [
-                "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
-                "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
-                "Priorizar medicamentos eficazes que tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
-                "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Promoção de práticas clínicas sustentáveis e baseadas em evidência:",
+                "itens": [
+                  "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
+                  "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
+                  "Priorizar medicamentos eficazes que tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
+                  "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
+                ]
+              }
             },
             {
-              "titulo": "Educação, formação e comunicação em saúde:",
-              "itens": [
-                "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
-                "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
-                "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
-                "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
-                "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Educação, formação e comunicação em saúde:",
+                "itens": [
+                  "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
+                  "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
+                  "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
+                  "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
+                  "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária."
+                ]
+              }
             },
             {
-              "titulo": "Infraestrutura e sustentabilidade dos serviços:",
-              "itens": [
-                "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
-                "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
-                "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
-                "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
-                "Reduzir a pegada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
-                "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Infraestrutura e sustentabilidade dos serviços:",
+                "itens": [
+                  "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
+                  "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
+                  "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
+                  "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
+                  "Reduzir a pegada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
+                  "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
+                ]
+              }
             },
             {
-              "titulo": "Pesquisa, financiamento e intersetorialidade:",
-              "itens": [
-                "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
-                "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
-                "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Pesquisa, financiamento e intersetorialidade:",
+                "itens": [
+                  "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
+                  "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
+                  "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
+                ]
+              }
             },
             {
-              "titulo": "Organização e processo de trabalho:",
-              "itens": [
-                "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
-                "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
-                "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
-                "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
-                "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Organização e processo de trabalho:",
+                "itens": [
+                  "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
+                  "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
+                  "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
+                  "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
+                  "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
+                ]
+              }
             }
           ],
           "pontos": [
@@ -347,67 +438,88 @@
               "slug": "sistemas-de-saude-resilientes",
               "titulo": "Sistemas de Saude Resilientes",
               "icone": "fas fa-users-medical",
-              "texto": [
-                "Entre as ações para sistemas de saúde mais resilientes recomenda-se:"
-              ],
-              "listas": [
+              "conteudo": [
                 {
-                  "titulo": "Fortalecimento institucional e da capacidade de adaptação:",
-                  "itens": [
-                    "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
-                    "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
-                    "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
-                    "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
-                    "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
+                  "tipo": "texto",
+                  "dados": [
+                    "Entre as ações para sistemas de saúde mais resilientes recomenda-se:"
                   ]
                 },
                 {
-                  "titulo": "Promoção de práticas clínicas sustentáveis e baseadas em evidência:",
-                  "itens": [
-                    "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
-                    "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
-                    "Priorizar medicamentos eficazes que tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
-                    "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Fortalecimento institucional e da capacidade de adaptação:",
+                    "itens": [
+                      "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
+                      "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
+                      "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
+                      "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
+                      "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
+                    ]
+                  }
                 },
                 {
-                  "titulo": "Educação, formação e comunicação em saúde:",
-                  "itens": [
-                    "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
-                    "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
-                    "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
-                    "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
-                    "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Promoção de práticas clínicas sustentáveis e baseadas em evidência:",
+                    "itens": [
+                      "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
+                      "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
+                      "Priorizar medicamentos eficazes que tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
+                      "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
+                    ]
+                  }
                 },
                 {
-                  "titulo": "Infraestrutura e sustentabilidade dos serviços:",
-                  "itens": [
-                    "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
-                    "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
-                    "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
-                    "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
-                    "Reduzir a pegada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
-                    "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Educação, formação e comunicação em saúde:",
+                    "itens": [
+                      "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
+                      "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
+                      "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
+                      "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
+                      "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária."
+                    ]
+                  }
                 },
                 {
-                  "titulo": "Pesquisa, financiamento e intersetorialidade:",
-                  "itens": [
-                    "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
-                    "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
-                    "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Infraestrutura e sustentabilidade dos serviços:",
+                    "itens": [
+                      "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
+                      "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
+                      "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
+                      "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
+                      "Reduzir a pegada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
+                      "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
+                    ]
+                  }
                 },
                 {
-                  "titulo": "Organização e processo de trabalho:",
-                  "itens": [
-                    "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
-                    "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
-                    "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
-                    "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
-                    "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Pesquisa, financiamento e intersetorialidade:",
+                    "itens": [
+                      "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
+                      "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
+                      "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Organização e processo de trabalho:",
+                    "itens": [
+                      "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
+                      "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
+                      "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
+                      "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
+                      "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
+                    ]
+                  }
                 }
               ]
             }
@@ -418,25 +530,27 @@
           "slug": "populacao-em-geral",
           "titulo": "População em geral",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "ORIENTAÇÕES PARA A POPULAÇÃO DE COMO ENFRENTAR OS IMPACTOS DAS MUDANÇAS CLIMÁTICAS NA SAÚDE",
-              "itens": [
-                "Aqui estão algumas ações para serem utilizadas de forma individual e/ou coletiva para adaptação e mitigação em relação as mudanças climáticas. Lembrando sempre que cada indivíduo, família, comunidade e território apresenta suas especificidades e as ações devem ser inseridas dentro de cada contexto social, cultural e econômico.",
-                "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
-                "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
-                "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária);",
-                "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
-                "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
-                "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis, recicláveis ou compostáveis;",
-                "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
-                "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
-                "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
-                "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
-                "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
-                "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "ORIENTAÇÕES PARA A POPULAÇÃO DE COMO ENFRENTAR OS IMPACTOS DAS MUDANÇAS CLIMÁTICAS NA SAÚDE",
+                "itens": [
+                  "Aqui estão algumas ações para serem utilizadas de forma individual e/ou coletiva para adaptação e mitigação em relação as mudanças climáticas. Lembrando sempre que cada indivíduo, família, comunidade e território apresenta suas especificidades e as ações devem ser inseridas dentro de cada contexto social, cultural e econômico.",
+                  "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
+                  "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
+                  "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária);",
+                  "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
+                  "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
+                  "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis, recicláveis ou compostáveis;",
+                  "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
+                  "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
+                  "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
+                  "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
+                  "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
+                  "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
+                ]
+              }
             }
           ],
           "pontos": [
@@ -445,20 +559,22 @@
               "slug": "calor-intenso",
               "titulo": "Calor Intenso",
               "icone": "fas fa-users-medical",
-              "texto": [],
-              "listas": [
+              "conteudo": [
                 {
-                  "titulo": "Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:",
-                  "itens": [
-                    "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
-                    "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
-                    "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
-                    "Evitar roupas sintéticas;",
-                    "Procurar manter a pele sempre hidratada;",
-                    "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
-                    "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
-                    "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde)."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:",
+                    "itens": [
+                      "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
+                      "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
+                      "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
+                      "Evitar roupas sintéticas;",
+                      "Procurar manter a pele sempre hidratada;",
+                      "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
+                      "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
+                      "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde)."
+                    ]
+                  }
                 }
               ]
             },
@@ -467,19 +583,21 @@
               "slug": "frio-intenso",
               "titulo": "Frio Intenso",
               "icone": "fas fa-users-medical",
-              "texto": [],
-              "listas": [
+              "conteudo": [
                 {
-                  "titulo": "Diante de extremos de temperatura como o frio intenso, seguir algumas orientações:",
-                  "itens": [
-                    "Manter os ambientes internos protegidos do vento e do frio, vedando janelas e frestas se possível, mas garantindo ventilação adequada para evitar o acúmulo de gases ou poluentes;",
-                    "Usar roupas com tecidos quentes, protegendo especialmente as extremidades como mãos, pés e cabeça;",
-                    "Usar cobertores e roupas de cama adequadas durante o sono, especialmente para crianças, pessoas idosas e pessoas acamadas;",
-                    "Manter o ambiente seco em locais com alta umidade, evitando mofo e agravamento das doenças respiratórias;",
-                    "Evitar banhos com água muito fria e não ficar exposto por muito tempo a ambientes externos;",
-                    "Utilizar aquecedores com segurança, mantendo o ambiente ventilado e evitar o uso de carvão para o aquecimento, por aumentar o risco de intoxicação por monóxido de carbono;",
-                    "Manter a ingestão de água e líquidos, mesmo durante os dias frios;"
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Diante de extremos de temperatura como o frio intenso, seguir algumas orientações:",
+                    "itens": [
+                      "Manter os ambientes internos protegidos do vento e do frio, vedando janelas e frestas se possível, mas garantindo ventilação adequada para evitar o acúmulo de gases ou poluentes;",
+                      "Usar roupas com tecidos quentes, protegendo especialmente as extremidades como mãos, pés e cabeça;",
+                      "Usar cobertores e roupas de cama adequadas durante o sono, especialmente para crianças, pessoas idosas e pessoas acamadas;",
+                      "Manter o ambiente seco em locais com alta umidade, evitando mofo e agravamento das doenças respiratórias;",
+                      "Evitar banhos com água muito fria e não ficar exposto por muito tempo a ambientes externos;",
+                      "Utilizar aquecedores com segurança, mantendo o ambiente ventilado e evitar o uso de carvão para o aquecimento, por aumentar o risco de intoxicação por monóxido de carbono;",
+                      "Manter a ingestão de água e líquidos, mesmo durante os dias frios;"
+                    ]
+                  }
                 }
               ]
             },
@@ -488,28 +606,30 @@
               "slug": "enchentes-e-inundacoes",
               "titulo": "Enchentes e Inundações",
               "icone": "fas fa-users-medical",
-              "texto": [],
-              "listas": [
+              "conteudo": [
                 {
-                  "titulo": "Diante de extremos de precipitação como enchentes e inundações, seguir algumas orientações:",
-                  "itens": [
-                    "Observar se sua residência ou trabalho se encontra em área de risco, em caso positivo, recomenda-se sair do local preventivamente, mesmo diante de cenários de menor gravidade. Com a previsão de chuvas intensas, a evacuação deve ocorrer com antecedência;",
-                    "Procurar saber os locais onde estão localizados os abrigos e Pontos de apoio disponíveis na sua área de residência;",
-                    "Manter os animais de estimação com as vacinas atualizadas e levá-los junto em caso de evacuação;",
-                    "Manter a caixa d’água sempre tampada;",
-                    "Proteger a casa contra a entrada de animais silvestres que podem ir em busca de abrigo durante as enchentes;",
-                    "Deixar separados números de telefones de pessoas próximas, documentos, receitas médicas de medicamentos de uso contínuo e demais itens essenciais de uso individual/família;",
-                    "Armazenar os alimentos duráveis e de fácil armazenamento;",
-                    "Deixar disponível lanternas, rádio a pilha ou bateria e pilhas extras;",
-                    "Ao menor sinal de aumento do nível da água, proteger seus pertences de valor, guardar os produtos de limpeza, medicamentos e alimentos em locais elevados;",
-                    "Desligar o fornecimento de gás, água e a chave geral de energia elétrica antes de deixar o imóvel;",
-                    "Em caso de uso de geradores, gás propanos ou churrasqueiras a carvão, deixá-los a pelo menos 6 metros de distância da residência;",
-                    "Evitar se locomover de carro durante enchentes e inundações, devido aos riscos de acidentes e consequentemente afogamentos;",
-                    "Não entrar e atravessar áreas alagadas, mesmo que seja para socorrer outras pessoas, melhor acionar o resgate profissional, ou jogar um objeto flutuante e aguardar a chegada dos socorristas;",
-                    "Ficar atento às orientações das autoridades locais em relação a liberação das vias para o tráfego seguro de veículos e pedestres;",
-                    "Não consumir e nem utilizar água proveniente de enchentes e inundações para higiene ou alimentação;",
-                    "Evitar o contato direto com a água de enchentes e inundações, utilizar botas, luvas e capas protetoras durante os deslocamentos;"
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Diante de extremos de precipitação como enchentes e inundações, seguir algumas orientações:",
+                    "itens": [
+                      "Observar se sua residência ou trabalho se encontra em área de risco, em caso positivo, recomenda-se sair do local preventivamente, mesmo diante de cenários de menor gravidade. Com a previsão de chuvas intensas, a evacuação deve ocorrer com antecedência;",
+                      "Procurar saber os locais onde estão localizados os abrigos e Pontos de apoio disponíveis na sua área de residência;",
+                      "Manter os animais de estimação com as vacinas atualizadas e levá-los junto em caso de evacuação;",
+                      "Manter a caixa d’água sempre tampada;",
+                      "Proteger a casa contra a entrada de animais silvestres que podem ir em busca de abrigo durante as enchentes;",
+                      "Deixar separados números de telefones de pessoas próximas, documentos, receitas médicas de medicamentos de uso contínuo e demais itens essenciais de uso individual/família;",
+                      "Armazenar os alimentos duráveis e de fácil armazenamento;",
+                      "Deixar disponível lanternas, rádio a pilha ou bateria e pilhas extras;",
+                      "Ao menor sinal de aumento do nível da água, proteger seus pertences de valor, guardar os produtos de limpeza, medicamentos e alimentos em locais elevados;",
+                      "Desligar o fornecimento de gás, água e a chave geral de energia elétrica antes de deixar o imóvel;",
+                      "Em caso de uso de geradores, gás propanos ou churrasqueiras a carvão, deixá-los a pelo menos 6 metros de distância da residência;",
+                      "Evitar se locomover de carro durante enchentes e inundações, devido aos riscos de acidentes e consequentemente afogamentos;",
+                      "Não entrar e atravessar áreas alagadas, mesmo que seja para socorrer outras pessoas, melhor acionar o resgate profissional, ou jogar um objeto flutuante e aguardar a chegada dos socorristas;",
+                      "Ficar atento às orientações das autoridades locais em relação a liberação das vias para o tráfego seguro de veículos e pedestres;",
+                      "Não consumir e nem utilizar água proveniente de enchentes e inundações para higiene ou alimentação;",
+                      "Evitar o contato direto com a água de enchentes e inundações, utilizar botas, luvas e capas protetoras durante os deslocamentos;"
+                    ]
+                  }
                 }
               ]
             },
@@ -518,16 +638,18 @@
               "slug": "estiagem-e-secas-prolongadas",
               "titulo": "Estiagem e Secas Prolongadas",
               "icone": "fas fa-users-medical",
-              "texto": [],
-              "listas": [
+              "conteudo": [
                 {
-                  "titulo": "Diante de extremos de precipitação como estiagem e secas prolongadas, seguir algumas orientações:",
-                  "itens": [
-                    "Evitar o desperdício de água e proteger as fontes de abastecimento;",
-                    "Manter uma reserva de água potável devidamente armazenada;",
-                    "Coletar e armazenar água da chuva para uso não potável, como aguar as plantas e descarga sanitária;",
-                    "Realizar o tratamento de água utilizando o hipoclorito de sódio disponível na unidade de saúde, ou por fervura, para o consumo humano."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Diante de extremos de precipitação como estiagem e secas prolongadas, seguir algumas orientações:",
+                    "itens": [
+                      "Evitar o desperdício de água e proteger as fontes de abastecimento;",
+                      "Manter uma reserva de água potável devidamente armazenada;",
+                      "Coletar e armazenar água da chuva para uso não potável, como aguar as plantas e descarga sanitária;",
+                      "Realizar o tratamento de água utilizando o hipoclorito de sódio disponível na unidade de saúde, ou por fervura, para o consumo humano."
+                    ]
+                  }
                 }
               ]
             }
@@ -540,22 +662,23 @@
       "slug": "calor",
       "titulo": "Calor",
       "icone": "fas fa-users-medical",
-      "texto": [],
-      "listas": [],
+      "conteudo": [],
       "secoes": [
         {
           "id": "cap-3-1",
           "slug": "principais-doencas-e-agravos-relacionados-ao-calor",
           "titulo": "Principais doenças e agravos relacionados ao calor",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Quadro 1 do anexo",
-              "itens": [
-                "informação em breve",
-                "informação em breve"
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Quadro 1 do anexo",
+                "itens": [
+                  "informação em breve",
+                  "informação em breve"
+                ]
+              }
             }
           ],
           "pontos": []
@@ -565,10 +688,14 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "O calor elevado pode ocasionar uma variedade de síndromes clínicas resultantes da interrupção da termorregulação em pessoas expostas. Essas síndromes variam desde uma gravidade leve como edema pelo calor, até gravidade alta no caso de insolação, com a presença de uma disfunção termorreguladora grave."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "O calor elevado pode ocasionar uma variedade de síndromes clínicas resultantes da interrupção da termorregulação em pessoas expostas. Essas síndromes variam desde uma gravidade leve como edema pelo calor, até gravidade alta no caso de insolação, com a presença de uma disfunção termorreguladora grave."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -576,10 +703,14 @@
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "Estresse por calor está relacionado a um aumento na mortalidade cardiorrespiratória e esse efeito é agravado pela poluição do ar. As mudanças climáticas aumentam a frequência e a intensidade das ondas de calor e a exposição a índices de calor mais elevados também está correlacionada com um aumento nas hospitalizações e visitas ambulatoriais de pessoas com doenças respiratórias, como asma, bronquite e Doença Pulmonar Obstrutiva Crônica (DPOC), com variações observadas de acordo com o período do ano, idade e etnia. Além disso, a distribuição de pólen pode ser significativamente afetada por ondas de calor, o que, por sua vez, impacta nas doenças respiratórias."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Estresse por calor está relacionado a um aumento na mortalidade cardiorrespiratória e esse efeito é agravado pela poluição do ar. As mudanças climáticas aumentam a frequência e a intensidade das ondas de calor e a exposição a índices de calor mais elevados também está correlacionada com um aumento nas hospitalizações e visitas ambulatoriais de pessoas com doenças respiratórias, como asma, bronquite e Doença Pulmonar Obstrutiva Crônica (DPOC), com variações observadas de acordo com o período do ano, idade e etnia. Além disso, a distribuição de pólen pode ser significativamente afetada por ondas de calor, o que, por sua vez, impacta nas doenças respiratórias."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -587,10 +718,14 @@
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "A exposição ao calor pode causar danos progressivos aos tecidos renais e contribuir para o risco de doença renal aguda ou crônica através de vários mecanismos patofisiológicos.  O estresse por calor atua em diversas vias e de forma mais complexa, a desidratação é um dos efeitos do calor e não uma entidade nosológica em si. O estresse por calor reduz o fluxo sanguíneo renal devido à redistribuição do sangue para a pele para dissipar o calor, o que pode causar isquemia renal e hipóxia, especialmente nos túbulos renais. Isso pode ser exacerbado pela ativação do sistema renina-angiotensina-aldosterona, que ocorre em resposta à hipovolemia induzida pelo calor. Além disso, o aumento da temperatura corporal central pode induzir estresse oxidativo e inflamação nos rins, contribuindo para a lesão tubular. A ativação do sistema imunológico inato, incluindo neutrófilos e macrófagos, também desempenha um papel significativo na lesão renal induzida pelo calor e insolação. a insolação, esta é caracterizada por disfunção do sistema nervoso central e uma temperatura corporal central superior aos valores normais, alcançando temperatura maior que 40°C. Quando o ganho de calor excede a perda de calor (fase não compensatória), a temperatura corporal segue aumentando e desencadeando distúrbios circulatórios, citotoxicidade e respostas inflamatórias mal adaptativas, que induzem disfunção multiorgânica, incluindo lesão renal aguda. Esta insuficiência renal aguda causada por insolação pode evoluir para doença renal crônica. O calor também pode provocar quadros de infecção urinária e urolitíase, o último principalmente através de mecanismos relacionados à desidratação e alterações na composição urinária, em parte devido à desidratação que leva a volumes urinários mais baixos e maior concentração de solutos na urina. Há outras apresentações relacionadas ao estresse pelo calor, incluindo síncope pelo calor, exaustão, fadiga e cãibras pelo calor. Essas condições também podem estar associadas a anormalidades eletrolíticas e lesão renal."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "A exposição ao calor pode causar danos progressivos aos tecidos renais e contribuir para o risco de doença renal aguda ou crônica através de vários mecanismos patofisiológicos.  O estresse por calor atua em diversas vias e de forma mais complexa, a desidratação é um dos efeitos do calor e não uma entidade nosológica em si. O estresse por calor reduz o fluxo sanguíneo renal devido à redistribuição do sangue para a pele para dissipar o calor, o que pode causar isquemia renal e hipóxia, especialmente nos túbulos renais. Isso pode ser exacerbado pela ativação do sistema renina-angiotensina-aldosterona, que ocorre em resposta à hipovolemia induzida pelo calor. Além disso, o aumento da temperatura corporal central pode induzir estresse oxidativo e inflamação nos rins, contribuindo para a lesão tubular. A ativação do sistema imunológico inato, incluindo neutrófilos e macrófagos, também desempenha um papel significativo na lesão renal induzida pelo calor e insolação. a insolação, esta é caracterizada por disfunção do sistema nervoso central e uma temperatura corporal central superior aos valores normais, alcançando temperatura maior que 40°C. Quando o ganho de calor excede a perda de calor (fase não compensatória), a temperatura corporal segue aumentando e desencadeando distúrbios circulatórios, citotoxicidade e respostas inflamatórias mal adaptativas, que induzem disfunção multiorgânica, incluindo lesão renal aguda. Esta insuficiência renal aguda causada por insolação pode evoluir para doença renal crônica. O calor também pode provocar quadros de infecção urinária e urolitíase, o último principalmente através de mecanismos relacionados à desidratação e alterações na composição urinária, em parte devido à desidratação que leva a volumes urinários mais baixos e maior concentração de solutos na urina. Há outras apresentações relacionadas ao estresse pelo calor, incluindo síncope pelo calor, exaustão, fadiga e cãibras pelo calor. Essas condições também podem estar associadas a anormalidades eletrolíticas e lesão renal."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -598,10 +733,14 @@
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "Altas temperaturas favorecem a evaporação da lágrima e o desenvolvimento ou agravamento da síndrome do olho seco (DED), especialmente em crianças. Além disso, o calor extremo ativa vias inflamatórias, como a HSP90–AKT–NF-κB, provocando dor, vermelhidão e inchaço ocular. O calor também contribui para a recorrência de infecções virais oculares e pode interferir na biomecânica da córnea, afetando a pressão intraocular."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Altas temperaturas favorecem a evaporação da lágrima e o desenvolvimento ou agravamento da síndrome do olho seco (DED), especialmente em crianças. Além disso, o calor extremo ativa vias inflamatórias, como a HSP90–AKT–NF-κB, provocando dor, vermelhidão e inchaço ocular. O calor também contribui para a recorrência de infecções virais oculares e pode interferir na biomecânica da córnea, afetando a pressão intraocular."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -609,10 +748,14 @@
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "A exposição ao calor pode induzir ao excesso de sudorese que se acumula na superfície da pele, o que pode provocar prurido e irritação na pele. A transpiração causada pelo calor e o desequilíbrio de fluidos e eletrólitos podem ser um indutor para agravamento de lesões cutâneas. Na ocorrência de muita perda de água transepidérmica a função da barreira cutânea é interrompida por meio de uma variedade de mecanismos, de modo que a pele ficará mais sensível a estimulantes físicos e químicos. Em situações de aumento de temperatura, associada com maior exposição a raios ultravioletas, deve-se estar atento para condições como eritema solar, queimadura de sol e câncer de pele."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "A exposição ao calor pode induzir ao excesso de sudorese que se acumula na superfície da pele, o que pode provocar prurido e irritação na pele. A transpiração causada pelo calor e o desequilíbrio de fluidos e eletrólitos podem ser um indutor para agravamento de lesões cutâneas. Na ocorrência de muita perda de água transepidérmica a função da barreira cutânea é interrompida por meio de uma variedade de mecanismos, de modo que a pele ficará mais sensível a estimulantes físicos e químicos. Em situações de aumento de temperatura, associada com maior exposição a raios ultravioletas, deve-se estar atento para condições como eritema solar, queimadura de sol e câncer de pele."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -620,10 +763,14 @@
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "O estresse por calor pode comprometer a integridade da barreira epitelial intestinal. Isso ocorre devido à hipertermia e hipóxia, que resultam em redistribuição do fluxo sanguíneo, levando a um \"intestino permeável\". Essa condição permite a translocação de antígenos luminais, endotoxinas e bactérias patogênicas, desencadeando inflamação local e sistêmica. O estresse por calor está associado ainda ao aumento da produção de citocinas pró-inflamatórias e ao estresse oxidativo, que contribuem para a disfunção da barreira intestinal. Do mesmo modo, a insolação está associada a um aumento nos níveis de endotoxinas e citocinas pró-inflamatórias no sangue, o que pode contribuir para a disfunção de múltiplos órgãos. Ainda, sintomas gastrointestinais como náuseas, vômitos e diarreia são comuns em pacientes com insolação e estão associados a piores desfechos clínicos, incluindo maior tempo de internação em unidades de terapia intensiva e aumento da mortalidade."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "O estresse por calor pode comprometer a integridade da barreira epitelial intestinal. Isso ocorre devido à hipertermia e hipóxia, que resultam em redistribuição do fluxo sanguíneo, levando a um \"intestino permeável\". Essa condição permite a translocação de antígenos luminais, endotoxinas e bactérias patogênicas, desencadeando inflamação local e sistêmica. O estresse por calor está associado ainda ao aumento da produção de citocinas pró-inflamatórias e ao estresse oxidativo, que contribuem para a disfunção da barreira intestinal. Do mesmo modo, a insolação está associada a um aumento nos níveis de endotoxinas e citocinas pró-inflamatórias no sangue, o que pode contribuir para a disfunção de múltiplos órgãos. Ainda, sintomas gastrointestinais como náuseas, vômitos e diarreia são comuns em pacientes com insolação e estão associados a piores desfechos clínicos, incluindo maior tempo de internação em unidades de terapia intensiva e aumento da mortalidade."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -631,10 +778,14 @@
           "slug": "sistema-neurologico",
           "titulo": "Sistema Neurológico",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "As ondas de calor podem exacerbar várias doenças neurológicas, especialmente aquelas que já comprometem a termorregulação e a função autonômica dos pacientes. Entre as condições mais afetadas estão as doenças neurodegenerativas, como a Doença de Alzheimer, a Doença de Parkinson e as Doenças do Neurônio Motor, incluindo a Esclerose Lateral Amiotrófica (ELA), possivelmente devido ao estresse oxidativo, inflamação e disfunção termorregulatória. As ondas de calor têm sido associadas a um aumento no risco de acidente vascular cerebral (AVC), particularmente o AVC isquêmico."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "As ondas de calor podem exacerbar várias doenças neurológicas, especialmente aquelas que já comprometem a termorregulação e a função autonômica dos pacientes. Entre as condições mais afetadas estão as doenças neurodegenerativas, como a Doença de Alzheimer, a Doença de Parkinson e as Doenças do Neurônio Motor, incluindo a Esclerose Lateral Amiotrófica (ELA), possivelmente devido ao estresse oxidativo, inflamação e disfunção termorregulatória. As ondas de calor têm sido associadas a um aumento no risco de acidente vascular cerebral (AVC), particularmente o AVC isquêmico."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -642,10 +793,14 @@
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "O calor pode afetar a saúde mental por meio de diversos mecanismos biológicos e sociais, impactando especialmente as populações mais vulneráveis, como pessoas idosas e indivíduos com condições em saúde mental preexistentes. A regulação da temperatura corporal é um processo fisiológico complexo que pode ser prejudicado em ambientes quentes, principalmente entre pacientes com quadros moderados a severos, cuja percepção ambiental pode estar comprometida. Além disso, o uso de psicofármacos, como antipsicóticos e estabilizadores de humor, pode interferir na termorregulação, exacerbando os efeitos adversos do calor. Portanto, é muito importante que os profissionais de saúde estejam atentos às prescrições medicamentosas durante esses episódios. O calor também afeta negativamente a qualidade do sono, fator que agrava sintomas em pessoas com condições em saúde mental, especialmente durante períodos de ondas de calor. Pessoas com demência, incluindo aqueles com doença de Alzheimer, podem apresentar maior agitação, confusão e desorganização cognitiva durante períodos de calor extremo. Entre populações indígenas, os efeitos das mudanças climáticas, incluindo o calor extremo, contribuem para a intensificação de problemas como estresse, ansiedade e depressão."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "O calor pode afetar a saúde mental por meio de diversos mecanismos biológicos e sociais, impactando especialmente as populações mais vulneráveis, como pessoas idosas e indivíduos com condições em saúde mental preexistentes. A regulação da temperatura corporal é um processo fisiológico complexo que pode ser prejudicado em ambientes quentes, principalmente entre pacientes com quadros moderados a severos, cuja percepção ambiental pode estar comprometida. Além disso, o uso de psicofármacos, como antipsicóticos e estabilizadores de humor, pode interferir na termorregulação, exacerbando os efeitos adversos do calor. Portanto, é muito importante que os profissionais de saúde estejam atentos às prescrições medicamentosas durante esses episódios. O calor também afeta negativamente a qualidade do sono, fator que agrava sintomas em pessoas com condições em saúde mental, especialmente durante períodos de ondas de calor. Pessoas com demência, incluindo aqueles com doença de Alzheimer, podem apresentar maior agitação, confusão e desorganização cognitiva durante períodos de calor extremo. Entre populações indígenas, os efeitos das mudanças climáticas, incluindo o calor extremo, contribuem para a intensificação de problemas como estresse, ansiedade e depressão."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -653,10 +808,14 @@
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "As alterações anatômicas e fisiológicas durante a gestação alteram as respostas termorregulatórias. O aumento do débito cardíaco e do volume plasmático, além do calor gerado pelo metabolismo fetal e depósitos adicionais de gordura, aumentam a vulnerabilidade das gestantes à exposição ao calor, especialmente nos estágios finais da gravidez. Os riscos relacionados ao calor durante a gravidez incluem parto prematuro, natimorto, baixo peso ao nascer (nascidos vivos com menos de 2500g), diabetes mellitus gestacional, ruptura prematura de membranas, anomalias congênitas, aumento de distúrbios hipertensivos e eventos cardiovasculares durante o parto. Essas condições não afetam apenas os resultados da gravidez, mas também têm implicações de longo prazo para parturientes e crianças."
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "As alterações anatômicas e fisiológicas durante a gestação alteram as respostas termorregulatórias. O aumento do débito cardíaco e do volume plasmático, além do calor gerado pelo metabolismo fetal e depósitos adicionais de gordura, aumentam a vulnerabilidade das gestantes à exposição ao calor, especialmente nos estágios finais da gravidez. Os riscos relacionados ao calor durante a gravidez incluem parto prematuro, natimorto, baixo peso ao nascer (nascidos vivos com menos de 2500g), diabetes mellitus gestacional, ruptura prematura de membranas, anomalias congênitas, aumento de distúrbios hipertensivos e eventos cardiovasculares durante o parto. Essas condições não afetam apenas os resultados da gravidez, mas também têm implicações de longo prazo para parturientes e crianças."
+              ]
+            }
           ],
-          "listas": [],
           "pontos": []
         },
         {
@@ -664,16 +823,22 @@
           "slug": "sistema-endocrinologico",
           "titulo": "Sistema Endocrinológico",
           "icone": "fas fa-users-medical",
-          "texto": [
-            "A exposição a temperaturas mais altas, como em ondas de calor, está associado a alterações na regulação hormonal, que podem afetar a termorregulação e aumentar o risco de doenças relacionadas ao calor, especialmente em indivíduos com doenças endócrinas.  as mulheres são particularmente vulneráveis, haja vista as mudanças hormonais experienciadas ao longo da vida. O aumento da temperatura média e eventos extremos de calor influenciam a manifestação de sintomas vasomotores e tendem a afetar sintomas relacionados à termorregulação na menopausa."
-          ],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Box. 9 do documento",
-              "itens": [
-                "informação em breve",
-                "informação em breve"
+              "tipo": "texto",
+              "dados": [
+                "A exposição a temperaturas mais altas, como em ondas de calor, está associado a alterações na regulação hormonal, que podem afetar a termorregulação e aumentar o risco de doenças relacionadas ao calor, especialmente em indivíduos com doenças endócrinas.  as mulheres são particularmente vulneráveis, haja vista as mudanças hormonais experienciadas ao longo da vida. O aumento da temperatura média e eventos extremos de calor influenciam a manifestação de sintomas vasomotores e tendem a afetar sintomas relacionados à termorregulação na menopausa."
               ]
+            },
+            {
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Box. 9 do documento",
+                "itens": [
+                  "informação em breve",
+                  "informação em breve"
+                ]
+              }
             }
           ],
           "pontos": []
@@ -683,25 +848,33 @@
           "slug": "o-que-comunicar-a-comunidade",
           "titulo": "O que comunicar à comunidade",
           "icone": "fas fa-users-medical",
-          "texto": [],
-          "listas": [
+          "conteudo": [
             {
-              "titulo": "Box. 11 do documento",
-              "itens": [
-                "informação em breve",
-                "informação em breve"
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Box. 11 do documento",
+                "itens": [
+                  "informação em breve",
+                  "informação em breve"
+                ]
+              }
             },
             {
-              "titulo": "Box. 12 do documento",
-              "itens": [
-                "informação em breve",
-                "informação em breve"
-              ]
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Box. 12 do documento",
+                "itens": [
+                  "informação em breve",
+                  "informação em breve"
+                ]
+              }
             },
             {
-              "titulo": "Durante os períodos de calor intenso, é importante adotar medidas que ajudem a proteger a saúde de toda a comunidade. Abaixo, algumas orientações para calor extremo:",
-              "itens": []
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Durante os períodos de calor intenso, é importante adotar medidas que ajudem a proteger a saúde de toda a comunidade. Abaixo, algumas orientações para calor extremo:",
+                "itens": []
+              }
             }
           ],
           "pontos": []

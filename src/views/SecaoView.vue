@@ -24,41 +24,8 @@
           </div>
         </header> -->
 
-        <!-- Conteúdo textual -->
-        <section v-if="secao.texto && secao.texto.length > 0" class="mb-5">
-          <div class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <div v-for="(paragrafo, index) in secao.texto" :key="index" class="card-info-text-block">
-              <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Listas -->
-        <section v-if="secao.listas && secao.listas.length > 0" class="mb-5">
-          <div v-for="(lista, index) in secao.listas" :key="`lista-${index}`" class="sus-card-info border-acessivel rounder-md p-4 mb-4">
-            <h4 class="mb-0">{{ lista.titulo }}</h4>
-            <ul class="mb-0">
-              <li v-for="(item, itemIndex) in lista.itens" :key="itemIndex" class="mb-1">
-                <p class="mb-0">{{ item }}</p>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- Imagem (se houver) -->
-        <section v-if="secao.imagem" class="mb-5">
-          <div class="text-center">
-            <img 
-              :src="secao.imagem" 
-              :alt="secao.descricaoImagem || 'Imagem ilustrativa'" 
-              class="img-fluid rounded shadow"
-              :aria-label="secao.descricaoImagem || 'Imagem ilustrativa'"
-            />
-            <p v-if="secao.descricaoImagem" class="text-muted mt-2 small">
-              {{ secao.descricaoImagem }}
-            </p>
-          </div>
-        </section>
+        <!-- Conteúdo sequencial usando o ContentRenderer -->
+        <ContentRenderer v-if="secao.conteudo && secao.conteudo.length > 0" :conteudo="secao.conteudo" />
 
         <!-- Cards de navegação para pontos -->
         <section v-if="secao.pontos && secao.pontos.length > 0" class="mt-0">
@@ -92,6 +59,7 @@
 import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import CardNavegacao from '../components/CardNavegacao.vue'
+import ContentRenderer from '../components/ContentRenderer.vue'
 import { getSecaoBySlugs, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()

@@ -14,6 +14,7 @@
   --color-sus-bg: #ffffff;
   --color-sus-shadow: rgba(38, 91, 216, 0.2);
   --color-sus-text: #0b0b0b;
+  --color-sus-aspas: #f8f8f8;
   --blue-button-color-text: #ffffff;
   --blue-button-color-isopen: #5884eb;
 
@@ -59,6 +60,7 @@
   --color-sus-bg: #000000;
   --color-sus-shadow: rgba(255, 255, 0, 0.8);
   --color-sus-text: #ffffff;
+  --color-sus-aspas: #5c5c5c;
   --blue-button-color-text: #000000;
   --blue-button-color-isopen: #cccc6a;
 
@@ -860,4 +862,13 @@ a.br-item:not(:disabled):hover {
   [data-theme="high-contrast"] .assigns {
     justify-content: center;
   }
+}
+
+.blockquote {
+    background-color: var(--color-sus-aspas);
+    border-left: 4px solid var(--blue-button-color-isopen);
+    font-style: italic;
+    margin: var(--spacing-scale-2x) 0;
+    padding: var(--spacing-scale-2x);
+    position: relative;
 }

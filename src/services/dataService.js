@@ -113,12 +113,80 @@ export const generateBreadcrumbs = (capituloSlug, secaoSlug, pontoSlug) => {
   return breadcrumbs;
 }
 
-// Função de busca no conteúdo do guia
+// Função de busca no conteúdo do guia (atualizada para nova estrutura)
 export const searchContent = (searchTerm) => {
   if (!searchTerm || !guiaData.value) return [];
 
   const term = searchTerm.toLowerCase().trim();
   const results = [];
+
+  // Função auxiliar para buscar em conteúdo sequencial
+  const searchInConteudo = (conteudo, context) => {
+    const conteudoResults = [];
+    
+    conteudo.forEach(item => {
+      switch (item.tipo) {
+        case 'texto':
+          item.dados.forEach(paragrafo => {
+            if (paragrafo.toLowerCase().includes(term)) {
+              const excerpt = paragrafo.length > 150 ? paragrafo.substring(0, 150) + '...' : paragrafo;
+              conteudoResults.push({
+                ...context,
+                content: excerpt,
+                score: 2 // Média relevância - conteúdo
+              });
+            }
+          });
+          break;
+          
+        case 'lista':
+          // Título da lista
+          if (item.dados.titulo && item.dados.titulo.toLowerCase().includes(term)) {
+            conteudoResults.push({
+              ...context,
+              content: `Lista: ${item.dados.titulo}`,
+              score: 2
+            });
+          }
+          
+          // Itens da lista
+          item.dados.itens.forEach(itemTexto => {
+            if (itemTexto.toLowerCase().includes(term)) {
+              const excerpt = itemTexto.length > 150 ? itemTexto.substring(0, 150) + '...' : itemTexto;
+              conteudoResults.push({
+                ...context,
+                content: `Item da lista: ${excerpt}`,
+                score: 1
+              });
+            }
+          });
+          break;
+          
+        case 'aspas':
+          if (item.dados.toLowerCase().includes(term)) {
+            const excerpt = item.dados.length > 150 ? item.dados.substring(0, 150) + '...' : item.dados;
+            conteudoResults.push({
+              ...context,
+              content: `Citação: ${excerpt}`,
+              score: 2
+            });
+          }
+          break;
+          
+        case 'link':
+          if (item.dados.titulo && item.dados.titulo.toLowerCase().includes(term)) {
+            conteudoResults.push({
+              ...context,
+              content: `Link: ${item.dados.titulo}`,
+              score: 2
+            });
+          }
+          break;
+      }
+    });
+    
+    return conteudoResults;
+  };
 
   // Buscar em capítulos
   guiaData.value.capitulos.forEach(capitulo => {
@@ -137,21 +205,18 @@ export const searchContent = (searchTerm) => {
       });
     }
 
-    // Buscar no texto do capítulo
-    if (capitulo.texto) {
-      capitulo.texto.forEach((texto, index) => {
-        if (texto.toLowerCase().includes(term)) {
-          capituloMatch = true;
-          const excerpt = texto.length > 150 ? texto.substring(0, 150) + '...' : texto;
-          capituloResults.push({
-            type: 'capitulo',
-            title: capitulo.titulo,
-            content: excerpt,
-            link: `/${capitulo.slug}`,
-            score: 2 // Média relevância - conteúdo
-          });
-        }
+    // Buscar no conteúdo sequencial do capítulo
+    if (capitulo.conteudo && capitulo.conteudo.length > 0) {
+      const conteudoResults = searchInConteudo(capitulo.conteudo, {
+        type: 'capitulo',
+        title: capitulo.titulo,
+        link: `/${capitulo.slug}`
       });
+      
+      if (conteudoResults.length > 0) {
+        capituloMatch = true;
+        capituloResults.push(...conteudoResults);
+      }
     }
 
     // Buscar em seções
@@ -172,64 +237,30 @@ export const searchContent = (searchTerm) => {
           });
         }
 
-        // Texto da seção
-        if (secao.texto) {
-          secao.texto.forEach(texto => {
-            if (texto.toLowerCase().includes(term)) {
-              secaoMatch = true;
-              const excerpt = texto.length > 150 ? texto.substring(0, 150) + '...' : texto;
-              secaoResults.push({
-                type: 'secao',
-                title: secao.titulo,
-                content: excerpt,
-                link: `/${capitulo.slug}/${secao.slug}`,
-                score: 2
-              });
-            }
+        // Buscar no conteúdo sequencial da seção
+        if (secao.conteudo && secao.conteudo.length > 0) {
+          const conteudoResults = searchInConteudo(secao.conteudo, {
+            type: 'secao',
+            title: secao.titulo,
+            link: `/${capitulo.slug}/${secao.slug}`
           });
+          
+          if (conteudoResults.length > 0) {
+            secaoMatch = true;
+            secaoResults.push(...conteudoResults);
+          }
         }
 
-        // Listas da seção
-        if (secao.listas) {
-          secao.listas.forEach(lista => {
-            if (lista.titulo && lista.titulo.toLowerCase().includes(term)) {
-              secaoMatch = true;
-              secaoResults.push({
-                type: 'secao',
-                title: secao.titulo,
-                content: `Lista: ${lista.titulo}`,
-                link: `/${capitulo.slug}/${secao.slug}`,
-                score: 2
-              });
-            }
-
-            if (lista.itens) {
-              lista.itens.forEach(item => {
-                if (item.toLowerCase().includes(term)) {
-                  secaoMatch = true;
-                  const excerpt = item.length > 150 ? item.substring(0, 150) + '...' : item;
-                  secaoResults.push({
-                    type: 'secao',
-                    title: secao.titulo,
-                    content: `Item da lista: ${excerpt}`,
-                    link: `/${capitulo.slug}/${secao.slug}`,
-                    score: 1
-                  });
-                }
-              });
-            }
-          });
-        }
-
-        // Pontos da seção
+        // Buscar em pontos
         if (secao.pontos) {
           secao.pontos.forEach(ponto => {
             let pontoMatch = false;
+            const pontoResults = [];
 
             // Título do ponto
             if (ponto.titulo && ponto.titulo.toLowerCase().includes(term)) {
               pontoMatch = true;
-              secaoResults.push({
+              pontoResults.push({
                 type: 'ponto',
                 title: ponto.titulo,
                 content: `Ponto: ${ponto.titulo} (Seção: ${secao.titulo})`,
@@ -238,57 +269,23 @@ export const searchContent = (searchTerm) => {
               });
             }
 
-            // Texto do ponto
-            if (ponto.texto) {
-              ponto.texto.forEach(texto => {
-                if (texto.toLowerCase().includes(term)) {
-                  pontoMatch = true;
-                  const excerpt = texto.length > 150 ? texto.substring(0, 150) + '...' : texto;
-                  secaoResults.push({
-                    type: 'ponto',
-                    title: ponto.titulo,
-                    content: excerpt,
-                    link: `/${capitulo.slug}/${secao.slug}/${ponto.slug}`,
-                    score: 2
-                  });
-                }
+            // Buscar no conteúdo sequencial do ponto
+            if (ponto.conteudo && ponto.conteudo.length > 0) {
+              const conteudoResults = searchInConteudo(ponto.conteudo, {
+                type: 'ponto',
+                title: ponto.titulo,
+                link: `/${capitulo.slug}/${secao.slug}/${ponto.slug}`
               });
-            }
-
-            // Listas do ponto
-            if (ponto.listas) {
-              ponto.listas.forEach(lista => {
-                if (lista.titulo && lista.titulo.toLowerCase().includes(term)) {
-                  pontoMatch = true;
-                  secaoResults.push({
-                    type: 'ponto',
-                    title: ponto.titulo,
-                    content: `Lista: ${lista.titulo}`,
-                    link: `/${capitulo.slug}/${secao.slug}/${ponto.slug}`,
-                    score: 2
-                  });
-                }
-
-                if (lista.itens) {
-                  lista.itens.forEach(item => {
-                    if (item.toLowerCase().includes(term)) {
-                      pontoMatch = true;
-                      const excerpt = item.length > 150 ? item.substring(0, 150) + '...' : item;
-                      secaoResults.push({
-                        type: 'ponto',
-                        title: ponto.titulo,
-                        content: `Item da lista: ${excerpt}`,
-                        link: `/${capitulo.slug}/${secao.slug}/${ponto.slug}`,
-                        score: 1
-                      });
-                    }
-                  });
-                }
-              });
+              
+              if (conteudoResults.length > 0) {
+                pontoMatch = true;
+                pontoResults.push(...conteudoResults);
+              }
             }
 
             if (pontoMatch) {
               secaoMatch = true;
+              secaoResults.push(...pontoResults);
             }
           });
         }
