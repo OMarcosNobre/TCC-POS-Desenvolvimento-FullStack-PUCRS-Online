@@ -11,15 +11,15 @@
         </div>
         
         <!-- Imagem -->
-        <div v-else-if="item.tipo === 'imagem'" class="image-content mb-1 text-center">
+        <div v-else-if="item.tipo === 'imagem'" class="image-content mb-4 text-center">
           <img 
             :src="item.dados.src" 
-            :alt="item.dados.alt || 'Imagem ilustrativa'" 
+            :alt="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')" 
             class="img-fluid rounded shadow"
-            :aria-label="item.dados.alt || 'Imagem ilustrativa'"
+            :aria-label="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')"
           />
-          <p v-if="item.dados.alt" class="text-muted my-2 text-left small">
-            {{ item.dados.alt }}
+          <p v-if="item.dados.alt && (Array.isArray(item.dados.alt) ? item.dados.alt.length > 0 : item.dados.alt)" class="text-muted text-left mt-2 small">
+            {{ Array.isArray(item.dados.alt) ? item.dados.alt.join('<br>') : item.dados.alt }}
           </p>
         </div>
         

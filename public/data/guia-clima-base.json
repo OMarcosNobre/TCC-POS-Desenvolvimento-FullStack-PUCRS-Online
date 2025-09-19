@@ -13,7 +13,9 @@
         "tipo": "imagem",
         "dados": {
           "src": "/images/guia-mudanca-clima-logo.svg",
-          "alt": "marca do Guia de Mudanças Climáticas e Saúde"
+          "alt": [
+            "marca do Guia de Mudanças Climáticas e Saúde"
+          ]
         }
       }
     ]
@@ -29,7 +31,9 @@
           "tipo": "imagem",
           "dados": {
             "src": "/images/19850436_6196832.jpg",
-            "alt": "Foto legal"
+            "alt": [
+              "Foto legal"
+            ]
           }
         },
         {
