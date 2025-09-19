@@ -19,7 +19,7 @@ pages:
     # 1. Instala as dependências do projeto.
     - npm install
     # 2. Constrói o site estático. O Vite gera tudo na pasta 'dist'.
-    - npm run build
+    - npm run build:gitlab
     # 3. O GitLab Pages exige que os arquivos do site estejam em uma pasta chamada 'public'.
     #    Este comando move o conteúdo da pasta 'dist' para uma pasta 'public'.
     - mv dist public
