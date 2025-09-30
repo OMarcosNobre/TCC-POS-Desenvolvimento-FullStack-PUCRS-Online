@@ -28,26 +28,6 @@
       "icone": "fas fa-userls",
       "conteudo": [
         {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/19850436_6196832.jpg",
-            "alt": [
-              "Foto legal"
-            ]
-          }
-        },
-        {
-          "tipo": "link",
-          "dados": {
-            "titulo": "Para saber ainda mais clique aqui",
-            "url": "https://www.google.com/"
-          }
-        },
-        {
-          "tipo": "aspas",
-          "dados": "- Esse é um treco de texto um pouco diferente que chamamos de aspas"
-        },
-        {
           "tipo": "texto",
           "dados": [
             "A equidade, é um dos princípios do SUS que, está profundamente relacionado às mudanças climáticas e contribui para superação das desigualdades geradas por injustiças e pelo racismo ambiental. As populações mais impactadas são as que, em geral, menos contribuem para a degradação ambiental.",

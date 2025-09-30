@@ -435,20 +435,20 @@ onUnmounted(() => {
 
 
 .agnostic-submenu .agnostic-menu-item {
-  padding-left: 1.5rem;
+  padding-left: 2.5rem;
   /*background-color: var(--color-sus-submenu);*/
   /*color: var(--color-sus-default);*/
 }
 
 .agnostic-submenu .agnostic-menu-item.active.is-open {
-  padding-left: 1.5rem;
+  padding-left: 2.5rem;
   font-weight: 600;
   background-color: var(--color-sus-default);
   color: var(--blue-button-color-text);
 }
 
 .agnostic-submenu .agnostic-menu-item.is-open {
-  padding-left: 1.5rem;
+
   font-weight: 600;
   background-color: var(--blue-button-color-isopen);
   color: var(--blue-button-color-text);
@@ -456,7 +456,7 @@ onUnmounted(() => {
 
 
 .agnostic-submenu .agnostic-submenu .agnostic-menu-item {
-  padding-left: 2.5rem;
+  padding-left: 4rem;
   /*color: var(--color-sus-default);*/
 }
 
