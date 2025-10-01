@@ -5,12 +5,11 @@
         <div class="header-logo">
           <router-link to="/" class="logo-link">
             <img src="/images/guia-mudanca-clima-logo.svg" alt="Logo Guia de Mudanças Climáticas" />
-            <span class="br-divider vertical"
-                  aria-label="Marca do Guia de Mudanças Climáticas"></span>
+            <span class="br-divider vertical" aria-label="Marca do Guia de Mudanças Climáticas"></span>
           </router-link>
           <div class="header-sign">Ministério da Saúde</div>
         </div>
-        <div class="header-actions">
+        <div class="header-actions noview-max-768">
           <!-- <div class="header-links dropdown respo-hidder-a">
             <div class="br-list-a">
                 <a class="br-item" href="javascript:void(0)">Ajuda</a><a class="br-item"
@@ -18,15 +17,19 @@
             </div>
           </div>
           <span class="br-divider vertical mx-half mx-sm-1 respo-hidder-a"></span> -->
+          <!-- Elementos desktop - visíveis em qualquer tela maior que 768px -->
           <a class="link-contraste rounded-full" id="setConstrast" @click="toggleHighContrast">
-						<span class="fas fa-adjust" aria-hidden="true"></span>
-						<span class="sr-only">Mudar para o modo de alto contraste</span>
-					</a>
-          <div class="header-search-trigger" :class="{ 'd-none': !isMobile }">
+            <span class="fas fa-adjust" aria-hidden="true"></span>
+            <span class="sr-only">Mudar para o modo de alto contraste</span>
+          </a>
+
+          <!-- lupa de busca e x fechar -->
+          <!-- <div class="header-search-trigger d-none d-md-flex" :class="{ 'd-none': !isMobile }">
             <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
               <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
             </button>
-          </div>
+          </div> -->
+
           <!-- <div class="header-login">
             <div class="header-sign-in">
               <button class="br-sign-in small" type="button" data-trigger="login"><i class="fas fa-user"
@@ -38,47 +41,60 @@
         </div>
       </div>
       <div class="header-bottom">
-        <div class="header-menu" :class="{ 'd-none': isMobile && isSearchVisible }">
-          <div class="header-menu-trigger" id="header-navigation">
-            <button class="br-button small circle" type="button" aria-label="Menu"
-              id="navigation" @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
-            </button>
+        <!-- Container flex para menu e actions mobile -->
+        <div class="header-top-row d-flex justify-content-between align-items-center w-100">
+          <!-- Header menu - sempre visível -->
+          <div class="header-menu" :class="{ 'd-none': isMobile && isSearchVisible }">
+            <div class="header-menu-trigger" id="header-navigation">
+              <button class="br-button small circle" type="button" aria-label="Menu" id="navigation"
+                @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="header-info">
+              <div class="header-title">{{ capaTitle }}</div>
+            </div>
           </div>
-          <div class="header-info">
-            <div class="header-title">{{ capaTitle }}</div>
-          </div>
-        </div>
+
           <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
-          <div class="br-input has-icon">
-            <label for="searchbox">Texto da pesquisa</label>
-            <button 
-              v-if="searchTerm" 
-              class="br-button circle small search-clear" 
-              type="button" 
-              aria-label="Limpar busca"
-              @click="clearSearch"
-            >
-              <i class="fas fa-times" aria-hidden="true"></i>
+            <div class="br-input has-icon">
+              <label for="searchbox">Texto da pesquisa</label>
+              <button v-if="searchTerm" class="br-button circle small search-clear" type="button"
+                aria-label="Limpar busca" @click="clearSearch">
+                <i class="fas fa-times" aria-hidden="true"></i>
+              </button>
+              <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?"
+                v-model="searchTerm" @keypress="handleKeyPress" />
+              <button class="br-button circle small laranja" type="button" aria-label="Pesquisar"
+                @click="handleSearchClick">
+                <i class="fas fa-search" aria-hidden="true"></i>
+              </button>
+            </div>
+            <button v-if="isMobile" class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
+              @click="toggleSearch"><i class="fas fa-times" aria-hidden="true"></i>
             </button>
-            <input 
-              id="searchbox" 
-              class="sus-input-field" 
-              type="text" 
-              placeholder="O que você procura?" 
-              v-model="searchTerm"
-              @keypress="handleKeyPress"
-            />
-            <button class="br-button circle small laranja" type="button" aria-label="Pesquisar" @click="handleSearchClick">
-              <i class="fas fa-search" aria-hidden="true"></i>
+            <button v-else class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
+              data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
             </button>
           </div>
-          <button v-if="isMobile" class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
-            @click="toggleSearch"><i class="fas fa-times" aria-hidden="true"></i>
-          </button>
-          <button v-else class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
-            data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
-          </button>
+          <div class="mx-2 noview-min-768" :class="{ 'd-none': isMobile && !isSearchVisible }"></div>
+
+          <!-- Elementos mobile - visíveis apenas quando a busca NÃO está aberta -->
+          <div class="header-actions-mobile d-flex noview-min-768 align-items-center"
+            :class="{ 'd-none': isMobile && isSearchVisible }">
+            <a class="link-contraste rounded-full mr-2" id="setConstrastMobile" @click="toggleHighContrast"
+              :class="{ 'd-none': isMobile && isSearchVisible }">
+              <span class="fas fa-adjust" aria-hidden="true"></span>
+              <span class="sr-only">Mudar para o modo de alto contraste</span>
+            </a>
+            <div class="header-search-trigger">
+              <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
+                <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
         </div>
+
       </div>
       <span class="header-line-separator"></span>
       <div class="bred-page d-flex pt-4">
@@ -96,11 +112,8 @@
                     </li>
                     <li v-for="(breadcrumb, index) in breadcrumbs" :key="index" class="crumb">
                       <i class="icon fas fa-chevron-right"></i>
-                      <router-link 
-                        v-if="index < breadcrumbs.length - 1" 
-                        :to="breadcrumb.to"
-                        class="text-decoration-none"
-                      >
+                      <router-link v-if="index < breadcrumbs.length - 1" :to="breadcrumb.to"
+                        class="text-decoration-none">
                         {{ breadcrumb.title }}
                       </router-link>
                       <span v-else tabindex="0" aria-current="page">{{ breadcrumb.title }}</span>
@@ -299,4 +312,86 @@ onMounted(() => {
   top: 50%;
   transform: translateY(-50%);
 }
+
+/* Estilos para os elementos mobile no header-bottom */
+.header-actions-mobile {
+  margin-left: auto;
+  gap: 0.5rem;
+}
+
+.header-actions-mobile .link-contraste {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: transparent;
+  border-radius: 30px;
+  /* border: 1px solid #1351b4; */
+  color: #1351b4;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.header-actions-mobile .link-contraste:hover {
+  background-color: #1351b4;
+  color: white;
+}
+
+/* Ajustes para o layout responsivo do header-menu */
+.header-menu {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.header-menu-trigger {
+  margin-right: 1rem;
+}
+
+.header-info {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Garantir que o título não quebre o layout */
+.header-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+/* Estilos para o novo container flex */
+.header-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Ajustes para mobile - garantir que o header-menu ocupe espaço adequado */
+@media (max-width: 768px) {
+  .header-menu {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .header-actions-mobile {
+    flex-shrink: 0;
+  }
+
+  .noview-max-768 {
+    display: none !important;
+  }
+
+}
+
+/* Ajustes para desktop - garantir que o elemento apareça em telas */
+@media (min-width: 769px) {
+  .noview-min-768 {
+    display: none !important;
+  }
+}
+
 </style>

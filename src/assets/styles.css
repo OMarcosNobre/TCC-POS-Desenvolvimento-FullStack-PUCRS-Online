@@ -91,10 +91,16 @@
 
 /* Estilo do botão de alto contraste */
 .link-contraste {
-  cursor: pointer;
-  padding: 0.5rem;
-  border-radius: 4px;
+cursor: pointer;
+  border-radius: 30px;
   transition: background-color 0.3s ease;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-content: center;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
 }
 
 .link-contraste:hover {
@@ -804,7 +810,7 @@ a.br-item:not(:disabled):hover {
   }
 
   .br-header .header-search {
-    margin-top: 8px;
+    margin-top: 0px;
     width: 100%;
   }
 
