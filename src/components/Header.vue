@@ -1,5 +1,5 @@
 <template>
-  <header class="br-header no-shadow no-shadow mb-0 pb-0" id="header" data-sticky="data-sticky">
+  <header class="br-header no-shadow no-shadow mb-0 pb-0" id="header">
     <div class="container-lg">
       <div class="header-top">
         <div class="header-logo">
@@ -386,6 +386,7 @@ onMounted(() => {
   }
 
 }
+
 
 /* Ajustes para desktop - garantir que o elemento apareça em telas */
 @media (min-width: 767.98px) {

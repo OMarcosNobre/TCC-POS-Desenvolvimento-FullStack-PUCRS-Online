@@ -39,7 +39,7 @@
 
   /* Tamanhos */
   --avatar-size: 40px;
-  --header-height: 272px;
+  --header-height: 270px;
   --sub-header-mg-top: 128px;
   --sub-header-mg-top-mobile: 112px;
 }
@@ -360,6 +360,43 @@ p {
   position: sticky;
   top: 0;
   z-index: var(--z-index-layer-2);
+  transition: all 0.3s ease;
+}
+
+/* Estado compacto - header menor */
+.br-header.header-compact {
+  min-height: 120px;
+}
+
+/* Header-top escondido no estado compacto */
+.header-top {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.header-top.header-hidden {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Header-bottom ajustado no estado compacto */
+.header-bottom {
+  transition: margin-top 0.3s ease;
+}
+
+.br-header.header-compact .header-bottom {
+  margin-top: 0;
+  padding-top: 8px;
+}
+
+/* Ajustar o espaçamento do breadcrumb quando header-top está escondido */
+.br-header.header-compact .bred-page {
+  padding-top: 1rem;
+}
+
+/* Ajustar o espaçamento do header-line-separator quando header-top está escondido */
+.br-header.header-compact .header-line-separator {
+  margin-top: 0;
 }
 
 .br-header .header-menu {

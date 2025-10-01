@@ -335,10 +335,9 @@ onUnmounted(() => {
 
 .agnostic-sidebar {
   position: sticky;
-  top: var(--header-height);
+  top: calc(16px + var(--header-height) ) ;
   height: auto;
-  max-height: calc(100vh - var(--header-height) - 1px);
-  /*max-height: calc(100vh - var(--header-height) - 160px);*/
+  max-height: calc(100vh - var(--header-height) - 16px);
   overflow-y: auto;
   background-color: var(--bg-pure-white);
 }
