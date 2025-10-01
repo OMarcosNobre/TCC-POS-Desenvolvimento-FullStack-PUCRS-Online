@@ -51,8 +51,8 @@
               </button>
             </div>
 
-            <div class="header-info">
-              <div class="header-title">{{ capaTitle }}</div>
+            <div class="header-info mx-0 my-0 py-0 px-2">
+              <div class="header-title my-0">{{ capaTitle }}</div>
             </div>
           </div>
 
@@ -346,7 +346,7 @@ onMounted(() => {
 }
 
 .header-menu-trigger {
-  margin-right: 1rem;
+  margin-right: 0rem;
 }
 
 .header-info {
@@ -388,9 +388,14 @@ onMounted(() => {
 }
 
 /* Ajustes para desktop - garantir que o elemento apareça em telas */
-@media (min-width: 769px) {
+@media (min-width: 767.98px) {
   .noview-min-768 {
     display: none !important;
+  }
+
+  .br-header .header-search {
+    margin-top: 0px;
+    width: auto;
   }
 }
 
