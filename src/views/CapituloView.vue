@@ -37,7 +37,7 @@
                   id: secao.id,
                   titulo: secao.titulo,
                   descricao: '',
-                  icone: secao.icone,
+                  icon: secao.icone,
                   link: `/${capitulo.slug}/${secao.slug}`
                 }" 
               />

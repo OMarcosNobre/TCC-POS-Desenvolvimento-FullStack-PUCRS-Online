@@ -37,7 +37,7 @@
                   id: ponto.id,
                   titulo: ponto.titulo,
                   descricao: '',
-                  icone: ponto.icone,
+                  icon: ponto.icone,
                   link: `/${route.params.capituloSlug}/${secao.slug}/${ponto.slug}`
                 }" 
               />

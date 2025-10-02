@@ -44,7 +44,7 @@
               id: capitulo.id,
               titulo: capitulo.titulo,
               descricao: '',
-              icone: capitulo.icone,
+              icon: capitulo.icone,
               link: `/${capitulo.slug}`
             }" />
           </div>

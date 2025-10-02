@@ -54,7 +54,7 @@
           "id": "cap-1-1",
           "slug": "populacoes-e-individuos-de-maior-risco",
           "titulo": "Populações e indivíduos de maior risco",
-          "icone": "fas fa-users",
+          "icone": "fas fa-yin-yang",
           "conteudo": [
             {
               "tipo": "lista",
@@ -106,7 +106,7 @@
           "id": "cap-1-2",
           "slug": "impacto-aos-servicos-de-saude",
           "titulo": "Impacto aos serviços de saúde",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-yin-yang",
           "conteudo": [
             {
               "tipo": "lista",
@@ -159,7 +159,7 @@
           "id": "cap-1-3",
           "slug": "recomendacoes-para-os-servicos-de-saude",
           "titulo": "Recomendações para os serviços de saúde",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "lista",
@@ -244,7 +244,7 @@
           "id": "cap-1-4",
           "slug": "mudancas-climaticas-e-migracoes",
           "titulo": "Mudanças climáticas e migrações",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-yin-yang",
           "conteudo": [
             {
               "tipo": "texto",
@@ -261,14 +261,14 @@
       "id": "cap-2",
       "slug": "como-podemos-contribuir",
       "titulo": "Como podemos contribuir",
-      "icone": "fas fa-users-medical",
+      "icone": "fas fa-home",
       "conteudo": [],
       "secoes": [
         {
           "id": "cap-2-1",
           "slug": "atencao-a-saude",
           "titulo": "Atenção à Saúde",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-yin-yang",
           "conteudo": [
             {
               "tipo": "lista",
@@ -299,7 +299,7 @@
           "id": "cap-2-2",
           "slug": "vigilancia-em-saude",
           "titulo": "Vigilância em Saúde",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-yin-yang",
           "conteudo": [
             {
               "tipo": "lista",
@@ -327,7 +327,7 @@
           "id": "cap-2-3",
           "slug": "gestao-em-saude",
           "titulo": "Gestão em Saúde",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-yin-yang",
           "conteudo": [
             {
               "tipo": "lista",
@@ -421,7 +421,7 @@
               "id": "cap-2-3-1",
               "slug": "sistemas-de-saude-resilientes",
               "titulo": "Sistemas de Saude Resilientes",
-              "icone": "fas fa-users-medical",
+              "icone": "fas fa-home",
               "conteudo": [
                 {
                   "tipo": "texto",
@@ -513,7 +513,7 @@
           "id": "cap-2-4",
           "slug": "populacao-em-geral",
           "titulo": "População em geral",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-home",
           "conteudo": [
             {
               "tipo": "lista",
@@ -542,7 +542,7 @@
               "id": "cap-2-4-1",
               "slug": "calor-intenso",
               "titulo": "Calor Intenso",
-              "icone": "fas fa-users-medical",
+              "icone": "fas fa-home",
               "conteudo": [
                 {
                   "tipo": "lista",
@@ -566,7 +566,7 @@
               "id": "cap-2-4-2",
               "slug": "frio-intenso",
               "titulo": "Frio Intenso",
-              "icone": "fas fa-users-medical",
+              "icone": "fas fa-heart",
               "conteudo": [
                 {
                   "tipo": "lista",
@@ -589,7 +589,7 @@
               "id": "cap-2-4-3",
               "slug": "enchentes-e-inundacoes",
               "titulo": "Enchentes e Inundações",
-              "icone": "fas fa-users-medical",
+              "icone": "fas fa-heart",
               "conteudo": [
                 {
                   "tipo": "lista",
@@ -621,7 +621,7 @@
               "id": "cap-2-4-4",
               "slug": "estiagem-e-secas-prolongadas",
               "titulo": "Estiagem e Secas Prolongadas",
-              "icone": "fas fa-users-medical",
+              "icone": "fas fa-heart",
               "conteudo": [
                 {
                   "tipo": "lista",
@@ -645,14 +645,14 @@
       "id": "cap-3",
       "slug": "calor",
       "titulo": "Calor",
-      "icone": "fas fa-users-medical",
+      "icone": "fas fa-yin-yang",
       "conteudo": [],
       "secoes": [
         {
           "id": "cap-3-1",
           "slug": "principais-doencas-e-agravos-relacionados-ao-calor",
           "titulo": "Principais doenças e agravos relacionados ao calor",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "lista",
@@ -671,7 +671,7 @@
           "id": "cap-3-2",
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -686,7 +686,7 @@
           "id": "cap-3-3",
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -701,7 +701,7 @@
           "id": "cap-3-4",
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -716,7 +716,7 @@
           "id": "cap-3-5",
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -731,7 +731,7 @@
           "id": "cap-3-6",
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -746,7 +746,7 @@
           "id": "cap-3-7",
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -761,7 +761,7 @@
           "id": "cap-3-8",
           "slug": "sistema-neurologico",
           "titulo": "Sistema Neurológico",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -776,7 +776,7 @@
           "id": "cap-3-9",
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -791,7 +791,7 @@
           "id": "cap-3-10",
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -806,7 +806,7 @@
           "id": "cap-3-11",
           "slug": "sistema-endocrinologico",
           "titulo": "Sistema Endocrinológico",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "texto",
@@ -831,7 +831,7 @@
           "id": "cap-3-12",
           "slug": "o-que-comunicar-a-comunidade",
           "titulo": "O que comunicar à comunidade",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-heart",
           "conteudo": [
             {
               "tipo": "lista",
