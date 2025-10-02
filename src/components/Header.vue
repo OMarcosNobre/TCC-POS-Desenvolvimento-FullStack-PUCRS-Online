@@ -40,91 +40,95 @@
           </div> -->
         </div>
       </div>
-      <div class="header-bottom">
-        <!-- Container flex para menu e actions mobile -->
-        <div class="header-top-row d-flex justify-content-between align-items-center w-100">
-          <!-- Header menu - sempre visível -->
-          <div class="header-menu" :class="{ 'd-none': isMobile && isSearchVisible }">
-            <div class="header-menu-trigger" id="header-navigation">
-              <button class="br-button small circle" type="button" aria-label="Menu" id="navigation"
-                @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
-              </button>
+      <div>
+
+        <div class="header-bottom">
+            <!-- Container flex para menu e actions mobile -->
+            <div class="header-top-row d-flex justify-content-between align-items-center w-100">
+              <!-- Header menu - sempre visível -->
+              <div class="header-menu" :class="{ 'd-none': isMobile && isSearchVisible }">
+                <div class="header-menu-trigger" id="header-navigation">
+                  <button class="br-button small circle" type="button" aria-label="Menu" id="navigation"
+                  @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+              </div>
+              
+              <div class="header-info mx-0 my-0 py-0 px-2">
+                <div class="header-title my-0">{{ capaTitle }}</div>
+              </div>
             </div>
 
-            <div class="header-info mx-0 my-0 py-0 px-2">
-              <div class="header-title my-0">{{ capaTitle }}</div>
-            </div>
-          </div>
-
-          <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
-            <div class="br-input has-icon">
-              <label for="searchbox">Texto da pesquisa</label>
-              <button v-if="searchTerm" class="br-button circle small search-clear" type="button"
+            <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
+              <div class="br-input has-icon">
+                <label for="searchbox">Texto da pesquisa</label>
+                <button v-if="searchTerm" class="br-button circle small search-clear" type="button"
                 aria-label="Limpar busca" @click="clearSearch">
                 <i class="fas fa-times" aria-hidden="true"></i>
-              </button>
-              <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?"
-                v-model="searchTerm" @keypress="handleKeyPress" />
-              <button class="br-button circle small laranja" type="button" aria-label="Pesquisar"
-                @click="handleSearchClick">
-                <i class="fas fa-search" aria-hidden="true"></i>
-              </button>
-            </div>
-            <button v-if="isMobile" class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
+                </button>
+                <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?"
+                  v-model="searchTerm" @keypress="handleKeyPress" />
+                  <button class="br-button circle small laranja" type="button" aria-label="Pesquisar"
+                  @click="handleSearchClick">
+                  <i class="fas fa-search" aria-hidden="true"></i>
+                </button>
+              </div>
+              <button v-if="isMobile" class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
               @click="toggleSearch"><i class="fas fa-times" aria-hidden="true"></i>
             </button>
             <button v-else class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
-              data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
-            </button>
-          </div>
-          <div class="mx-2 noview-min-768" :class="{ 'd-none': isMobile && !isSearchVisible }"></div>
-
-          <!-- Elementos mobile - visíveis apenas quando a busca NÃO está aberta -->
-          <div class="header-actions-mobile d-flex noview-min-768 align-items-center"
-            :class="{ 'd-none': isMobile && isSearchVisible }">
-            <a class="link-contraste rounded-full mr-2" id="setConstrastMobile" @click="toggleHighContrast"
-              :class="{ 'd-none': isMobile && isSearchVisible }">
-              <span class="fas fa-adjust" aria-hidden="true"></span>
-              <span class="sr-only">Mudar para o modo de alto contraste</span>
-            </a>
-            <div class="header-search-trigger">
-              <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
-                <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
-              </button>
+            data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="mx-2 noview-min-768" :class="{ 'd-none': isMobile && !isSearchVisible }"></div>
+        
+        <!-- Elementos mobile - visíveis apenas quando a busca NÃO está aberta -->
+        <div class="header-actions-mobile d-flex noview-min-768 align-items-center"
+        :class="{ 'd-none': isMobile && isSearchVisible }">
+        <a class="link-contraste rounded-full mr-2" id="setConstrastMobile" @click="toggleHighContrast"
+        :class="{ 'd-none': isMobile && isSearchVisible }">
+        <span class="fas fa-adjust" aria-hidden="true"></span>
+        <span class="sr-only">Mudar para o modo de alto contraste</span>
+      </a>
+              <div class="header-search-trigger">
+                <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
+                  <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
+                </button>
+              </div>
             </div>
           </div>
-        </div>
 
-      </div>
-      <span class="header-line-separator"></span>
-      <div class="bred-page d-flex pt-4">
-        <div class="row">
-          <div class="col">
-            <div class="row">
-              <div class="col-md-12">
-                <nav class="br-breadcrumb">
-                  <ol class="crumb-list pl-0 ml-0" role="list">
-                    <li class="crumb home">
-                      <router-link class="br-button circle" to="/">
-                        <span class="sr-only">Página inicial</span>
-                        <i class="fas fa-home"></i>
-                      </router-link>
-                    </li>
-                    <li v-for="(breadcrumb, index) in breadcrumbs" :key="index" class="crumb">
-                      <i class="icon fas fa-chevron-right"></i>
-                      <router-link v-if="index < breadcrumbs.length - 1" :to="breadcrumb.to"
-                        class="text-decoration-none">
-                        {{ breadcrumb.title }}
-                      </router-link>
-                      <span v-else tabindex="0" aria-current="page">{{ breadcrumb.title }}</span>
-                    </li>
-                  </ol>
-                </nav>
-                <h1 class="title-breadcrumb">{{ currentPage || 'Início' }}</h1>
+        </div>
+        <span class="header-line-separator"></span>
+        <div class="bred-page d-flex pt-4">
+          <div class="row">
+            <div class="col">
+              <div class="row">
+                <div class="col-md-12">
+                  <nav class="br-breadcrumb">
+                    <ol class="crumb-list pl-0 ml-0" role="list">
+                      <li class="crumb home">
+                        <router-link class="br-button circle" to="/">
+                          <span class="sr-only">Página inicial</span>
+                          <i class="fas fa-home"></i>
+                        </router-link>
+                      </li>
+                      <li v-for="(breadcrumb, index) in breadcrumbs" :key="index" class="crumb">
+                        <i class="icon fas fa-chevron-right"></i>
+                        <router-link v-if="index < breadcrumbs.length - 1" :to="breadcrumb.to"
+                          class="text-decoration-none">
+                          {{ breadcrumb.title }}
+                        </router-link>
+                        <span v-else tabindex="0" aria-current="page">{{ breadcrumb.title }}</span>
+                      </li>
+                    </ol>
+                  </nav>
+                  <h1 class="title-breadcrumb">{{ currentPage || 'Início' }}</h1>
+                </div>
               </div>
             </div>
           </div>
         </div>
+
       </div>
     </div>
   </header>
