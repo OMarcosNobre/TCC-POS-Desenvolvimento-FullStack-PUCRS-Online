@@ -3,9 +3,8 @@
       <div class="agnostic-menu-container">
         <nav class="agnostic-menu-body">
 
-          <div v-if="loading" class="text-center py-3">
-            <div class="br-loading small"></div>
-            <p class="text-sm">Carregando menu...</p>
+          <div v-if="loading" class="sidebar-loading">
+            <SkeletonLoader type="menu" :lines="8" />
           </div>
 
           <ul v-else class="agnostic-menu-list">
@@ -138,6 +137,7 @@
 import { ref, onMounted, watch, nextTick, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { getNavigationStructure, loadGuiaData, getCapaData } from '../services/dataService'
+import SkeletonLoader from './SkeletonLoader.vue'
 
 const props = defineProps({ isOpen: Boolean })
 const emit = defineEmits(['menu-item-clicked'])
@@ -336,6 +336,7 @@ onUnmounted(() => {
 .agnostic-sidebar {
   position: sticky;
   top: var(--header-height);
+  /* top: calc(16px + var(--header-height)); */
   height: auto;
   max-height: calc(100vh - var(--header-height) - 16px);
   overflow-y: auto;

@@ -69,8 +69,9 @@
                   <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?"
                     v-model="searchTerm" @keypress="handleKeyPress" />
                   <button class="br-button circle small laranja" type="button" aria-label="Pesquisar"
-                    @click="handleSearchClick">
-                    <i class="fas fa-search" aria-hidden="true"></i>
+                    @click="handleSearchClick" :disabled="isSearching">
+                    <i v-if="!isSearching" class="fas fa-search" aria-hidden="true"></i>
+                    <div v-else class="search-spinner"></div>
                   </button>
                 </div>
                 <button v-if="isMobile" class="br-button circle search-close ml-1" type="button"
@@ -154,6 +155,7 @@ const searchTerm = ref('');
 const isSearchVisible = ref(false);
 const isMobile = ref(window.innerWidth < 768);
 const isSticky = ref(false);
+const isSearching = ref(false);
 
 // Função para alternar o tema de alto contraste
 const toggleHighContrast = () => {
@@ -217,18 +219,26 @@ const updatePageData = async () => {
 watch(() => route.path, updatePageData, { immediate: true });
 
 // Função para executar a busca
-const performSearch = () => {
+const performSearch = async () => {
   const term = searchTerm.value.trim();
   if (!term) return;
 
-  // Navegar para a página de resultados
-  router.push({
-    path: '/busca',
-    query: { q: term }
-  });
+  isSearching.value = true;
   
-  // Limpar o campo de busca após a pesquisa
-  searchTerm.value = '';
+  try {
+    // Simular um pequeno delay para mostrar o loading
+    await new Promise(resolve => setTimeout(resolve, 500));
+    
+    // Navegar para a página de resultados
+    router.push({
+      path: '/busca',
+      query: { q: term }
+    });
+  } finally {
+    isSearching.value = false;
+    // Limpar o campo de busca após a pesquisa
+    searchTerm.value = '';
+  }
 };
 
 // Handler para tecla Enter no input
@@ -482,6 +492,21 @@ onMounted(() => {
 /* Espaço reservado para quando o header-bottom-container estiver fixo */
 .header-bottom-container-placeholder {
   height: 0;
+}
+
+/* Spinner para busca */
+.search-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
 
 /* Ajustes para desktop - garantir que o elemento apareça em telas */
