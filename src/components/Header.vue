@@ -43,7 +43,7 @@
         </div>
         <div class="header-bottom-container" :class="{ 'sticky-active': isSticky }">
 
-          <div class="header-bottom" :class="{ 'container-lg': isSticky }">
+          <div class="header-bottom py-3" :class="{ 'container-lg': isSticky }">
             <!-- Container flex para menu e actions mobile -->
             <div class="header-top-row d-flex justify-content-between align-items-center w-100">
               <!-- Header menu - sempre visível -->
@@ -100,7 +100,7 @@
 
           </div>
           <span class="header-line-separator"></span>
-          <div class="bred-page d-flex pt-4" :class="{ 'container-lg': isSticky }">
+          <div class="bred-page d-flex pt-3" :class="{ 'container-lg': isSticky }">
             <div class="row">
               <div class="col">
                 <div class="row">
@@ -276,19 +276,23 @@ const checkMobile = () => {
   }
 };
 
-// Função para detectar scroll e ativar/desativar sticky
+// Função para detectar scroll e ativar/desativar sticky baseado no header-top
 const handleScroll = () => {
-  const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+  const headerTop = document.querySelector('.header-top');
   const headerBottomContainer = document.querySelector('.header-bottom-container');
   
-  if (headerBottomContainer) {
+  if (headerTop && headerBottomContainer) {
+    const headerTopRect = headerTop.getBoundingClientRect();
+    const headerTopHeight = headerTopRect.height;
     const containerRect = headerBottomContainer.getBoundingClientRect();
     
-    // Ativar sticky quando o container alcançar o topo
-    // Desativar sticky quando voltar para cima (scrollTop < 100px)
-    if (containerRect.top <= 0 && scrollTop > 60) {
+    // Ativar sticky quando header-top saiu completamente da tela
+    // E header-bottom-container alcançou o topo
+    if (headerTopRect.top < -headerTopHeight && containerRect.top <= 0) {
       isSticky.value = true;
-    } else if (scrollTop < 60) {
+    } 
+    // Desativar sticky quando header-top voltou a ser visível
+    else if (headerTopRect.top >= 0) {
       isSticky.value = false;
     }
   }
@@ -341,6 +345,11 @@ onMounted(() => {
   right: 8px;
   top: 50%;
   transform: translateY(-50%);
+}
+
+.br-header .header-bottom {
+  justify-content: space-between;
+  margin-top: 0px;
 }
 
 /* Estilos para os elementos mobile no header-bottom */
@@ -423,7 +432,6 @@ onMounted(() => {
   }
 
 }
-
 
 /* Estilos para o header-bottom-container quando fixo */
 .header-bottom-container.sticky-active {
