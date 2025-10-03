@@ -49,13 +49,18 @@
               <!-- Header menu - sempre visível -->
               <div class="header-menu" :class="{ 'd-none': isMobile && isSearchVisible }">
                 <div class="header-menu-trigger" id="header-navigation">
-                  <button class="br-button small circle" type="button" aria-label="Menu" id="navigation"
-                    @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
+                  <button class="br-button small circle" type="button" 
+                    aria-label="Abrir menu de navegação" 
+                    aria-expanded="false"
+                    aria-controls="sidebar-menu"
+                    id="navigation"
+                    @click="emit('toggle-sidebar')">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
                   </button>
                 </div>
 
                 <div class="header-info mx-0 my-0 py-0 px-2">
-                  <div class="header-title my-0">{{ capaTitle }}</div>
+                  <h1 class="header-title my-0" id="main-title">{{ capaTitle }}</h1>
                 </div>
               </div>
 

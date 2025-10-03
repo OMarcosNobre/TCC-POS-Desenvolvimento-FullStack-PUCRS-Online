@@ -1,5 +1,73 @@
 /* ==========================================================================
-   VARIÁVEIS GLOBAIS
+   ACESSIBILIDADE
+   ========================================================================== */
+
+/* Skip link para navegação por teclado */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: var(--color-sus-default);
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 0 0 4px 4px;
+  z-index: 9999;
+  transition: top 0.3s ease;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Melhorar contraste de foco para todos os elementos interativos */
+button:focus,
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Melhorar contraste para botões */
+.br-button:focus {
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+/* Melhorar contraste para links */
+a:focus {
+  text-decoration: underline;
+}
+
+/* Melhorar contraste para inputs */
+.br-input input:focus {
+  border-color: var(--color-sus-default);
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+/* Garantir contraste adequado para texto */
+.h1, h1,
+.h2, h2,
+.h3, h3,
+.h4, h4,
+.h5, h5,
+.h6, h6,
+.p, p {
+  color: var(--color-sus-text);
+}
+
+/* Melhorar contraste para modo de alto contraste */
+[data-theme="high-contrast"] *:focus {
+  outline: 3px solid var(--color-sus-default);
+  outline-offset: 1px;
+}
+
+/* ==========================================================================
+   ANIMAÇÕES E TRANSITIONS
    ========================================================================== */
 :root {
   /* Cores principais */
