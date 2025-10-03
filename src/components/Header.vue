@@ -1,36 +1,37 @@
 <template>
-  <header class="br-header no-shadow no-shadow mb-0 pb-0" id="header">
-    <div class="container-lg">
-      <div class="header-top">
-        <div class="header-logo">
-          <router-link to="/" class="logo-link">
-            <img src="/images/guia-mudanca-clima-logo.svg" alt="Logo Guia de Mudanças Climáticas" />
-            <span class="br-divider vertical" aria-label="Marca do Guia de Mudanças Climáticas"></span>
-          </router-link>
-          <div class="header-sign">Ministério da Saúde</div>
-        </div>
-        <div class="header-actions noview-max-768">
-          <!-- <div class="header-links dropdown respo-hidder-a">
+  <header>
+    <div class="br-header no-shadow mb-0 pb-0" id="header">
+      <div class="container-lg">
+        <div class="header-top">
+          <div class="header-logo">
+            <router-link to="/" class="logo-link">
+              <img src="/images/guia-mudanca-clima-logo.svg" alt="Logo Guia de Mudanças Climáticas" />
+              <span class="br-divider vertical" aria-label="Marca do Guia de Mudanças Climáticas"></span>
+            </router-link>
+            <div class="header-sign">Ministério da Saúde</div>
+          </div>
+          <div class="header-actions noview-max-768">
+            <!-- <div class="header-links dropdown respo-hidder-a">
             <div class="br-list-a">
                 <a class="br-item" href="javascript:void(0)">Ajuda</a><a class="br-item"
                 href="javascript:void(0)">Dicionário de Termos</a><a class="br-item" href="javascript:void(0)">Regras de Uso</a>
             </div>
           </div>
           <span class="br-divider vertical mx-half mx-sm-1 respo-hidder-a"></span> -->
-          <!-- Elementos desktop - visíveis em qualquer tela maior que 768px -->
-          <a class="link-contraste rounded-full" id="setConstrast" @click="toggleHighContrast">
-            <span class="fas fa-adjust" aria-hidden="true"></span>
-            <span class="sr-only">Mudar para o modo de alto contraste</span>
-          </a>
+            <!-- Elementos desktop - visíveis em qualquer tela maior que 768px -->
+            <a class="link-contraste rounded-full" id="setConstrast" @click="toggleHighContrast">
+              <span class="fas fa-adjust" aria-hidden="true"></span>
+              <span class="sr-only">Mudar para o modo de alto contraste</span>
+            </a>
 
-          <!-- lupa de busca e x fechar -->
-          <!-- <div class="header-search-trigger d-none d-md-flex" :class="{ 'd-none': !isMobile }">
+            <!-- lupa de busca e x fechar -->
+            <!-- <div class="header-search-trigger d-none d-md-flex" :class="{ 'd-none': !isMobile }">
             <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
               <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
             </button>
           </div> -->
 
-          <!-- <div class="header-login">
+            <!-- <div class="header-login">
             <div class="header-sign-in">
               <button class="br-sign-in small" type="button" data-trigger="login"><i class="fas fa-user"
                   aria-hidden="true"></i><span class="d-sm-inline">Entrar</span>
@@ -38,97 +39,100 @@
             </div>
             <div class="header-avatar"></div>
           </div> -->
+          </div>
         </div>
-      </div>
-      <div>
+        <div class="header-bottom-container" :class="{ 'sticky-active': isSticky }">
 
-        <div class="header-bottom">
+          <div class="header-bottom" :class="{ 'container-lg': isSticky }">
             <!-- Container flex para menu e actions mobile -->
             <div class="header-top-row d-flex justify-content-between align-items-center w-100">
               <!-- Header menu - sempre visível -->
               <div class="header-menu" :class="{ 'd-none': isMobile && isSearchVisible }">
                 <div class="header-menu-trigger" id="header-navigation">
                   <button class="br-button small circle" type="button" aria-label="Menu" id="navigation"
-                  @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
-                </button>
-              </div>
-              
-              <div class="header-info mx-0 my-0 py-0 px-2">
-                <div class="header-title my-0">{{ capaTitle }}</div>
-              </div>
-            </div>
+                    @click="emit('toggle-sidebar')"><i class="fas fa-bars" aria-hidden="true"></i>
+                  </button>
+                </div>
 
-            <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
-              <div class="br-input has-icon">
-                <label for="searchbox">Texto da pesquisa</label>
-                <button v-if="searchTerm" class="br-button circle small search-clear" type="button"
-                aria-label="Limpar busca" @click="clearSearch">
-                <i class="fas fa-times" aria-hidden="true"></i>
-                </button>
-                <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?"
-                  v-model="searchTerm" @keypress="handleKeyPress" />
+                <div class="header-info mx-0 my-0 py-0 px-2">
+                  <div class="header-title my-0">{{ capaTitle }}</div>
+                </div>
+              </div>
+
+              <div class="header-search" id="main-searchbox" :class="{ 'd-none': isMobile && !isSearchVisible }">
+                <div class="br-input has-icon">
+                  <label for="searchbox">Texto da pesquisa</label>
+                  <button v-if="searchTerm" class="br-button circle small search-clear" type="button"
+                    aria-label="Limpar busca" @click="clearSearch">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                  </button>
+                  <input id="searchbox" class="sus-input-field" type="text" placeholder="O que você procura?"
+                    v-model="searchTerm" @keypress="handleKeyPress" />
                   <button class="br-button circle small laranja" type="button" aria-label="Pesquisar"
-                  @click="handleSearchClick">
-                  <i class="fas fa-search" aria-hidden="true"></i>
+                    @click="handleSearchClick">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <button v-if="isMobile" class="br-button circle search-close ml-1" type="button"
+                  aria-label="Fechar Busca" @click="toggleSearch"><i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+                <button v-else class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
+                  data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
                 </button>
               </div>
-              <button v-if="isMobile" class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
-              @click="toggleSearch"><i class="fas fa-times" aria-hidden="true"></i>
-            </button>
-            <button v-else class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca"
-            data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
-          </button>
-        </div>
-        <div class="mx-2 noview-min-768" :class="{ 'd-none': isMobile && !isSearchVisible }"></div>
-        
-        <!-- Elementos mobile - visíveis apenas quando a busca NÃO está aberta -->
-        <div class="header-actions-mobile d-flex noview-min-768 align-items-center"
-        :class="{ 'd-none': isMobile && isSearchVisible }">
-        <a class="link-contraste rounded-full mr-2" id="setConstrastMobile" @click="toggleHighContrast"
-        :class="{ 'd-none': isMobile && isSearchVisible }">
-        <span class="fas fa-adjust" aria-hidden="true"></span>
-        <span class="sr-only">Mudar para o modo de alto contraste</span>
-      </a>
-              <div class="header-search-trigger">
-                <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
-                  <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
-                </button>
+              <div class="mx-2 noview-min-768" :class="{ 'd-none': isMobile && !isSearchVisible }"></div>
+
+              <!-- Elementos mobile - visíveis apenas quando a busca NÃO está aberta -->
+              <div class="header-actions-mobile d-flex noview-min-768 align-items-center"
+                :class="{ 'd-none': isMobile && isSearchVisible }">
+                <a class="link-contraste rounded-full mr-2" id="setConstrastMobile" @click="toggleHighContrast"
+                  :class="{ 'd-none': isMobile && isSearchVisible }">
+                  <span class="fas fa-adjust" aria-hidden="true"></span>
+                  <span class="sr-only">Mudar para o modo de alto contraste</span>
+                </a>
+                <div class="header-search-trigger">
+                  <button class="br-button circle" type="button" aria-label="Abrir Busca" @click="toggleSearch">
+                    <i :class="isSearchVisible ? 'fas fa-times' : 'fas fa-search'" aria-hidden="true"></i>
+                  </button>
+                </div>
               </div>
             </div>
-          </div>
 
-        </div>
-        <span class="header-line-separator"></span>
-        <div class="bred-page d-flex pt-4">
-          <div class="row">
-            <div class="col">
-              <div class="row">
-                <div class="col-md-12">
-                  <nav class="br-breadcrumb">
-                    <ol class="crumb-list pl-0 ml-0" role="list">
-                      <li class="crumb home">
-                        <router-link class="br-button circle" to="/">
-                          <span class="sr-only">Página inicial</span>
-                          <i class="fas fa-home"></i>
-                        </router-link>
-                      </li>
-                      <li v-for="(breadcrumb, index) in breadcrumbs" :key="index" class="crumb">
-                        <i class="icon fas fa-chevron-right"></i>
-                        <router-link v-if="index < breadcrumbs.length - 1" :to="breadcrumb.to"
-                          class="text-decoration-none">
-                          {{ breadcrumb.title }}
-                        </router-link>
-                        <span v-else tabindex="0" aria-current="page">{{ breadcrumb.title }}</span>
-                      </li>
-                    </ol>
-                  </nav>
-                  <h1 class="title-breadcrumb">{{ currentPage || 'Início' }}</h1>
+          </div>
+          <span class="header-line-separator"></span>
+          <div class="bred-page d-flex pt-4" :class="{ 'container-lg': isSticky }">
+            <div class="row">
+              <div class="col">
+                <div class="row">
+                  <div class="col-md-12">
+                    <nav class="br-breadcrumb">
+                      <ol class="crumb-list pl-0 ml-0" role="list">
+                        <li class="crumb home">
+                          <router-link class="br-button circle" to="/">
+                            <span class="sr-only">Página inicial</span>
+                            <i class="fas fa-home"></i>
+                          </router-link>
+                        </li>
+                        <li v-for="(breadcrumb, index) in breadcrumbs" :key="index" class="crumb">
+                          <i class="icon fas fa-chevron-right"></i>
+                          <router-link v-if="index < breadcrumbs.length - 1" :to="breadcrumb.to"
+                            class="text-decoration-none">
+                            {{ breadcrumb.title }}
+                          </router-link>
+                          <span v-else tabindex="0" aria-current="page">{{ breadcrumb.title }}</span>
+                        </li>
+                      </ol>
+                    </nav>
+                    <h1 class="title-breadcrumb">{{ currentPage || 'Início' }}</h1>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
+        </div>
+        <!-- Placeholder para quando o header-bottom-container estiver fixo -->
+        <div class="header-bottom-container-placeholder"></div>
       </div>
     </div>
   </header>
@@ -149,6 +153,7 @@ const isHighContrast = ref(false);
 const searchTerm = ref('');
 const isSearchVisible = ref(false);
 const isMobile = ref(window.innerWidth < 768);
+const isSticky = ref(false);
 
 // Função para alternar o tema de alto contraste
 const toggleHighContrast = () => {
@@ -271,6 +276,24 @@ const checkMobile = () => {
   }
 };
 
+// Função para detectar scroll e ativar/desativar sticky
+const handleScroll = () => {
+  const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+  const headerBottomContainer = document.querySelector('.header-bottom-container');
+  
+  if (headerBottomContainer) {
+    const containerRect = headerBottomContainer.getBoundingClientRect();
+    
+    // Ativar sticky quando o container alcançar o topo
+    // Desativar sticky quando voltar para cima (scrollTop < 100px)
+    if (containerRect.top <= 0 && scrollTop > 60) {
+      isSticky.value = true;
+    } else if (scrollTop < 60) {
+      isSticky.value = false;
+    }
+  }
+};
+
 onMounted(() => {
   updatePageData();
   checkSavedTheme();
@@ -278,6 +301,9 @@ onMounted(() => {
   
   // Adicionar listener para redimensionamento
   window.addEventListener('resize', checkMobile);
+  
+  // Adicionar listener para scroll
+  window.addEventListener('scroll', handleScroll);
 });
 </script>
 
@@ -374,6 +400,13 @@ onMounted(() => {
   width: 100%;
 }
 
+.header-fided {
+  position: fixed;
+  z-index: 1030;
+  width: 100%;
+  top: -16px;
+}
+
 /* Ajustes para mobile - garantir que o header-menu ocupe espaço adequado */
 @media (max-width: 768px) {
   .header-menu {
@@ -391,6 +424,28 @@ onMounted(() => {
 
 }
 
+
+/* Estilos para o header-bottom-container quando fixo */
+.header-bottom-container.sticky-active {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: var(--color-sus-bg);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  /* transition: all 0.3s ease; */
+}
+
+/* Espaço reservado para quando o header-bottom-container estiver fixo */
+.header-bottom-container-placeholder {
+  height: 0;
+  transition: height 0.3s ease;
+}
+
+.header-bottom-container.sticky-active + .header-bottom-container-placeholder {
+  height: 100px; /* Altura aproximada do header-bottom-container */
+}
 
 /* Ajustes para desktop - garantir que o elemento apareça em telas */
 @media (min-width: 767.98px) {
