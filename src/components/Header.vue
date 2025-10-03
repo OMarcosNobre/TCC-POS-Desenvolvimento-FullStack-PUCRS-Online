@@ -276,27 +276,47 @@ const checkMobile = () => {
   }
 };
 
+// Função de throttling para otimizar performance
+const throttle = (func, limit) => {
+  let inThrottle;
+  return function() {
+    const args = arguments;
+    const context = this;
+    if (!inThrottle) {
+      func.apply(context, args);
+      inThrottle = true;
+      setTimeout(() => inThrottle = false, limit);
+    }
+  }
+};
+
 // Função para detectar scroll e ativar/desativar sticky baseado no header-top
 const handleScroll = () => {
   const headerTop = document.querySelector('.header-top');
   const headerBottomContainer = document.querySelector('.header-bottom-container');
+  const placeholder = document.querySelector('.header-bottom-container-placeholder');
   
-  if (headerTop && headerBottomContainer) {
+  if (headerTop && headerBottomContainer && placeholder) {
     const headerTopRect = headerTop.getBoundingClientRect();
-    const headerTopHeight = headerTopRect.height;
-    const containerRect = headerBottomContainer.getBoundingClientRect();
     
     // Ativar sticky quando header-top saiu completamente da tela
-    // E header-bottom-container alcançou o topo
-    if (headerTopRect.top < -headerTopHeight && containerRect.top <= 0) {
+    // Usando uma margem de 1px para evitar flickering
+    if (headerTopRect.bottom <= 0) {
       isSticky.value = true;
+      // Calcular altura dinâmica do placeholder
+      const containerHeight = headerBottomContainer.getBoundingClientRect().height;
+      placeholder.style.height = `${containerHeight}px`;
     } 
     // Desativar sticky quando header-top voltou a ser visível
     else if (headerTopRect.top >= 0) {
       isSticky.value = false;
+      placeholder.style.height = '0';
     }
   }
 };
+
+// Versão throttled do handleScroll
+const throttledHandleScroll = throttle(handleScroll, 16); // ~60fps
 
 onMounted(() => {
   updatePageData();
@@ -306,8 +326,8 @@ onMounted(() => {
   // Adicionar listener para redimensionamento
   window.addEventListener('resize', checkMobile);
   
-  // Adicionar listener para scroll
-  window.addEventListener('scroll', handleScroll);
+  // Adicionar listener para scroll com throttling
+  window.addEventListener('scroll', throttledHandleScroll);
 });
 </script>
 
@@ -442,17 +462,11 @@ onMounted(() => {
   z-index: 1000;
   background-color: var(--color-sus-bg);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-  /* transition: all 0.3s ease; */
 }
 
 /* Espaço reservado para quando o header-bottom-container estiver fixo */
 .header-bottom-container-placeholder {
   height: 0;
-  transition: height 0.3s ease;
-}
-
-.header-bottom-container.sticky-active + .header-bottom-container-placeholder {
-  height: 100px; /* Altura aproximada do header-bottom-container */
 }
 
 /* Ajustes para desktop - garantir que o elemento apareça em telas */
