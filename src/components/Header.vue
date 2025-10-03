@@ -290,6 +290,15 @@ const throttle = (func, limit) => {
   }
 };
 
+// Função para calcular e atualizar a altura do header
+const updateHeaderHeight = () => {
+  const header = document.querySelector('.br-header');
+  if (header) {
+    const headerHeight = header.getBoundingClientRect().height;
+    document.documentElement.style.setProperty('--header-height', `${headerHeight}px`);
+  }
+};
+
 // Função para detectar scroll e ativar/desativar sticky baseado no header-top
 const handleScroll = () => {
   const headerTop = document.querySelector('.header-top');
@@ -323,8 +332,14 @@ onMounted(() => {
   checkSavedTheme();
   checkMobile();
   
+  // Atualizar altura do header inicialmente
+  updateHeaderHeight();
+  
   // Adicionar listener para redimensionamento
-  window.addEventListener('resize', checkMobile);
+  window.addEventListener('resize', () => {
+    checkMobile();
+    updateHeaderHeight(); // Recalcular altura quando a janela for redimensionada
+  });
   
   // Adicionar listener para scroll com throttling
   window.addEventListener('scroll', throttledHandleScroll);
