@@ -286,6 +286,25 @@ watch(() => route.path, () => {
   });
 }, { immediate: true });
 
+// Função para calcular quanto do footer está visível
+const updateFooterVisibleHeight = () => {
+  const footer = document.querySelector('#br-footer');
+  if (!footer) return 0;
+  
+  const footerRect = footer.getBoundingClientRect();
+  const viewportHeight = window.innerHeight;
+  
+  // Se o footer está completamente fora da viewport, altura visível = 0
+  if (footerRect.top >= viewportHeight) return 0;
+  
+  // Se o footer está completamente dentro da viewport, altura visível = altura do footer
+  if (footerRect.bottom <= viewportHeight) return footerRect.height;
+  
+  // Se o footer está parcialmente visível, calcular quanto está visível
+  const visibleHeight = viewportHeight - footerRect.top;
+  return Math.max(0, visibleHeight);
+};
+
 // Função simplificada para sticky - sempre ativo
 const checkStickyBehavior = () => {
   nextTick(() => {
@@ -297,6 +316,10 @@ const checkStickyBehavior = () => {
       // Forçar recálculo do header-height durante scroll
       const event = new Event('resize');
       window.dispatchEvent(event);
+      
+      // Atualizar altura do footer visível
+      const footerVisibleHeight = updateFooterVisibleHeight();
+      document.documentElement.style.setProperty('--footer-visible-height', `${footerVisibleHeight}px`);
     });
   });
 };
@@ -334,7 +357,7 @@ onUnmounted(() => {
   top: var(--header-height);
   /* top: calc(16px + var(--header-height)); */
   height: auto;
-  max-height: calc(100vh - var(--header-height) - 16px);
+  max-height: calc(100vh - var(--header-height) - var(--footer-visible-height, 0px) - 32px);
   overflow-y: auto;
   background-color: var(--bg-pure-white);
 }

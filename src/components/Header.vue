@@ -514,7 +514,7 @@ onMounted(() => {
   right: 0;
   z-index: 1000;
   background-color: var(--color-sus-bg);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); */
 }
 
 /* Espaço reservado para quando o header-bottom-container estiver fixo */
