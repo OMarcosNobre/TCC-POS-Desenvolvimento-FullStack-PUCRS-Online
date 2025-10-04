@@ -286,22 +286,18 @@ watch(() => route.path, () => {
   });
 }, { immediate: true });
 
-// Função simples para verificar se deve aplicar sticky
+// Função simplificada para sticky - sempre ativo
 const checkStickyBehavior = () => {
   nextTick(() => {
-    const sidebar = document.querySelector('.agnostic-sidebar');
-    const bodyMain = document.querySelector('#body-main');
+    // Sticky sempre ativo - lógica simplificada
+    shouldSticky.value = true;
     
-    if (!sidebar || !bodyMain) return;
-    
-    const sidebarHeight = sidebar.scrollHeight;
-    const bodyMainHeight = bodyMain.scrollHeight;
-    
-    // Se a altura do sidebar for menor que a altura do conteúdo principal,
-    // não precisa de sticky pois não vai sobrepor o footer
-    // shouldSticky.value = sidebarHeight > bodyMainHeight;
-    const availableHeight = window.innerHeight - headerHeight - footerHeight;
-    shouldSticky.value = sidebarHeight > availableHeight;
+    // Adicionar listener para scroll para atualizar dinamicamente
+    window.addEventListener('scroll', () => {
+      // Forçar recálculo do header-height durante scroll
+      const event = new Event('resize');
+      window.dispatchEvent(event);
+    });
   });
 };
 

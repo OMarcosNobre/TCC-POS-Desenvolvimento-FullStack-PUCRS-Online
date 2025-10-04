@@ -305,12 +305,35 @@ const throttle = (func, limit) => {
   }
 };
 
-// Função para calcular e atualizar a altura do header
+// Função para calcular e atualizar a altura do header dinamicamente
 const updateHeaderHeight = () => {
-  const header = document.querySelector('.br-header');
-  if (header) {
-    const headerHeight = header.getBoundingClientRect().height;
-    document.documentElement.style.setProperty('--header-height', `${headerHeight}px`);
+  const headerTop = document.querySelector('.header-top');
+  const headerBottomContainer = document.querySelector('.header-bottom-container');
+  
+  if (headerTop && headerBottomContainer) {
+    const headerTopRect = headerTop.getBoundingClientRect();
+    const headerBottomRect = headerBottomContainer.getBoundingClientRect();
+    
+    // Se o header-top estiver visível (acima ou na tela), usar altura total
+    // Se o header-top estiver fora da tela (sticky ativo), usar apenas header-bottom-container
+    let totalHeaderHeight;
+    
+    if (headerTopRect.top >= 0) {
+      // Header-top ainda está visível - usar altura total
+      const headerTopHeight = headerTopRect.height;
+      const headerBottomHeight = headerBottomRect.height;
+      totalHeaderHeight = headerTopHeight + headerBottomHeight;
+      console.log('Header-top visível - usando altura total:', totalHeaderHeight);
+    } else {
+      // Header-top está fora da tela (sticky ativo) - usar apenas header-bottom-container
+      totalHeaderHeight = headerBottomRect.height;
+      console.log('Header-top fora da tela - usando apenas header-bottom:', totalHeaderHeight);
+    }
+    
+    document.documentElement.style.setProperty('--header-height', `${totalHeaderHeight}px`);
+    console.log('--header-height atualizado para:', totalHeaderHeight, 'px');
+  } else {
+    console.log('Elementos não encontrados:', { headerTop: !!headerTop, headerBottomContainer: !!headerBottomContainer });
   }
 };
 
