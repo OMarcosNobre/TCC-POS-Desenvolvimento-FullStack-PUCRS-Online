@@ -1,12 +1,22 @@
 import { ref } from 'vue'
+import cacheService from './cacheService.js'
 
 // Global state
 const guiaData = ref(null)
 const loading = ref(false)
 const error = ref(null)
 
-// Load data from the new JSON file
+// Load data from the new JSON file with cache
 export const loadGuiaData = async () => {
+  const cacheKey = 'guia-clima-data'
+  
+  // Verificar cache primeiro
+  const cachedData = cacheService.get(cacheKey)
+  if (cachedData) {
+    guiaData.value = cachedData
+    return guiaData.value
+  }
+  
   if (guiaData.value) return guiaData.value;
   
   loading.value = true;
@@ -18,6 +28,10 @@ export const loadGuiaData = async () => {
       throw new Error(`Erro ao carregar dados: ${response.status}`);
     }
     guiaData.value = await response.json();
+    
+    // Salvar no cache
+    cacheService.set(cacheKey, guiaData.value)
+    
     return guiaData.value;
   } catch (err) {
     error.value = err.message;

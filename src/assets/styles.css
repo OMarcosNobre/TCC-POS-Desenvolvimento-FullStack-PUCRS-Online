@@ -361,7 +361,7 @@ p {
 .sus-icone {
   background-color: var(--color-sus-default);
   border-radius: 8px;
-  color: #ffffff;
+  color: var(--color-sus-bg);
   aspect-ratio: 1/1;
   width: var(--avatar-size);
   display: flex;
@@ -381,12 +381,6 @@ p {
   transition: all 0.15s ease;
 }
 
-/* Classes de cor */
-.tcolor-orange,
-.laranja {
-  color: var(--color-sus-default);
-}
-
 /* Reset para h4 dentro do seu conteúdo */
 .card-info-text-block h4 {
   margin: 0;
@@ -394,17 +388,6 @@ p {
   font-size: 1.2rem;
   font-weight: 600;
   color: var(--color-sus-black);
-}
-
-.sus-input-field {
-  border: 1px solid var(--color-sus-medium);
-  border-radius: 4px;
-  padding: 8px;
-  font-size: 1rem;
-  width: 100%;
-  box-sizing: border-box;
-  color: var(--color-sus-text);
-  background-color: var(--color-sus-bg);
 }
 
 .sus-card-info h4 {
@@ -602,6 +585,7 @@ p {
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 1.2rem;
   background-color: var(--color-sus-bg);
+  transition: all 0.15s ease;
 }
 
 .sus-card-info {
@@ -654,18 +638,6 @@ p {
 /* Seções com altura mínima */
 section {
   min-height: 60px;
-
-  &#home-padrao-minimo {
-    min-height: 374px;
-  }
-
-  img {
-    &#home-padrao-minimo,
-    &#home-downloads,
-    &#home-componentes {
-      min-height: 330px;
-    }
-  }
 }
 
 .message-title {
