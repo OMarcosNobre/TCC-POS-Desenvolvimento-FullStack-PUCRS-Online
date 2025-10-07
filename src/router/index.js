@@ -3,6 +3,7 @@ import HomeView from '../views/HomeView.vue'
 import CapituloView from '../views/CapituloView.vue'
 import SecaoView from '../views/SecaoView.vue'
 import PontoView from '../views/PontoView.vue'
+import DetalheView from '../views/DetalheView.vue'
 import BuscaView from '../views/BuscaView.vue'
 
 const router = createRouter({
@@ -29,6 +30,12 @@ const router = createRouter({
       path: '/:capituloSlug/:secaoSlug/:pontoSlug',
       name: 'ponto',
       component: PontoView,
+      props: true
+    },
+    {
+      path: '/:capituloSlug/:secaoSlug/:pontoSlug/:detalheSlug',
+      name: 'detalhe',
+      component: DetalheView,
       props: true
     },
     {

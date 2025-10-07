@@ -1,0 +1,214 @@
+{
+  "capa": {
+    "titulo": "Guia de Mudanças Climáticas",
+    "descricao": "Guia completo sobre mudanças climáticas e seus impactos",
+    "conteudo": [
+      {
+        "tipo": "texto",
+        "dados": [
+          "Bem-vindo ao Guia de Mudanças Climáticas. Este guia oferece informações detalhadas sobre os principais aspectos das mudanças climáticas globais."
+        ]
+      }
+    ]
+  },
+  "capitulos": [
+    {
+      "id": "cap-1",
+      "slug": "mudancas-climaticas",
+      "titulo": "Mudanças Climáticas",
+      "icone": "fas fa-globe-americas",
+      "conteudo": [
+        {
+          "tipo": "texto",
+          "dados": [
+            "Este capítulo aborda os fundamentos das mudanças climáticas e seus principais impactos."
+          ]
+        }
+      ],
+      "secoes": [
+        {
+          "id": "sec-1-1",
+          "slug": "impactos-ambientais",
+          "titulo": "Impactos Ambientais",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Os impactos ambientais das mudanças climáticas são diversos e afetam diferentes ecossistemas."
+              ]
+            }
+          ],
+          "pontos": [
+            {
+              "id": "ponto-1-1-1",
+              "slug": "aquecimento-global",
+              "titulo": "Aquecimento Global",
+              "conteudo": [
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "O aquecimento global é um dos principais fenômenos associados às mudanças climáticas."
+                  ]
+                }
+              ],
+              "detalhes": [
+                {
+                  "id": "detalhe-1-1-1-1",
+                  "slug": "evidencias-cientificas",
+                  "titulo": "Evidências Científicas",
+                  "descricao": "Dados e pesquisas que comprovam o aquecimento global",
+                  "conteudo": [
+                    {
+                      "tipo": "texto",
+                      "dados": [
+                        "As evidências científicas do aquecimento global incluem:",
+                        "- Aumento da temperatura média global",
+                        "- Derretimento de geleiras e calotas polares",
+                        "- Aumento do nível do mar",
+                        "- Mudanças nos padrões de precipitação"
+                      ]
+                    },
+                    {
+                      "tipo": "lista",
+                      "dados": {
+                        "titulo": "Principais Indicadores",
+                        "itens": [
+                          "Temperatura média global aumentou 1.1°C desde a era pré-industrial",
+                          "Concentração de CO2 na atmosfera ultrapassou 400 ppm",
+                          "Nível do mar subiu 20 cm no último século"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "detalhe-1-1-1-2",
+                  "slug": "projecoes-futuras",
+                  "titulo": "Projeções Futuras",
+                  "descricao": "Cenários e previsões para as próximas décadas",
+                  "conteudo": [
+                    {
+                      "tipo": "texto",
+                      "dados": [
+                        "As projeções futuras indicam diferentes cenários dependendo das ações de mitigação:",
+                        "- Cenário otimista: Limitação do aquecimento a 1.5°C",
+                        "- Cenário pessimista: Aquecimento pode chegar a 4°C até 2100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ponto-1-1-2",
+              "slug": "efeito-estufa",
+              "titulo": "Efeito Estufa",
+              "conteudo": [
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "O efeito estufa é um fenômeno natural essencial para a vida na Terra, mas que foi intensificado pelas atividades humanas."
+                  ]
+                }
+              ],
+              "detalhes": [
+                {
+                  "id": "detalhe-1-1-2-1",
+                  "slug": "gases-estufa",
+                  "titulo": "Gases de Efeito Estufa",
+                  "descricao": "Principais gases responsáveis pelo efeito estufa",
+                  "conteudo": [
+                    {
+                      "tipo": "texto",
+                      "dados": [
+                        "Os principais gases de efeito estufa são:",
+                        "- Dióxido de Carbono (CO2)",
+                        "- Metano (CH4)",
+                        "- Óxido Nitroso (N2O)",
+                        "- Gases Fluorados"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cap-2",
+      "slug": "saude-publica",
+      "titulo": "Saúde Pública",
+      "icone": "fas fa-heartbeat",
+      "conteudo": [
+        {
+          "tipo": "texto",
+          "dados": [
+            "Este capítulo aborda os impactos das mudanças climáticas na saúde pública."
+          ]
+        }
+      ],
+      "secoes": [
+        {
+          "id": "sec-2-1",
+          "slug": "prevencao",
+          "titulo": "Prevenção",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Estratégias de prevenção para mitigar os impactos na saúde."
+              ]
+            }
+          ],
+          "pontos": [
+            {
+              "id": "ponto-2-1-1",
+              "slug": "vacinacao",
+              "titulo": "Vacinação",
+              "conteudo": [
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "A vacinação é uma das principais estratégias de prevenção em saúde pública."
+                  ]
+                }
+              ],
+              "detalhes": [
+                {
+                  "id": "detalhe-2-1-1-1",
+                  "slug": "calendario-vacinal",
+                  "titulo": "Calendário Vacinal",
+                  "descricao": "Cronograma completo de vacinação por faixa etária",
+                  "conteudo": [
+                    {
+                      "tipo": "texto",
+                      "dados": [
+                        "O calendário vacinal brasileiro é um dos mais completos do mundo, oferecendo proteção contra diversas doenças."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "detalhe-2-1-1-2",
+                  "slug": "eficacia",
+                  "titulo": "Eficácia das Vacinas",
+                  "descricao": "Estudos sobre a eficácia das principais vacinas",
+                  "conteudo": [
+                    {
+                      "tipo": "texto",
+                      "dados": [
+                        "Estudos demonstram alta eficácia das vacinas disponíveis no SUS."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

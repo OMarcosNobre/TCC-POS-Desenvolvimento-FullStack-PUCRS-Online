@@ -18,10 +18,9 @@
   <link rel="icon" href="/images/favicon.png" type="image/png">
 </head>
 <body>
-  <!-- Link para pular para o conteúdo principal (acessibilidade) -->
-  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
-  
-  <div id="app" class="bg-app"></div>
+  <div id="app" class="bg-app">
+    <!-- Skip link será criado dinamicamente via Vue após carregamento -->
+  </div>
   <!-- Script de inicialização (BRMenu) - will be handled in Vue components if needed -->
   <script type="text/javascript">
     document.addEventListener('DOMContentLoaded', function () {
@@ -32,6 +31,17 @@
     });
   </script>
   <!-- Scripts de componentes -->
+  
+  <!-- Limpar service workers antigos se existirem -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(registrations) {
+        for(let registration of registrations) {
+          registration.unregister();
+        }
+      });
+    }
+  </script>
   
   <script type="module" src="/src/main.js"></script>
 </body>

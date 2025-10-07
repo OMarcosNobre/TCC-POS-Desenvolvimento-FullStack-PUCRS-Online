@@ -68,7 +68,23 @@ export const getPontoBySlugs = (capituloSlug, secaoSlug, pontoSlug) => {
   const secao = getSecaoBySlugs(capituloSlug, secaoSlug);
   if (!secao) return null;
 
-  return secao.pontos?.find(p => p.slug === pontoSlug) || null;
+  const ponto = secao.pontos?.find(p => p.slug === pontoSlug) || null;
+  
+  // Adicionar informações do contexto para breadcrumbs
+  if (ponto) {
+    const capitulo = getCapituloBySlug(capituloSlug);
+    ponto.capituloTitulo = capitulo?.titulo;
+    ponto.secaoTitulo = secao?.titulo;
+  }
+  
+  return ponto;
+}
+
+export const getDetalheBySlugs = (capituloSlug, secaoSlug, pontoSlug, detalheSlug) => {
+  const ponto = getPontoBySlugs(capituloSlug, secaoSlug, pontoSlug);
+  if (!ponto || !ponto.detalhes) return null;
+
+  return ponto.detalhes?.find(d => d.slug === detalheSlug) || null;
 }
 
 

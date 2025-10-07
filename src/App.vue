@@ -1,6 +1,12 @@
 <template>
   <ErrorBoundary>
+    <!-- Tela de carregamento inicial -->
+    <AppLoader />
+    
     <div class="template-base">
+      <!-- Skip link dinâmico - só aparece após Vue carregar -->
+      <SkipLink />
+      
       <Header @toggle-sidebar="toggleSidebar" />
 
       <main class="d-flex flex-fill mb-5" id="main-content">
@@ -27,6 +33,8 @@ import Header from './components/Header.vue'
 import Sidebar from './components/Sidebar.vue'
 import Footer from './components/Footer.vue'
 import ErrorBoundary from './components/ErrorBoundary.vue'
+import AppLoader from './components/AppLoader.vue'
+import SkipLink from './components/SkipLink.vue'
 
 const isSidebarOpen = ref(false);
 

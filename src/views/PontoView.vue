@@ -26,6 +26,25 @@
 
         <!-- Conteúdo sequencial usando o ContentRenderer -->
         <ContentRenderer v-if="ponto.conteudo && ponto.conteudo.length > 0" :conteudo="ponto.conteudo" />
+
+        <!-- Navegação para Detalhes -->
+        <div v-if="ponto.detalhes && ponto.detalhes.length > 0" class="detalhes-section mt-5 pt-4 border-top">
+          <h3 class="h3 mb-4">Detalhes</h3>
+          <div class="detalhes-grid">
+            <router-link
+              v-for="detalhe in ponto.detalhes"
+              :key="detalhe.slug"
+              :to="`/${$route.params.capituloSlug}/${$route.params.secaoSlug}/${$route.params.pontoSlug}/${detalhe.slug}`"
+              class="detalhe-card"
+            >
+              <div class="detalhe-card-content">
+                <i class="fas fa-search detalhe-icon"></i>
+                <h4 class="detalhe-title">{{ detalhe.titulo }}</h4>
+                <p class="detalhe-description" v-if="detalhe.descricao">{{ detalhe.descricao }}</p>
+              </div>
+            </router-link>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -108,5 +127,75 @@ onMounted(() => {
   background-color: #d4edda;
   border-color: #c3e6cb;
   color: #155724;
+}
+
+/* Estilos para Detalhes */
+.detalhes-section {
+  border-color: var(--border-separador) !important;
+}
+
+.detalhes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.detalhe-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: var(--color-sus-bg);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.detalhe-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: var(--color-sus-default);
+  text-decoration: none;
+  color: inherit;
+}
+
+.detalhe-card-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.detalhe-icon {
+  font-size: 1.5rem;
+  color: var(--color-sus-default);
+  margin-bottom: 1rem;
+}
+
+.detalhe-title {
+  color: var(--color-sus-text);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.detalhe-description {
+  color: var(--color-sus-text);
+  opacity: 0.8;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .detalhes-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .detalhe-card {
+    padding: 1rem;
+  }
 }
 </style>

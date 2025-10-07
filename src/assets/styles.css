@@ -5,20 +5,26 @@
 /* Skip link para navegação por teclado */
 .skip-link {
   position: absolute;
-  top: -40px;
-  left: 6px;
+  top: -100px;
+  left: -100px;
   background: var(--color-sus-default);
   color: white;
   padding: 8px 16px;
   text-decoration: none;
   border-radius: 0 0 4px 4px;
   z-index: 9999;
-  transition: top 0.3s ease;
+  transition: top 0.3s ease, left 0.3s ease;
   font-weight: 600;
+  /* Garantir que fique completamente escondido inicialmente */
+  opacity: 0;
+  pointer-events: none;
 }
 
 .skip-link:focus {
   top: 0;
+  left: 6px;
+  opacity: 1;
+  pointer-events: auto;
   outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
