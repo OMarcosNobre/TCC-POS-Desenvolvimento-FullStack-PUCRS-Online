@@ -27,7 +27,7 @@
 </template>
 
 <script setup>
-import { ref } from 'vue';
+import { ref, onMounted } from 'vue';
 import { RouterView } from 'vue-router'
 import Header from './components/Header.vue'
 import Sidebar from './components/Sidebar.vue'
@@ -35,6 +35,7 @@ import Footer from './components/Footer.vue'
 import ErrorBoundary from './components/ErrorBoundary.vue'
 import AppLoader from './components/AppLoader.vue'
 import SkipLink from './components/SkipLink.vue'
+import { loadSiteConfig, getPageTitle } from './services/configService'
 
 const isSidebarOpen = ref(false);
 
@@ -45,4 +46,26 @@ const toggleSidebar = () => {
 const closeSidebar = () => {
   isSidebarOpen.value = false;
 };
+
+// Load site configuration on app startup
+onMounted(async () => {
+  try {
+    await loadSiteConfig()
+    
+    // Set initial page title
+    document.title = getPageTitle()
+    
+    // Set favicon dynamically
+    const branding = getBrandingConfig()
+    if (branding.favicon) {
+      const link = document.createElement('link')
+      link.rel = 'icon'
+      link.href = branding.favicon
+      link.type = 'image/png'
+      document.head.appendChild(link)
+    }
+  } catch (error) {
+    console.error('Erro ao carregar configurações do site:', error)
+  }
+})
 </script>

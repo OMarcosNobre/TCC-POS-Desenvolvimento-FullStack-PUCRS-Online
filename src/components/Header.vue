@@ -3,10 +3,10 @@
     <div class="br-header no-shadow mb-0 pb-0" id="header">
       <div class="container-lg">
         <div class="header-top">
-          <div class="header-logo">
+            <div class="header-logo">
             <router-link to="/" class="logo-link">
-              <img src="/images/guia-mudanca-clima-logo.svg" alt="Logo Guia de Mudanças Climáticas" />
-              <span class="br-divider vertical" aria-label="Marca do Guia de Mudanças Climáticas"></span>
+              <img :src="branding.logo" :alt="`Logo ${site.nome}`" />
+              <span class="br-divider vertical" :aria-label="`Marca do ${site.nome}`"></span>
             </router-link>
             <div class="header-sign">Ministério da Saúde</div>
           </div>
@@ -148,6 +148,7 @@
 import { ref, watch, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { loadGuiaData, generateBreadcrumbs, getCapaData } from '../services/dataService';
+import { getBrandingConfig, getSiteConfig } from '../services/configService';
 
 const emit = defineEmits(['toggle-sidebar']);
 const route = useRoute();
@@ -161,6 +162,10 @@ const isSearchVisible = ref(false);
 const isMobile = ref(window.innerWidth < 768);
 const isSticky = ref(false);
 const isSearching = ref(false);
+
+// Configurações do site
+const site = getSiteConfig();
+const branding = getBrandingConfig();
 
 // Função para alternar o tema de alto contraste
 const toggleHighContrast = () => {
