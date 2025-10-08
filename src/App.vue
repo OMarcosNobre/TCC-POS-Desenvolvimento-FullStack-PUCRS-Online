@@ -35,7 +35,8 @@ import Footer from './components/Footer.vue'
 import ErrorBoundary from './components/ErrorBoundary.vue'
 import AppLoader from './components/AppLoader.vue'
 import SkipLink from './components/SkipLink.vue'
-import { loadSiteConfig, getPageTitle } from './services/configService'
+import { loadSiteConfig, getPageTitle, getBrandingConfig } from './services/configService'
+import analyticsService from './services/analyticsService'
 
 const isSidebarOpen = ref(false);
 
@@ -64,6 +65,12 @@ onMounted(async () => {
       link.type = 'image/png'
       document.head.appendChild(link)
     }
+    
+    // Initialize analytics (Google Tag Manager / Google Analytics)
+    analyticsService.initialize()
+    
+    // Track initial page view
+    analyticsService.trackPageView()
   } catch (error) {
     console.error('Erro ao carregar configurações do site:', error)
   }

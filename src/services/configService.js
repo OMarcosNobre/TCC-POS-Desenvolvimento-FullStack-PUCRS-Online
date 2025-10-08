@@ -12,6 +12,13 @@ export const loadSiteConfig = async () => {
     // Ensure the main data is loaded first
     const guiaData = await loadGuiaData()
     
+    console.log('🔍 ConfigService: guiaData loaded', { 
+      hasSite: !!guiaData.site,
+      hasBranding: !!guiaData.branding,
+      hasSeo: !!guiaData.seo,
+      seoData: guiaData.seo
+    })
+    
     // Extract configuration from the loaded data
     siteConfig.value = guiaData.site || {
       nome: 'Guia de Mudanças Climáticas',
@@ -27,8 +34,11 @@ export const loadSiteConfig = async () => {
     seoConfig.value = guiaData.seo || {
       titulo: 'Guia de Mudanças Climáticas - MS',
       descricao: 'Guia oficial do Ministério da Saúde sobre mudanças climáticas',
-      analyticsId: ''
+      analyticsId: '',
+      googleTagManager: ''
     }
+    
+    console.log('✅ ConfigService: Configuration loaded successfully')
     
     return {
       site: siteConfig.value,
@@ -36,7 +46,7 @@ export const loadSiteConfig = async () => {
       seo: seoConfig.value
     }
   } catch (error) {
-    console.error('Erro ao carregar configurações do site:', error)
+    console.error('❌ ConfigService: Erro ao carregar configurações do site:', error)
     // Return default values if loading fails
     return getDefaultConfig()
   }
@@ -57,7 +67,8 @@ const getDefaultConfig = () => {
     seo: {
       titulo: 'Guia de Mudanças Climáticas - MS',
       descricao: 'Guia oficial do Ministério da Saúde sobre mudanças climáticas',
-      analyticsId: ''
+      analyticsId: '',
+      googleTagManager: ''
     }
   }
 }
