@@ -23,7 +23,7 @@ export const loadGuiaData = async () => {
   error.value = null;
   
   try {
-    const response = await fetch('/data/guia-clima-base.json'); // <-- Changed file
+    const response = await fetch('/data/conteudo-app.json'); // <-- Arquivo principal
     if (!response.ok) {
       throw new Error(`Erro ao carregar dados: ${response.status}`);
     }

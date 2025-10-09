@@ -1,221 +1,130 @@
-# Guia de Mudanças Climáticas - Vue SPA
+# DATASUS Mini Apps Framework
 
-Uma aplicação Vue.js Single Page Application (SPA) desenvolvida para o Ministério da Saúde, apresentando o Guia de Mudanças Climáticas e seus impactos na saúde pública.
+Framework para criação de mini aplicativos e sites do DATASUS utilizando Vue 3, Vite e Design System GOV.BR.
 
-## 🚀 Funcionalidades Implementadas
+## 🚀 Como Usar (Simples e Direto)
 
-### ✅ Fase 1 - Estrutura Base
-- [x] **Arquitetura Vue 3 + Vite**
-- [x] **Design System GOV.BR** integrado
-- [x] **Roteamento** com Vue Router
-- [x] **Estrutura de dados JSON** para conteúdo dinâmico
-- [x] **Componentes reutilizáveis** (Sidebar, CardNavegacao)
-- [x] **Layout responsivo** com GOV.BR DS
+### **Para criar um novo projeto:**
 
-### ✅ Fase 2 - SEO e Performance
-- [x] **Meta Tags Dinâmicas** (Open Graph, Twitter Cards)
-- [x] **Sitemap Automático** baseado na estrutura do guia
-- [x] **Otimizações de Performance Avançadas**
-- [x] **Monitoramento de Core Web Vitals**
+1. **Duplique** a pasta `datasus-mini-apps`:
+   ```bash
+   cp -r datasus-mini-apps meu-novo-projeto
+   cd meu-novo-projeto
+   ```
 
-### ✅ Fase 3 - Funcionalidades Avançadas
-- [x] **Sistema de Configuração** centralizado
-- [x] **Serviços especializados** (Config, Meta, Sitemap, Performance)
-- [x] **Composables Vue** para reutilização de lógica
-- [x] **Gerenciador de Sitemap** com interface visual
+2. **Substitua** o conteúdo de `public/data/conteudo-app.json` pelo seu conteúdo:
+   ```bash
+   # Edite o arquivo com seu conteúdo
+   ```
 
-## 🛠️ Tecnologias Utilizadas
+3. **Execute** para desenvolvimento:
+   ```bash
+   npm install
+   npm run dev
+   ```
 
-- **Vue 3** - Framework principal
-- **Vite** - Build tool e dev server
-- **Vue Router 4** - Roteamento
-- **GOV.BR Design System** - Componentes e estilos
-- **Font Awesome** - Ícones
-- **Rawline & Raleway** - Fontes
+4. **Build** para produção:
+   ```bash
+   npm run build
+   ```
 
 ## 📁 Estrutura do Projeto
 
 ```
-src/
-├── components/          # Componentes Vue reutilizáveis
-│   ├── Sidebar.vue     # Navegação lateral
-│   ├── CardNavegacao.vue # Cards de navegação
-│   └── SitemapManager.vue # Gerenciador de sitemap
-├── composables/        # Composables Vue
-│   └── useMetaTags.js  # Gerenciamento de meta tags
-├── services/           # Serviços da aplicação
-│   ├── configService.js # Configuração do site
-│   ├── dataService.js  # Carregamento de dados
-│   ├── metaService.js  # Meta tags dinâmicas
-│   ├── sitemapService.js # Geração de sitemap
-│   └── performanceService.js # Otimizações de performance
-├── views/              # Páginas/views
-│   └── HomeView.vue    # Página inicial
-├── assets/             # Recursos estáticos
-│   └── styles.css      # Estilos customizados
-└── router/             # Configuração de rotas
-    └── index.js
+datasus-mini-apps/
+├── public/
+│   └── data/
+│       ├── conteudo-app.json     ← SEU CONTEÚDO AQUI
+│       └── exemplo-projeto.json  ← TEMPLATE/REFERÊNCIA
+├── src/                          ← Código Vue (não precisa editar)
+└── package.json                  ← Dependências
 ```
 
-## 🎯 Funcionalidades Detalhadas
+## 🎯 Estrutura do Arquivo JSON
 
-### Meta Tags Dinâmicas
-- **Open Graph** para redes sociais
-- **Twitter Cards** para Twitter
-- **Meta tags básicas** (title, description, keywords)
-- **Canonical URLs** automáticas
-- **Atualização dinâmica** por página
-
-### Sitemap Automático
-- **Geração automática** baseada na estrutura JSON
-- **Formato XML** padrão para SEO
-- **Formato TXT** para simplicidade
-- **Estatísticas** de URLs incluídas
-- **Interface visual** para gerenciamento
-
-### Otimizações de Performance
-- **Monitoramento** de Core Web Vitals (LCP, FCP, CLS)
-- **Lazy loading** de imagens
-- **Prefetching** de recursos críticos
-- **Otimização de fontes**
-- **Relatórios** de performance
-- **Recomendações** automáticas
-
-### Sistema de Configuração
-- **Configuração centralizada** em JSON
-- **SEO configurável** (título, descrição, analytics)
-- **Branding** (logo, favicon)
-- **URLs base** para sitemap e meta tags
-
-## 🚀 Como Executar
-
-### Desenvolvimento
-```bash
-cd mini-apps/vue-spa-guia-cima
-npm install
-npm run dev
-```
-
-### Build para Produção
-```bash
-npm run build
-```
-
-### Preview do Build
-```bash
-npm run preview
-```
-
-## 📊 SEO e Performance
-
-### Meta Tags Implementadas
-- `<title>` dinâmico por página
-- `<meta name="description">`
-- `<meta name="keywords">`
-- Open Graph (`og:title`, `og:description`, `og:image`, etc.)
-- Twitter Cards (`twitter:card`, `twitter:title`, etc.)
-- Canonical URLs
-
-### Métricas de Performance Monitoradas
-- **LCP (Largest Contentful Paint)**
-- **FCP (First Contentful Paint)**
-- **CLS (Cumulative Layout Shift)**
-- **Page Load Time**
-- **Resource Timing**
-
-## 🔧 Configuração
-
-### Arquivo de Configuração
-Edite `public/data/guia-clima-base.json` para personalizar:
+Edite `public/data/conteudo-app.json` seguindo este modelo:
 
 ```json
 {
   "site": {
-    "nome": "Nome do Site",
-    "descricao": "Descrição do site",
-    "url": "https://seusite.gov.br"
+    "nome": "Nome do Seu Projeto",
+    "descricao": "Descrição do projeto",
+    "url": "https://seuprojeto.saude.gov.br"
+  },
+  "branding": {
+    "logo": "/images/logo.svg",
+    "logoContraste": "/images/logo-contraste.svg",
+    "favicon": "/images/favicon.png"
   },
   "seo": {
-    "titulo": "Título SEO",
-    "descricao": "Descrição SEO",
-    "keywords": "palavras,chave,separadas,por,vírgula",
-    "ogImage": "/images/imagem-og.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterSite": "@seuperfil"
-  }
+    "titulo": "Título SEO do Projeto",
+    "descricao": "Descrição SEO completa",
+    "analyticsId": "G-XXXXXXXXXX",
+    "googleTagManager": "GTM-XXXXXXX",
+    "keywords": "palavras,chave,separadas,por,vírgula"
+  },
+  "capa": {
+    "titulo": "Título da Capa",
+    "conteudo": [...]
+  },
+  "capitulos": [...]
 }
 ```
 
-### Gerenciamento de Sitemap
-Acesse o componente `SitemapManager` para:
-- Gerar sitemap automaticamente
-- Baixar arquivos XML/TXT
-- Visualizar estatísticas
-- Forçar atualização
+## 🛠️ Tecnologias Incluídas
 
-## 🚀 Funcionalidades Implementadas
+- **Vue 3** + **Vite** - Framework moderno
+- **GOV.BR Design System** - Componentes oficiais
+- **SEO Avançado** - Meta tags automáticas
+- **PWA** - Funcionalidade mobile nativa
+- **Performance** - Otimizações automáticas
 
-### ✅ **PWA (Progressive Web App)**
-- [x] **Web App Manifest** configurado
-- [x] **Service Worker** para cache e offline
-- [x] **Instalação nativa** em dispositivos
-- [x] **Funcionalidade offline** para conteúdo crítico
-- [x] **Notificações** de atualização
-- [x] **Interface de instalação** automática
+## 📊 Funcionalidades Automáticas
 
-### ✅ **SEO e Performance**
-- [x] **Meta Tags Dinâmicas** (Open Graph, Twitter Cards)
-- [x] **Sitemap Automático** baseado na estrutura JSON
-- [x] **Otimizações de Performance** (LCP, FCP, CLS)
-- [x] **Monitoramento** de Core Web Vitals
+- ✅ **SEO completo** com Open Graph e Twitter Cards
+- ✅ **Sitemap automático** baseado no conteúdo
+- ✅ **Design responsivo** com GOV.BR
+- ✅ **PWA** para instalação nativa
+- ✅ **Busca interna** no conteúdo
+- ✅ **Navegação hierárquica** automática
 
-### ✅ **Funcionalidades Existentes**
-- [x] **Tema Escuro/Auto Contraste** (GOV.BR DS)
-- [x] **Busca Interna** implementada
-- [x] **Analytics** (Google Analytics + GTM)
-- [x] **Design Responsivo** completo
+## 🎨 Tipos de Conteúdo Suportados
 
-## 📈 Status do Projeto
+No seu JSON, você pode usar:
 
-O projeto está **PRONTO PARA PRODUÇÃO** com todas as funcionalidades essenciais implementadas:
+- **Texto** - Parágrafos formatados
+- **Imagens** - Com descrição (alt text)
+- **Listas** - Ordenadas e não ordenadas
+- **Links** - Internos e externos
+- **Aspas** - Citações destacadas
 
-- ✅ **Estrutura base** completa e otimizada
-- ✅ **SEO avançado** para melhor indexação
-- ✅ **Performance** monitorada e otimizada
-- ✅ **PWA** para experiência mobile nativa
-- ✅ **Acessibilidade** seguindo padrões GOV.BR
-- ✅ **Manutenibilidade** com código bem estruturado
+## 🚀 Deploy
 
-## 🎯 Próximas Melhorias (Opcionais)
+Após o build (`npm run build`), os arquivos ficam na pasta `dist/` prontos para deploy em qualquer servidor web.
 
-Para versões futuras, considere:
-- **Multi-idioma** (i18n) para alcance internacional
-- **Exportação avançada** (PDF, CSV) se necessário
-- **Integrações API** para dados dinâmicos
-- **Dashboard administrativo** para gestão de conteúdo
+## 📋 Exemplo de Uso
 
-## 🤝 Contribuição
+```bash
+# 1. Duplicar
+cp -r datasus-mini-apps guia-saude-publica
 
-1. Fork o projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
+# 2. Editar conteúdo
+cd guia-saude-publica
+# Edite public/data/conteudo-app.json
 
-## 📄 Licença
+# 3. Desenvolvimento
+npm run dev
 
-Este projeto está licenciado sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+# 4. Produção
+npm run build
+```
 
-## 👥 Autores
+## 🤝 Suporte
 
-- **Equipe de Desenvolvimento** - Ministério da Saúde
-
-## 🙏 Agradecimentos
-
-- **GOV.BR** pelo Design System
-- **Vue.js** pela excelente framework
-- **Comunidade open source** pelas ferramentas utilizadas
+- **Template**: Use `exemplo-projeto.json` como referência
+- **Git**: Versão complexa salva na branch `framework-complexo`
+- **Documentação**: Este README contém tudo que precisa
 
 ---
 
-**Desenvolvido com ❤️ para o SUS e a saúde pública brasileira**
+**Desenvolvido para fortalecer a saúde pública brasileira** 🇧🇷
