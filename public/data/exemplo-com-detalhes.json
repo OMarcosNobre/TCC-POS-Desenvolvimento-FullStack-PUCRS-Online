@@ -1,136 +1,195 @@
 {
+  "site": {
+    "nome": "Guia de Mudanças Climáticas",
+    "descricao": "Guia interativo sobre mudanças climáticas e seus impactos na saúde pública",
+    "url": "https://clima.saude.gov.br"
+  },
+  "branding": {
+    "logo": "/images/logo-app.svg",
+    "logoContraste": "/images/logo-app-contraste.svg",
+    "favicon": "/images/favicon.png",
+    "ogImage": "/images/og-image-app.jpg"
+  },
+  "seo": {
+    "titulo": "Guia de Mudanças Climáticas - Ministério da Saúde",
+    "descricao": "Guia oficial do Ministério da Saúde sobre mudanças climáticas e seus impactos na saúde pública. Informações para profissionais da saúde e população em geral.",
+    "analyticsId": "G-ZJ7087GYBE",
+    "googleTagManager": "GTM-M44H8BQS",
+    "ogimage": "/images/og-image.jpg",
+    "ogtype": "website",
+    "twittercard": "summary_large_image",
+    "twittersite": "@minsaude",
+    "keywords": "mudanças climáticas, saúde pública, ministério da saúde, clima, meio ambiente, SUS"
+  },
   "capa": {
     "titulo": "Guia de Mudanças Climáticas",
-    "descricao": "Guia completo sobre mudanças climáticas e seus impactos",
     "conteudo": [
       {
         "tipo": "texto",
         "dados": [
-          "Bem-vindo ao Guia de Mudanças Climáticas. Este guia oferece informações detalhadas sobre os principais aspectos das mudanças climáticas globais."
+          "Que bom ter você aqui!",
+          "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano."
         ]
+      },
+      {
+        "tipo": "imagem",
+        "dados": {
+          "src": "/images/logo-app.svg",
+          "alt": [
+            "Logo do Guia de Mudanças Climáticas e Saúde"
+          ]
+        }
+      },
+      {
+        "tipo": "aspas",
+        "dados": "Vamos fortalecer o cuidado com a saúde da população e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
       }
     ]
   },
   "capitulos": [
     {
       "id": "cap-1",
-      "slug": "mudancas-climaticas",
-      "titulo": "Mudanças Climáticas",
-      "icone": "fas fa-globe-americas",
+      "slug": "equidade-em-saude-e-mudancas-climaticas",
+      "titulo": "Equidade em Saúde e Mudanças Climáticas",
+      "icone": "fas fa-userls",
       "conteudo": [
         {
           "tipo": "texto",
           "dados": [
-            "Este capítulo aborda os fundamentos das mudanças climáticas e seus principais impactos."
+            "A equidade, é um dos princípios do SUS que, está profundamente relacionado às mudanças climáticas e contribui para superação das desigualdades geradas por injustiças e pelo racismo ambiental."
           ]
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/19850436_6196832.jpg",
+            "alt": [
+              "Foto ilustrativa sobre equidade em saúde"
+            ]
+          }
+        },
+        {
+          "tipo": "link",
+          "dados": {
+            "titulo": "Para saber ainda mais clique aqui",
+            "url": "https://www.saude.gov.br"
+          }
         }
       ],
       "secoes": [
         {
-          "id": "sec-1-1",
-          "slug": "impactos-ambientais",
-          "titulo": "Impactos Ambientais",
+          "id": "cap-1-1",
+          "slug": "populacoes-e-individuos-de-maior-risco",
+          "titulo": "Populações e indivíduos de maior risco",
+          "icone": "fas fa-users",
           "conteudo": [
             {
               "tipo": "texto",
               "dados": [
-                "Os impactos ambientais das mudanças climáticas são diversos e afetam diferentes ecossistemas."
+                "As populações mais impactadas são as que, em geral, menos contribuem para a degradação ambiental."
               ]
             }
           ],
           "pontos": [
             {
-              "id": "ponto-1-1-1",
-              "slug": "aquecimento-global",
-              "titulo": "Aquecimento Global",
+              "id": "cap-1-1-1",
+              "slug": "vulneraveis-e-vulnerabilizados",
+              "titulo": "Vulneráveis e Vulnerabilizados",
+              "icone": "fas fa-users-medical",
               "conteudo": [
                 {
-                  "tipo": "texto",
-                  "dados": [
-                    "O aquecimento global é um dos principais fenômenos associados às mudanças climáticas."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Vulneráveis",
+                    "itens": [
+                      "Crianças e pessoas idosas;",
+                      "Gestantes;",
+                      "Pessoas com doenças crônicas e comorbidades;",
+                      "Pessoas com transtorno mental, principalmente as formas graves;",
+                      "Pessoas com transtorno do desenvolvimento intelectual;"
+                    ]
+                  }
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Vulnerabilizados:",
+                    "itens": [
+                      "Mulheres;",
+                      "População LGBTQIA+;",
+                      "População negra;",
+                      "População indígena;",
+                      "Povos e Comunidades Tradicionais;"
+                    ]
+                  }
                 }
               ],
               "detalhes": [
                 {
-                  "id": "detalhe-1-1-1-1",
-                  "slug": "evidencias-cientificas",
-                  "titulo": "Evidências Científicas",
-                  "descricao": "Dados e pesquisas que comprovam o aquecimento global",
+                  "id": "cap-1-1-1-1",
+                  "slug": "vulnerabilidades-intrinsecas",
+                  "titulo": "Vulnerabilidades Intrínsecas",
+                  "descricao": "Características biológicas e fisiológicas que aumentam a suscetibilidade",
                   "conteudo": [
                     {
                       "tipo": "texto",
                       "dados": [
-                        "As evidências científicas do aquecimento global incluem:",
-                        "- Aumento da temperatura média global",
-                        "- Derretimento de geleiras e calotas polares",
-                        "- Aumento do nível do mar",
-                        "- Mudanças nos padrões de precipitação"
+                        "Vulnerabilidades intrínsecas, associadas a características biológicas, fisiológicas, etárias ou individuais como crianças, gestantes, idosos e pessoas com doenças crônicas ou deficiência, que aumentam a suscetibilidade aos impactos climáticos."
                       ]
-                    },
-                    {
-                      "tipo": "lista",
-                      "dados": {
-                        "titulo": "Principais Indicadores",
-                        "itens": [
-                          "Temperatura média global aumentou 1.1°C desde a era pré-industrial",
-                          "Concentração de CO2 na atmosfera ultrapassou 400 ppm",
-                          "Nível do mar subiu 20 cm no último século"
-                        ]
-                      }
                     }
                   ]
                 },
                 {
-                  "id": "detalhe-1-1-1-2",
-                  "slug": "projecoes-futuras",
-                  "titulo": "Projeções Futuras",
-                  "descricao": "Cenários e previsões para as próximas décadas",
+                  "id": "cap-1-1-1-2",
+                  "slug": "vulnerabilidades-socialmente-produzidas",
+                  "titulo": "Vulnerabilidades Socialmente Produzidas",
+                  "descricao": "Condições historicamente construídas de desigualdade e opressão",
                   "conteudo": [
                     {
                       "tipo": "texto",
                       "dados": [
-                        "As projeções futuras indicam diferentes cenários dependendo das ações de mitigação:",
-                        "- Cenário otimista: Limitação do aquecimento a 1.5°C",
-                        "- Cenário pessimista: Aquecimento pode chegar a 4°C até 2100"
+                        "Vulnerabilidades socialmente produzidas, que caracterizam grupos vulnerabilizados, aqueles submetidos a condições historicamente construídas de desigualdade, exclusão e opressão. Nesse caso, a vulnerabilidade não está no indivíduo, mas em seu contexto social, político e econômico."
                       ]
                     }
                   ]
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "cap-1-2",
+          "slug": "impacto-aos-servicos-de-saude",
+          "titulo": "Impacto aos serviços de saúde",
+          "icone": "fas fa-users-medical",
+          "conteudo": [
             {
-              "id": "ponto-1-1-2",
-              "slug": "efeito-estufa",
-              "titulo": "Efeito Estufa",
+              "tipo": "texto",
+              "dados": [
+                "Os serviços de saúde enfrentam diversos desafios devido às mudanças climáticas."
+              ]
+            }
+          ],
+          "pontos": [
+            {
+              "id": "cap-1-2-1",
+              "slug": "sobrecarga-e-demanda-assistencial",
+              "titulo": "Sobrecarga e demanda assistencial",
+              "icone": "fas fa-users-medical",
               "conteudo": [
                 {
-                  "tipo": "texto",
-                  "dados": [
-                    "O efeito estufa é um fenômeno natural essencial para a vida na Terra, mas que foi intensificado pelas atividades humanas."
-                  ]
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Sobrecarga e demanda assistencial:",
+                    "itens": [
+                      "Aumento da demanda por atendimento, exigindo a readequação de recursos humanos, físicos, estruturais e de insumos;",
+                      "Mudança no perfil epidemiológico de doenças transmissíveis e acidentes por animais peçonhentos;",
+                      "Aumento da pressão sobre os trabalhadores da saúde, que também são afetados pela crise climática."
+                    ]
+                  }
                 }
               ],
-              "detalhes": [
-                {
-                  "id": "detalhe-1-1-2-1",
-                  "slug": "gases-estufa",
-                  "titulo": "Gases de Efeito Estufa",
-                  "descricao": "Principais gases responsáveis pelo efeito estufa",
-                  "conteudo": [
-                    {
-                      "tipo": "texto",
-                      "dados": [
-                        "Os principais gases de efeito estufa são:",
-                        "- Dióxido de Carbono (CO2)",
-                        "- Metano (CH4)",
-                        "- Óxido Nitroso (N2O)",
-                        "- Gases Fluorados"
-                      ]
-                    }
-                  ]
-                }
-              ]
+              "detalhes": []
             }
           ]
         }
@@ -138,75 +197,109 @@
     },
     {
       "id": "cap-2",
-      "slug": "saude-publica",
-      "titulo": "Saúde Pública",
-      "icone": "fas fa-heartbeat",
+      "slug": "como-podemos-contribuir",
+      "titulo": "Como podemos contribuir",
+      "icone": "fas fa-users-medical",
       "conteudo": [
         {
           "tipo": "texto",
           "dados": [
-            "Este capítulo aborda os impactos das mudanças climáticas na saúde pública."
+            "Este capítulo aborda as formas como podemos contribuir para enfrentar os impactos das mudanças climáticas na saúde."
           ]
         }
       ],
       "secoes": [
         {
-          "id": "sec-2-1",
-          "slug": "prevencao",
-          "titulo": "Prevenção",
+          "id": "cap-2-1",
+          "slug": "atencao-a-saude",
+          "titulo": "Atenção à Saúde",
+          "icone": "fas fa-users-medical",
+          "conteudo": [
+            {
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Atenção à Saúde",
+                "itens": [
+                  "Identificar e prestar atendimento qualificado e em rede aos agravos à saúde atribuíveis às mudanças climáticas;",
+                  "Atentar para os alertas precoces de fenômenos meteorológicos e previsões de surtos de doenças sensíveis ao clima;",
+                  "Aprimorar os procedimentos de atenção e monitoramento da saúde durante ondas de calor."
+                ]
+              }
+            }
+          ],
+          "pontos": []
+        },
+        {
+          "id": "cap-2-2",
+          "slug": "vigilancia-em-saude",
+          "titulo": "Vigilância em Saúde",
+          "icone": "fas fa-users-medical",
+          "conteudo": [
+            {
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Vigilância em Saúde",
+                "itens": [
+                  "Estabelecer uma vigilância em saúde que considere as variáveis climáticas e os efeitos de suas alterações para a saúde da população;",
+                  "Realizar vigilância epidemiológica de doenças e agravos sensíveis ao clima;",
+                  "Estabelecer sistemas de alerta e medidas de proteção e adaptação para eventos meteorológicos extremos."
+                ]
+              }
+            }
+          ],
+          "pontos": []
+        }
+      ]
+    },
+    {
+      "id": "cap-3",
+      "slug": "calor",
+      "titulo": "Calor",
+      "icone": "fas fa-users-medical",
+      "conteudo": [
+        {
+          "tipo": "texto",
+          "dados": [
+            "Este capítulo aborda os impactos do calor extremo na saúde humana."
+          ]
+        }
+      ],
+      "secoes": [
+        {
+          "id": "cap-3-1",
+          "slug": "principais-doencas-e-agravos-relacionados-ao-calor",
+          "titulo": "Principais doenças e agravos relacionados ao calor",
+          "icone": "fas fa-users-medical",
+          "conteudo": [
+            {
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Quadro 1 do anexo",
+                "itens": [
+                  "Estresse por calor",
+                  "Insolação",
+                  "Edema pelo calor",
+                  "Síncope pelo calor"
+                ]
+              }
+            }
+          ],
+          "pontos": []
+        },
+        {
+          "id": "cap-3-2",
+          "slug": "sistema-cardiovascular",
+          "titulo": "Sistema Cardiovascular",
+          "icone": "fas fa-users-medical",
           "conteudo": [
             {
               "tipo": "texto",
               "dados": [
-                "Estratégias de prevenção para mitigar os impactos na saúde."
+                "O calor elevado pode ocasionar uma variedade de síndromes clínicas resultantes da interrupção da termorregulação em pessoas expostas."
               ]
             }
           ],
-          "pontos": [
-            {
-              "id": "ponto-2-1-1",
-              "slug": "vacinacao",
-              "titulo": "Vacinação",
-              "conteudo": [
-                {
-                  "tipo": "texto",
-                  "dados": [
-                    "A vacinação é uma das principais estratégias de prevenção em saúde pública."
-                  ]
-                }
-              ],
-              "detalhes": [
-                {
-                  "id": "detalhe-2-1-1-1",
-                  "slug": "calendario-vacinal",
-                  "titulo": "Calendário Vacinal",
-                  "descricao": "Cronograma completo de vacinação por faixa etária",
-                  "conteudo": [
-                    {
-                      "tipo": "texto",
-                      "dados": [
-                        "O calendário vacinal brasileiro é um dos mais completos do mundo, oferecendo proteção contra diversas doenças."
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "id": "detalhe-2-1-1-2",
-                  "slug": "eficacia",
-                  "titulo": "Eficácia das Vacinas",
-                  "descricao": "Estudos sobre a eficácia das principais vacinas",
-                  "conteudo": [
-                    {
-                      "tipo": "texto",
-                      "dados": [
-                        "Estudos demonstram alta eficácia das vacinas disponíveis no SUS."
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
+          "pontos": []
         }
       ]
     }

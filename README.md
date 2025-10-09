@@ -35,7 +35,7 @@ datasus-mini-apps/
 ├── public/
 │   └── data/
 │       ├── conteudo-app.json     ← SEU CONTEÚDO AQUI
-│       └── exemplo-projeto.json  ← TEMPLATE/REFERÊNCIA
+│       └── exemplo-com-detalhes.json  ← TEMPLATE/REFERÊNCIA
 ├── src/                          ← Código Vue (não precisa editar)
 └── package.json                  ← Dependências
 ```
@@ -54,20 +54,90 @@ Edite `public/data/conteudo-app.json` seguindo este modelo:
   "branding": {
     "logo": "/images/logo.svg",
     "logoContraste": "/images/logo-contraste.svg",
-    "favicon": "/images/favicon.png"
+    "favicon": "/images/favicon.png",
+    "ogImage": "/images/og-image.jpg"
   },
   "seo": {
     "titulo": "Título SEO do Projeto",
     "descricao": "Descrição SEO completa",
     "analyticsId": "G-XXXXXXXXXX",
     "googleTagManager": "GTM-XXXXXXX",
+    "ogimage": "/images/og-image.jpg",
+    "ogtype": "website",
+    "twittercard": "summary_large_image",
+    "twittersite": "@minsaude",
     "keywords": "palavras,chave,separadas,por,vírgula"
   },
   "capa": {
     "titulo": "Título da Capa",
-    "conteudo": [...]
+    "conteudo": [
+      {
+        "tipo": "texto",
+        "dados": ["Parágrafos de texto"]
+      },
+      {
+        "tipo": "imagem",
+        "dados": {
+          "src": "/images/imagem.jpg",
+          "alt": ["Descrição da imagem"]
+        }
+      },
+      {
+        "tipo": "aspas",
+        "dados": "Citação destacada"
+      },
+      {
+        "tipo": "link",
+        "dados": {
+          "titulo": "Título do link",
+          "url": "https://exemplo.com"
+        }
+      },
+      {
+        "tipo": "lista",
+        "dados": {
+          "titulo": "Título da lista",
+          "itens": ["Item 1", "Item 2", "Item 3"]
+        }
+      }
+    ]
   },
-  "capitulos": [...]
+  "capitulos": [
+    {
+      "id": "cap-1",
+      "slug": "slug-do-capitulo",
+      "titulo": "Título do Capítulo",
+      "icone": "fas fa-icone",
+      "conteudo": [...],
+      "secoes": [
+        {
+          "id": "cap-1-1",
+          "slug": "slug-da-secao",
+          "titulo": "Título da Seção",
+          "icone": "fas fa-icone",
+          "conteudo": [...],
+          "pontos": [
+            {
+              "id": "cap-1-1-1",
+              "slug": "slug-do-ponto",
+              "titulo": "Título do Ponto",
+              "icone": "fas fa-icone",
+              "conteudo": [...],
+              "detalhes": [
+                {
+                  "id": "cap-1-1-1-1",
+                  "slug": "slug-do-detalhe",
+                  "titulo": "Título do Detalhe",
+                  "descricao": "Descrição do detalhe",
+                  "conteudo": [...]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ```
 
@@ -121,7 +191,7 @@ npm run build
 
 ## 🤝 Suporte
 
-- **Template**: Use `exemplo-projeto.json` como referência
+- **Template**: Use `exemplo-com-detalhes.json` como referência
 - **Git**: Versão complexa salva na branch `framework-complexo`
 - **Documentação**: Este README contém tudo que precisa
 
