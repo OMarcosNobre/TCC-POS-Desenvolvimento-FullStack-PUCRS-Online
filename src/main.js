@@ -11,6 +11,7 @@ import './assets/styles.css' // Import your custom styles
 import { loadSiteConfig } from './services/configService.js'
 import metaService from './services/metaService.js'
 import performanceService from './services/performanceService.js'
+import pwaService from './services/pwaService.js'
 
 const app = createApp(App)
 
@@ -38,6 +39,10 @@ const initializeApp = async () => {
     // Inicializar otimizações de performance
     performanceService.initializeOptimizations()
     console.log('✅ Otimizações de performance inicializadas')
+    
+    // Inicializar PWA
+    await pwaService.initialize()
+    console.log('✅ PWA inicializado')
     
     // Montar aplicação
     app.mount('#app')

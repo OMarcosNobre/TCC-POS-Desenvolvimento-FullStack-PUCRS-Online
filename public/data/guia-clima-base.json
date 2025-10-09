@@ -12,7 +12,7 @@
       {
         "tipo": "imagem",
         "dados": {
-          "src": "/images/guia-mudanca-clima-logo.svg",
+          "src": "/images/logo-app.svg",
           "alt": [
             "marca do Guia de Mudanças Climáticas e Saúde"
           ]
@@ -897,7 +897,8 @@
     "url": "https://clima.saude.gov.br"
   },
   "branding": {
-    "logo": "/images/guia-mudanca-clima-logo.svg",
+    "logo": "/images/logo-app.svg",
+    "logoContraste": "/images/logo-app-contraste.svg",
     "favicon": "/images/favicon.png"
   },
   "seo": {
@@ -905,7 +906,7 @@
     "descricao": "Guia oficial do Ministério da Saúde sobre mudanças climáticas e seus impactos na saúde pública. Informações para profissionais da saúde e população em geral.",
     "analyticsId": "G-ZJ7087GYBE",
     "googleTagManager": "GTM-M44H8BQS",
-    "ogImage": "/images/guia-mudanca-clima-logo.svg",
+    "ogImage": "/images/og-image.jpg",
     "ogType": "website",
     "twitterCard": "summary_large_image",
     "twitterSite": "@minsaude",
