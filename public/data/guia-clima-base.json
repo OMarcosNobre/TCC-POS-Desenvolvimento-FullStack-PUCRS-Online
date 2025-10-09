@@ -901,9 +901,14 @@
     "favicon": "/images/favicon.png"
   },
   "seo": {
-    "titulo": "",
-    "descricao": "",
+    "titulo": "Guia de Mudanças Climáticas - Ministério da Saúde",
+    "descricao": "Guia oficial do Ministério da Saúde sobre mudanças climáticas e seus impactos na saúde pública. Informações para profissionais da saúde e população em geral.",
     "analyticsId": "G-ZJ7087GYBE",
-    "googleTagManager": "GTM-M44H8BQS"
+    "googleTagManager": "GTM-M44H8BQS",
+    "ogImage": "/images/guia-mudanca-clima-logo.svg",
+    "ogType": "website",
+    "twitterCard": "summary_large_image",
+    "twitterSite": "@minsaude",
+    "keywords": "mudanças climáticas, saúde pública, ministério da saúde, clima, meio ambiente, SUS"
   }
 }

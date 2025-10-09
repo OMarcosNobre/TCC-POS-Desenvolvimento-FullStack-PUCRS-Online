@@ -60,7 +60,7 @@
                 </div>
 
                 <div class="header-info mx-0 my-0 py-0 px-2">
-                  <h1 class="header-title my-0" id="main-title">{{ capaTitle }}</h1>
+                  <h1 class="header-title my-0 py-2" id="main-title">{{ capaTitle }}</h1>
                 </div>
               </div>
 
