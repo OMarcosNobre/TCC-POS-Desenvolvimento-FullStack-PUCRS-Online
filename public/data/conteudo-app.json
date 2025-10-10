@@ -1746,9 +1746,9 @@
     },
     {
       "id": "cap-9",
-      "slug": "seguranca-alimentar-e-hidrica",
-      "titulo": "Segurança Alimentar e Hídrica",
-      "icone": "fa-apple-alt",
+      "slug": "seguranca-alimentar-e-nutricional-e-hidrica",
+      "titulo": "Segurança Alimentar e Nutricional e Hídrica",
+      "icone": "fas fa-apple-alt",
       "conteudo": [
         {
           "tipo": "texto",
@@ -1860,44 +1860,43 @@
             "Impactos nas dinâmicas sociais e violências.",
             "Proteção de grupos vulneráveis."
           ]
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Acidentes",
+            "texto": [],
+            "lista": {
+              "itens": []
+            },
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Violências",
+            "texto": [
+              "As mudanças climáticas podem agravar os fatores que contribuem para as situações de violência. Evidências indicam que os efeitos das alterações climáticas, como as desigualdades socioeconômicas, o aumento de deslocamentos forçados, a interrupção de serviços essenciais e os impactos na saúde mental das populações, podem agravar vulnerabilidades já existentes, contribuindo para o aumento das diferentes formas de violência. A insegurança econômica pode favorecer o aliciamento de pessoas, principalmente mulheres e crianças, para o tráfico de seres humanos e exploração sexual. Esses impactos são ainda maiores em grupos populacionais em situação de maior vulnerabilidade, como pessoas negras, indígenas, LGBTQIA+ e pessoas com deficiências. Os serviços de saúde públicos e privados devem notificar todo caso suspeito e confirmado de violência contra crianças, adolescentes, mulheres, pessoas idosas, pessoas com deficiência, indígenas e população LGBTQIA+, bem como homens vítimas de violência doméstica/intrafamiliar, sexual ou autoprovocada, e casos de tráfico de pessoas, trabalho escravo, trabalho infantil, tortura e intervenção legal.",
+              "<b>Populações em risco:</b>"
+            ],
+            "lista": {
+              "itens": [
+                "<b>Pessoas idosas:</b>",
+                "Após eventos climáticos extremos, há um aumento significativo de vulnerabilidades que expõem as pessoas idosas a diversas formas de violência, especialmente a negligência, maior risco de abandono, exploração financeira e econômica, além da perda de acesso a redes de apoio fundamentais. Além disso, em pessoas idosas, fatores como mobilidade reduzida, doenças crônicas, deficiências, entre outros, aumentam a vulnerabilidade às consequências de acidentes, resultando em períodos mais prolongados de internação e reabilitação, além de um maior risco de dependência futura e mortalidade."
+              ]
+            },
+            "alt": []
+          }
         }
       ],
       "secoes": [
         {
-          "id": "cap-10-1",
-          "slug": "acidentes",
-          "titulo": "Acidentes",
-          "icone": "fas fa-car-crash",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "O aumento das temperaturas contribui para a ocorrência de afogamentos, uma vez que, em dias mais quentes, as pessoas tendem a buscar ambientes aquáticos — como rios, lagos, mar e piscinas — para amenizar o calor. As condições climáticas adversas também representam riscos para o trânsito, o transporte e a mobilidade, comprometendo a segurança de todos. No caso das vias públicas, deslizamentos de terra, danos ao pavimento e trechos alagados são comuns durante condições meteorológicas adversas. Após o recuo das águas, podem ser expostas camadas de rochas e o pavimento pode estar parcial ou totalmente danificado, dificultando ou até impedindo a circulação de veículos e pedestre. Fatores associados ao ambiente físico como piso escorregadio, tapetes soltos, objetos em áreas de circulação, ausência de barras de apoio e corrimãos, móveis instáveis e iluminação inadequada podem aumentar o risco de quedas."
-              ]
-            }
-          ],
-          "pontos": []
-        },
-        {
           "id": "cap-10-2",
           "slug": "violencias",
           "titulo": "Violências",
-          "icone": "fas fa-users-slash",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As mudanças climáticas podem agravar os fatores que contribuem para as situações de violência. Evidências indicam que os efeitos das alterações climáticas, como as desigualdades socioeconômicas, o aumento de deslocamentos forçados, a interrupção de serviços essenciais e os impactos na saúde mental das populações, podem agravar vulnerabilidades já existentes, contribuindo para o aumento das diferentes formas de violência. A insegurança econômica pode favorecer o aliciamento de pessoas, principalmente mulheres e crianças, para o tráfico de seres humanos e exploração sexual. Esses impactos são ainda maiores em grupos populacionais em situação de maior vulnerabilidade, como pessoas negras, indígenas, LGBTQIA+ e pessoas com deficiências. Os serviços de saúde públicos e privados devem notificar todo caso suspeito e confirmado de violência contra crianças, adolescentes, mulheres, pessoas idosas, pessoas com deficiência, indígenas e população LGBTQIA+, bem como homens vítimas de violência doméstica/intrafamiliar, sexual ou autoprovocada, e casos de tráfico de pessoas, trabalho escravo, trabalho infantil, tortura e intervenção legal.",
-                "<b>Populações em risco:</b>",
-                "<b>Crianças e Adolescentes:</b>",
-                "Crianças e adolescentes são especialmente vulneráveis aos impactos das mudanças climáticas devido ao seu estágio de desenvolvimento, que os tornam mais suscetíveis a estressores ambientais e sociais. Dependem diretamente de adultos para proteção, alimentação, moradia, educação e acesso a serviços.",
-                "<b>Meninas e Mulheres:</b>",
-                "Meninas e mulheres também estão mais vulneráveis aos impactos das mudanças climáticas, uma vez que esses eventos tendem a reforçar desigualdades e interferir nas dinâmicas de poder, normas de gênero e padrões discriminatórios, contribuindo para o aumento da violência contra mulheres e meninas. Além disso, por assumirem majoritariamente responsabilidades de cuidado no ambiente doméstico, as mulheres enfrentam sobrecarga física e emocional, agravando sua vulnerabilidade social.",
-                "<b>Pessoas idosas:</b>",
-                "Após eventos climáticos extremos, há um aumento significativo de vulnerabilidades que expõem as pessoas idosas a diversas formas de violência, especialmente a negligência, maior risco de abandono, exploração financeira e econômica, além da perda de acesso a redes de apoio fundamentais. Além disso, em pessoas idosas, fatores como mobilidade reduzida, doenças crônicas, deficiências, entre outros, aumentam a vulnerabilidade às consequências de acidentes, resultando em períodos mais prolongados de internação e reabilitação, além de um maior risco de dependência futura e mortalidade."
-              ]
-            }
-          ],
+          "icone": "fas fa-angry",
+          "conteudo": [],
           "pontos": []
         }
       ]
@@ -1906,7 +1905,7 @@
       "id": "cap-11",
       "slug": "imunizacoes-e-integridade-da-cadeia-de-frios",
       "titulo": "Imunizações e Integridade da Cadeia de Frios",
-      "icone": "fa-syringe",
+      "icone": "fas fa-syringe",
       "conteudo": [
         {
           "tipo": "texto",
@@ -1915,37 +1914,34 @@
             "Proteção da eficácia das vacinas.",
             "Adaptação dos serviços de imunização."
           ]
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Rede de Frio e Clima",
+            "texto": [
+              "A Rede de Frio de Imunobiológicos é um sistema constituído por uma estrutura física e técnico-administrativa, orientado pelas diretrizes do Programa Nacional de Imunizações (PNI), por meio de processos normativos, de planejamento, avaliação, financiamento, provimento e distribuição de imunobiológicos, bem como, pelo controle de qualidade. A manutenção das condições adequadas de conservação, assegura a qualidade, segurança e eficácia das vacinas utilizadas nas ações de imunização contribuindo para a concretização dos objetivos do PNI colaborando, direta ou indiretamente, para o sucesso da Vigilância em Saúde no âmbito do SUS. As vacinas são produtos biológicos sensíveis, e sua degradação ocorre quando expostas a variações de temperatura fora da faixa recomendada, e por um período de tempo acima do preconizado, resultando na perda de eficácia e, consequentemente, na inativação das substâncias ativas. A maioria das vacinas deve ser mantida entre +2°C e +8°C desde a sua produção até a administração. Manter essa temperatura constante é crucial para garantir a potência e a segurança do imunobiológico. Contudo, a variação da temperatura e ocorrência dos eventos extremos devido a condições climáticas podem afetar essa estabilidade de diversas maneiras.",
+              "<b>Exposição ao Calor Excessivo:</b>",
+              "A elevação da temperatura aumenta a pressão sobre a Cadeia de Frio, exigindo maiores investimentos em equipamentos, monitoramento e estratégias para manter as condições ideais de armazenamento. Imunobiológicos são sensíveis ao calor e podem perder sua potência se a temperatura ideal for ultrapassada, mesmo que temporariamente e de forma recorrente.",
+              "<b>Exposição ao Frio Excessivo:</b>",
+              "Estudos de estabilidade dos imunobiológicos evidenciam que a exposição a temperaturas abaixo de +2°C e consequente congelamento, pode comprometer a eficácia de algumas vacinas.",
+              "<b>Interrupção da Cadeia de Frio:</b>",
+              "Eventos climáticos extremos, como ondas de calor, tempestades e enchentes, podem causar interrupções no fornecimento de energia, afetando o funcionamento dos equipamentos de refrigeração e comprometendo a integridade das vacinas, sendo esta uma das principais causas de perdas de imunobiológicos no Brasil."
+            ],
+            "lista": {
+              "itens": []
+            },
+            "alt": []
+          }
         }
       ],
-      "secoes": [
-        {
-          "id": "cap-11-1",
-          "slug": "rede-de-frio-e-clima",
-          "titulo": "Rede de Frio e Clima",
-          "icone": "fas fa-snowflake",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A Rede de Frio de Imunobiológicos é um sistema constituído por uma estrutura física e técnico-administrativa, orientado pelas diretrizes do Programa Nacional de Imunizações (PNI), por meio de processos normativos, de planejamento, avaliação, financiamento, provimento e distribuição de imunobiológicos, bem como, pelo controle de qualidade. A manutenção das condições adequadas de conservação, assegura a qualidade, segurança e eficácia das vacinas utilizadas nas ações de imunização contribuindo para a concretização dos objetivos do PNI colaborando, direta ou indiretamente, para o sucesso da Vigilância em Saúde no âmbito do SUS. As vacinas são produtos biológicos sensíveis, e sua degradação ocorre quando expostas a variações de temperatura fora da faixa recomendada, e por um período de tempo acima do preconizado, resultando na perda de eficácia e, consequentemente, na inativação das substâncias ativas. A maioria das vacinas deve ser mantida entre +2°C e +8°C desde a sua produção até a administração. Manter essa temperatura constante é crucial para garantir a potência e a segurança do imunobiológico. Contudo, a variação da temperatura e ocorrência dos eventos extremos devido a condições climáticas podem afetar essa estabilidade de diversas maneiras.",
-                "<b>Exposição ao Calor Excessivo:</b>",
-                "A elevação da temperatura aumenta a pressão sobre a Cadeia de Frio, exigindo maiores investimentos em equipamentos, monitoramento e estratégias para manter as condições ideais de armazenamento. Imunobiológicos são sensíveis ao calor e podem perder sua potência se a temperatura ideal for ultrapassada, mesmo que temporariamente e de forma recorrente.",
-                "<b>Exposição ao Frio Excessivo:</b>",
-                "Estudos de estabilidade dos imunobiológicos evidenciam que a exposição a temperaturas abaixo de +2°C e consequente congelamento, pode comprometer a eficácia de algumas vacinas.",
-                "<b>Interrupção da Cadeia de Frio:</b>",
-                "Eventos climáticos extremos, como ondas de calor, tempestades e enchentes, podem causar interrupções no fornecimento de energia, afetando o funcionamento dos equipamentos de refrigeração e comprometendo a integridade das vacinas, sendo esta uma das principais causas de perdas de imunobiológicos no Brasil."
-              ]
-            }
-          ],
-          "pontos": []
-        }
-      ]
+      "secoes": []
     },
     {
       "id": "cap-12",
       "slug": "o-que-comunicar-a-comunidade",
       "titulo": "O que comunicar à comunidade",
-      "icone": "fa-bullhorn",
+      "icone": "fas fa-bullhorn",
       "conteudo": [
         {
           "tipo": "texto",
@@ -1954,45 +1950,35 @@
             "Ações individuais e coletivas de mitigação.",
             "Participação social e empoderamento comunitário."
           ]
-        }
-      ],
-      "secoes": [
+        },
         {
-          "id": "cap-12-1",
-          "slug": "orientacoes-gerais-para-a-populacao",
-          "titulo": "Orientações Gerais para a População",
-          "icone": "fas fa-list-alt",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Aqui elencou-se orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos desses mudanças sobre a saúde."
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Orientações para a população de como enfrentar os impactos das mudanças climáticas na saúde",
+            "texto": [
+              "Aqui elencou-se orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos desses mudanças sobre a saúde:"
+            ],
+            "lista": {
+              "itens": [
+                "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
+                "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
+                "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária).",
+                "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
+                "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
+                "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis, recicláveis ou compostáveis;",
+                "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
+                "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
+                "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
+                "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
+                "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
+                "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
               ]
             },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "ORIENTAÇÕES PARA A POPULAÇÃO DE COMO ENFRENTAR OS IMPACTOS DAS MUDANÇAS CLIMÁTICAS NA SAÚDE",
-                "itens": [
-                  "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
-                  "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
-                  "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária).",
-                  "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
-                  "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
-                  "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis, recicláveis ou compostáveis;",
-                  "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
-                  "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
-                  "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
-                  "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
-                  "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
-                  "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos;"
-                ]
-              }
-            }
-          ],
-          "pontos": []
+            "alt": []
+          }
         }
-      ]
+      ],
+      "secoes": []
     }
   ]
 }
