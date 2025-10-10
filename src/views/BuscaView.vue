@@ -33,7 +33,7 @@
                     </span>
                   </div>
                   <div class="d-flex flex-column flex-sm-row align-items-end justify-content-between mb-2">
-                    <p class="card-text text-muted mb-2 px-0 col-12 col-sm-10 col-md-10">{{ result.content }}</p>
+                    <p class="card-text text-muted mb-2 px-0 col-12 col-sm-10 col-md-10" v-html="result.content"></p>
                     <router-link :to="result.link" class="btn btn-sm btn-primary rounder-lg py-2 px-1 mt-3 mt-md-0 col-12 col-sm-3 col-md-2 text-center">
                       Mais Detalhes
                     </router-link>

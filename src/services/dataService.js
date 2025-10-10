@@ -2,9 +2,9 @@ import { ref } from 'vue'
 import cacheService from './cacheService.js'
 
 // Global state
-const guiaData = ref(null)
-const loading = ref(false)
-const error = ref(null)
+export const guiaData = ref(null)
+export const loading = ref(false)
+export const error = ref(null)
 
 // Load data from the new JSON file with cache
 export const loadGuiaData = async () => {
@@ -335,18 +335,3 @@ export const searchContent = (searchTerm) => {
   // Ordenar por relevância (score mais alto primeiro)
   return results.sort((a, b) => b.score - a.score);
 };
-
-// Export all public functions
-export default {
-  loadGuiaData,
-  getCapaData,
-  getCapitulos,
-  getCapituloBySlug,
-  getSecaoBySlugs,
-  getPontoBySlugs,
-  getNavigationStructure,
-  generateBreadcrumbs,
-  searchContent,
-  loading,
-  error
-}

@@ -60,6 +60,18 @@
 - Melhor performance de renderização
 - Manutenção facilitada
 
+### ✅ **PWA E SERVICE WORKER**
+**Arquivos:** `public/sw.js`, `src/services/pwaService.js`, `public/manifest.json`
+
+**Funcionalidades:**
+- **PWA (Progressive Web App):** Permite que a aplicação seja "instalada" no dispositivo do usuário (Adicionar à Tela de Início), com ícone e janela próprios.
+- **Service Worker:** Atua como um proxy de rede, implementando uma estratégia de cache que permite o funcionamento offline e acelera drasticamente o carregamento em visitas recorrentes.
+
+**Benefícios:**
+- Acesso offline ao conteúdo.
+- Carregamento quase instantâneo após a primeira visita.
+- Experiência de usuário mais próxima a de um aplicativo nativo.
+
 ## 🔧 **COMO USAR AS NOVAS FUNCIONALIDADES**
 
 ### **Cache Service**
@@ -106,11 +118,13 @@ import ErrorBoundary from './components/ErrorBoundary.vue'
 - ✅ **Cache**: Redução de ~80% em requisições repetidas
 - ✅ **Lazy Loading**: Melhoria no LCP (Largest Contentful Paint)
 - ✅ **CSS Otimizado**: Redução no tempo de parsing
+- ✅ **Service Worker**: Carregamento instantâneo em visitas recorrentes.
 
 ### **Experiência do Usuário**
 - ✅ **Error Boundaries**: Aplicação nunca quebra completamente
 - ✅ **Loading States**: Feedback visual durante carregamentos
 - ✅ **Responsividade**: CSS mais eficiente
+- ✅ **PWA**: Acesso rápido pela tela de início e uso offline.
 
 ### **Manutenibilidade**
 - ✅ **Código Limpo**: CSS otimizado e componentes reutilizáveis
@@ -125,9 +139,7 @@ import ErrorBoundary from './components/ErrorBoundary.vue'
 3. **Compartilhamento** de seções específicas
 
 ### **Média Prioridade**
-1. **Service Worker** para cache offline
-2. **PWA** (Progressive Web App)
-3. **Análises de Performance** detalhadas
+1. **Análises de Performance** detalhadas
 
 ### **Baixa Prioridade**
 1. **Tema Escuro** adicional

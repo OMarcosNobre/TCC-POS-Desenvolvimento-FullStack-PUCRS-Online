@@ -1,54 +1,50 @@
 import { ref } from 'vue'
-import { loadGuiaData } from './dataService.js'
 
 // Global state for site configuration
 const siteConfig = ref(null)
 const brandingConfig = ref(null)
 const seoConfig = ref(null)
+export const isInitialized = ref(false)
 
-// Load configuration from the loaded JSON data
-export const loadSiteConfig = async () => {
+// Initialize configuration from the loaded JSON data
+export const initConfigService = (guiaData) => {
+  if (!guiaData) {
+    console.error('❌ ConfigService: Initialization failed. No data provided.');
+    return;
+  }
+
   try {
-    // Ensure the main data is loaded first
-    const guiaData = await loadGuiaData()
+    console.log('⚙️ ConfigService: Initializing with provided data...');
     
-    console.log('🔍 ConfigService: guiaData loaded', { 
-      hasSite: !!guiaData.site,
-      hasBranding: !!guiaData.branding,
-      hasSeo: !!guiaData.seo,
-      seoData: guiaData.seo
-    })
+    const defaults = getDefaultConfig(); // Get defaults to fill missing values
+
+    siteConfig.value = guiaData.site || defaults.site;
     
-    // Extract configuration from the loaded data
-    siteConfig.value = guiaData.site || {
-      nome: 'Guia de Mudanças Climáticas',
-      descricao: 'Guia interativo sobre clima e saúde',
-      url: 'https://clima.saude.gov.br'
-    }
+    brandingConfig.value = guiaData.branding || defaults.branding;
     
-    brandingConfig.value = guiaData.branding || {
-      logo: '/images/guia-mudanca-clima-logo.svg',
-      favicon: '/images/favicon.png'
-    }
+    // Explicitly map SEO properties due to case-sensitivity in JSON
+    seoConfig.value = {
+      titulo: guiaData.seo?.Titulo || defaults.seo.titulo,
+      descricao: guiaData.seo?.Descricao || defaults.seo.descricao,
+      analyticsId: guiaData.seo?.AnalyticsId || defaults.seo.analyticsId,
+      googleTagManager: guiaData.seo?.GoogleTagManager || defaults.seo.googleTagManager,
+      ogImage: guiaData.seo?.Ogimage || defaults.seo.ogImage,
+      ogtype: guiaData.seo?.Ogtype || defaults.seo.ogtype,
+      twitterCard: guiaData.seo?.Twittercard || defaults.seo.twitterCard,
+      twitterSite: guiaData.seo?.Twittersite || defaults.seo.twitterSite,
+      keywords: guiaData.seo?.Keywords || defaults.seo.keywords,
+    };
+
+    isInitialized.value = true;
+    console.log('✅ ConfigService: Configuration initialized successfully');
     
-    seoConfig.value = guiaData.seo || {
-      titulo: 'Guia de Mudanças Climáticas - MS',
-      descricao: 'Guia oficial do Ministério da Saúde sobre mudanças climáticas',
-      analyticsId: '',
-      googleTagManager: ''
-    }
-    
-    console.log('✅ ConfigService: Configuration loaded successfully')
-    
-    return {
-      site: siteConfig.value,
-      branding: brandingConfig.value,
-      seo: seoConfig.value
-    }
   } catch (error) {
-    console.error('❌ ConfigService: Erro ao carregar configurações do site:', error)
-    // Return default values if loading fails
-    return getDefaultConfig()
+    console.error('❌ ConfigService: Erro ao inicializar configurações:', error)
+    // Set default values if initialization fails
+    const defaults = getDefaultConfig();
+    siteConfig.value = defaults.site;
+    brandingConfig.value = defaults.branding;
+    seoConfig.value = defaults.seo;
   }
 }
 
@@ -68,7 +64,12 @@ const getDefaultConfig = () => {
       titulo: 'Guia de Mudanças Climáticas - MS',
       descricao: 'Guia oficial do Ministério da Saúde sobre mudanças climáticas',
       analyticsId: '',
-      googleTagManager: ''
+      googleTagManager: '',
+      ogImage: '',
+      ogtype: 'website',
+      twitterCard: 'summary_large_image',
+      twitterSite: '@minsaude',
+      keywords: ''
     }
   }
 }
@@ -127,12 +128,13 @@ export const getCanonicalUrl = (path = '') => {
 
 // Export all public functions
 export default {
-  loadSiteConfig,
+  initConfigService,
   getSiteConfig,
   getBrandingConfig,
   getSeoConfig,
   getCompleteConfig,
   getPageTitle,
   getMetaDescription,
-  getCanonicalUrl
+  getCanonicalUrl,
+  isInitialized
 }

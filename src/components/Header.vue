@@ -5,8 +5,8 @@
         <div class="header-top">
             <div class="header-logo">
             <router-link to="/" class="logo-link">
-              <img :src="branding.logo" :alt="`Logo ${site.nome}`" />
-              <span class="br-divider vertical" :aria-label="`Marca do ${site.nome}`"></span>
+              <img :src="branding.Logo" :alt="`Logo ${site.Nome}`" />
+              <span class="br-divider vertical" :aria-label="`Marca do ${site.Nome}`"></span>
             </router-link>
             <div class="header-sign">Ministério da Saúde</div>
           </div>
@@ -145,7 +145,7 @@
 </template>
 
 <script setup>
-import { ref, watch, onMounted } from 'vue';
+import { ref, watch, onMounted, computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { loadGuiaData, generateBreadcrumbs, getCapaData } from '../services/dataService';
 import { getBrandingConfig, getSiteConfig } from '../services/configService';
@@ -163,9 +163,9 @@ const isMobile = ref(window.innerWidth < 768);
 const isSticky = ref(false);
 const isSearching = ref(false);
 
-// Configurações do site
-const site = getSiteConfig();
-const branding = getBrandingConfig();
+// Configurações do site agora são reativas
+const site = computed(() => getSiteConfig());
+const branding = computed(() => getBrandingConfig());
 
 // Função para alternar o tema de alto contraste
 const toggleHighContrast = () => {

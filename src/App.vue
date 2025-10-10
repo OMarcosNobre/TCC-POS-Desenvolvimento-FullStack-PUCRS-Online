@@ -35,7 +35,8 @@ import Footer from './components/Footer.vue'
 import ErrorBoundary from './components/ErrorBoundary.vue'
 import AppLoader from './components/AppLoader.vue'
 import SkipLink from './components/SkipLink.vue'
-import { loadSiteConfig, getPageTitle, getBrandingConfig } from './services/configService'
+import { initConfigService, getPageTitle, getBrandingConfig } from './services/configService'
+import { loadGuiaData } from './services/dataService'
 import analyticsService from './services/analyticsService'
 
 const isSidebarOpen = ref(false);
@@ -51,28 +52,29 @@ const closeSidebar = () => {
 // Load site configuration on app startup
 onMounted(async () => {
   try {
-    await loadSiteConfig()
+    // 1. Carrega os dados principais da aplicação
+    const guiaData = await loadGuiaData();
+
+    // 2. Inicializa o serviço de configuração com os dados carregados
+    initConfigService(guiaData);
     
-    // Set initial page title
-    document.title = getPageTitle()
+    // 3. Procede com as ações que dependem da configuração já inicializada
+    document.title = getPageTitle();
     
-    // Set favicon dynamically
-    const branding = getBrandingConfig()
+    const branding = getBrandingConfig();
     if (branding.favicon) {
-      const link = document.createElement('link')
-      link.rel = 'icon'
-      link.href = branding.favicon
-      link.type = 'image/png'
-      document.head.appendChild(link)
+      const link = document.createElement('link');
+      link.rel = 'icon';
+      link.href = branding.favicon;
+      link.type = 'image/png';
+      document.head.appendChild(link);
     }
     
-    // Initialize analytics (Google Tag Manager / Google Analytics)
-    analyticsService.initialize()
-    
-    // Track initial page view
-    analyticsService.trackPageView()
+    analyticsService.initialize();
+    analyticsService.trackPageView();
+
   } catch (error) {
-    console.error('Erro ao carregar configurações do site:', error)
+    console.error('Erro ao carregar dados iniciais do site:', error);
   }
-})
+});
 </script>

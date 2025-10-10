@@ -952,3 +952,18 @@ a.br-item:not(:disabled):hover {
     justify-content: center;
   }
 }
+
+.quadro-content{
+  background-color: #f0f7ff;
+  border-radius: 8px;
+  border: 1px solid var(--border-dark);
+}
+
+.quadro-header{
+  margin: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;  
+}
+
+.quadro-title{
+  margin: 4px 0px 4px 0px;
+}

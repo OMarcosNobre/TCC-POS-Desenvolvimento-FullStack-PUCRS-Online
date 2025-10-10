@@ -1,4 +1,5 @@
-import { getSeoConfig } from './configService.js'
+import { getSeoConfig, isInitialized } from './configService.js'
+import { watchEffect } from 'vue'
 
 // Analytics service for Google Tag Manager and Google Analytics
 class AnalyticsService {
@@ -10,32 +11,44 @@ class AnalyticsService {
 
   // Initialize analytics with configuration from JSON
   initialize() {
-    if (this.isInitialized) return
+    console.log('⚙️ AnalyticsService: Initializing and waiting for config...');
 
-    const seoConfig = getSeoConfig()
-    this.gtmId = seoConfig.googleTagManager
-    this.gaId = seoConfig.analyticsId
+    watchEffect(() => {
+      if (isInitialized.value && !this.isInitialized) { // Only initialize once config is ready
+        console.log('✅ AnalyticsService: Configuration is ready. Initializing analytics...');
+        
+        const seoConfig = getSeoConfig();
+        this.gtmId = seoConfig.googleTagManager;
+        this.gaId = seoConfig.analyticsId;
 
-    console.log('🔍 Analytics config loaded:', { gtmId: this.gtmId, gaId: this.gaId })
+        console.log('🔍 Analytics config loaded:', { gtmId: this.gtmId, gaId: this.gaId });
 
-    // Initialize Google Tag Manager if configured
-    if (this.gtmId && this.gtmId !== 'GTM-XXXXXX') {
-      console.log('🚀 Initializing GTM...')
-      this.initializeGTM()
-    } else {
-      console.log('❌ GTM not configured or using placeholder')
-    }
+        // Initialize Google Tag Manager if configured
+        if (this.gtmId && this.gtmId !== 'GTM-XXXXXX') {
+          console.log('🚀 Initializing GTM...');
+          this.initializeGTM();
+        } else {
+          console.log('❌ GTM not configured or using placeholder');
+        }
 
-    // Initialize Google Analytics if configured
-    if (this.gaId && this.gaId !== 'GA-123456789' && this.gaId !== 'G-XXXXXXXXXX') {
-      console.log('🚀 Initializing GA...')
-      this.initializeGA()
-    } else {
-      console.log('❌ GA not configured or using placeholder')
-    }
+        // Initialize Google Analytics if configured
+        if (this.gaId && this.gaId !== 'GA-123456789' && this.gaId !== 'G-XXXXXXXXXX') {
+          console.log('🚀 Initializing GA...');
+          this.initializeGA();
+        } else {
+          console.log('❌ GA not configured or using placeholder');
+        }
 
-    this.isInitialized = true
-    console.log('📊 Analytics service initialized:', { gtm: !!this.gtmId, ga: !!this.gaId })
+        this.isInitialized = true;
+        console.log('📊 Analytics service initialized:', { gtm: !!this.gtmId, ga: !!this.gaId });
+
+        // Track initial page view after analytics are initialized
+        this.trackPageView();
+
+      } else if (!isInitialized.value) {
+        console.log('⏳ AnalyticsService: Waiting for configuration...');
+      }
+    });
   }
 
   // Initialize Google Tag Manager
