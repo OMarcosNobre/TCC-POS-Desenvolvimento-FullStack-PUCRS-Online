@@ -22,6 +22,7 @@
       </main>
 
       <Footer />
+      <CookieConsent /> <!-- Adiciona o componente de cookies aqui -->
     </div>
   </ErrorBoundary>
 </template>
@@ -32,6 +33,7 @@ import { RouterView } from 'vue-router'
 import Header from './components/Header.vue'
 import Sidebar from './components/Sidebar.vue'
 import Footer from './components/Footer.vue'
+import CookieConsent from './components/CookieConsent.vue' // Importa o componente de cookies
 import ErrorBoundary from './components/ErrorBoundary.vue'
 import AppLoader from './components/AppLoader.vue'
 import SkipLink from './components/SkipLink.vue'

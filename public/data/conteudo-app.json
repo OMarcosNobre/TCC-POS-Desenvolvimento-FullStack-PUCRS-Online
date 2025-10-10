@@ -2,7 +2,7 @@
   "site": {
     "Nome": "Guia de Mudanças Climáticas e Saúde",
     "Descricao": "Guia para profissionais de saúde sobre impactos das mudanças climáticas na saúde",
-    "Url": "https://clima.saude.gov.br"
+    "Url": "https://guiadoclima.saude.gov.br/"
   },
   "branding": {
     "Logo": "/images/logo-app.svg",
@@ -14,7 +14,7 @@
     "Titulo": "Guia de Mudanças Climáticas e Saúde - Ministério da Saúde",
     "Descricao": "Guia completo sobre os impactos das mudanças climáticas na saúde humana e orientações para profissionais",
     "AnalyticsId": "G-ZJ7087GYBE",
-    "GoogleTagManager": "GTM-M44H8BQS",
+    "GoogleTagManager": "GT-KT9K9BLT",
     "Ogimage": "/images/og-image-app.jpg",
     "Ogtype": "website",
     "Twittercard": "summary_large_image",

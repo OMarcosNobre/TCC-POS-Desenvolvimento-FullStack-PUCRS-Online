@@ -84,7 +84,19 @@ export const getBrandingConfig = () => {
 }
 
 export const getSeoConfig = () => {
-  return seoConfig.value || getDefaultConfig().seo
+  const currentSeo = seoConfig.value || getDefaultConfig().seo;
+  // Retorna uma cópia com as chaves padronizadas para minúsculas
+  return {
+    titulo: currentSeo.titulo,
+    descricao: currentSeo.descricao,
+    analyticsId: currentSeo.analyticsId, // Corrigido para usar a chave minúscula (camelCase)
+    googleTagManager: currentSeo.googleTagManager, // Corrigido para usar a chave minúscula (camelCase)
+    ogImage: currentSeo.ogImage,
+    ogtype: currentSeo.ogtype,
+    twitterCard: currentSeo.twitterCard,
+    twitterSite: currentSeo.twitterSite,
+    keywords: currentSeo.keywords,
+  };
 }
 
 // Get complete configuration

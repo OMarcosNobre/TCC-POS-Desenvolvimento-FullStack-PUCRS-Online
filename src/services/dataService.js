@@ -1,5 +1,6 @@
 import { ref } from 'vue'
 import cacheService from './cacheService.js'
+import { initConfigService } from './configService.js'
 
 // Global state
 export const guiaData = ref(null)
@@ -14,6 +15,7 @@ export const loadGuiaData = async () => {
   const cachedData = cacheService.get(cacheKey)
   if (cachedData) {
     guiaData.value = cachedData
+    initConfigService(cachedData); // Initialize config with cached data
     return guiaData.value
   }
   
@@ -29,6 +31,9 @@ export const loadGuiaData = async () => {
     }
     guiaData.value = await response.json();
     
+    // Initialize config service with the loaded data
+    initConfigService(guiaData.value);
+
     // Salvar no cache
     cacheService.set(cacheKey, guiaData.value)
     
