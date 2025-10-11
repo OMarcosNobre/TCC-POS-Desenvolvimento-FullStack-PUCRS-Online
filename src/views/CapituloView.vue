@@ -46,10 +46,10 @@
         </section>
 
         <!-- Mensagem se não houver seções -->
-        <div v-else class="alert alert-info">
+        <!-- <div v-else class="alert alert-info">
           <i class="fas fa-info-circle me-2"></i>
           Este capítulo não possui seções.
-        </div>
+        </div> -->
       </div>
     </div>
   </div>

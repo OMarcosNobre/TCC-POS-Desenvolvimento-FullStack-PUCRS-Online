@@ -61,6 +61,137 @@
             "<b>Vulnerabilidades intrínsecas</b>, associadas a características biológicas, fisiológicas, etárias ou individuais como crianças, gestantes, idosos e pessoas com doenças crônicas ou deficiência, que aumentam a suscetibilidade aos impactos climáticos.",
             "<b>Vulnerabilidades socialmente produzidas</b>, que caracterizam grupos vulnerabilizados, aqueles submetidos a condições historicamente construídas de desigualdade, exclusão e opressão. Nesse caso, a vulnerabilidade não está no indivíduo, mas em seu contexto social, político e econômico."
           ]
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Populações e indivíduos de maior risco",
+            "icone": "fas fa-users",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Vulneráveis:</b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Crianças e pessoas idosas;",
+                    "Gestantes;",
+                    "Pessoas com doenças crônicas e comorbidades;",
+                    "Pessoas com transtorno mental, principalmente as formas graves;",
+                    "Pessoas com transtorno do desenvolvimento intelectual;",
+                    "Pessoas dependentes de drogas ilícitas ou álcool;",
+                    "Pessoas acamadas ou com mobilidade limitada e em cuidados paliativos;",
+                    "População indígena menor de 5 anos;",
+                    "População indígena isolada e/ou de recente contato."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Vulnerabilizados:</b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Mulheres;",
+                    "População LGBTQIA+;",
+                    "População negra;",
+                    "População indígena;",
+                    "Povos e Comunidades Tradicionais;",
+                    "Pessoas em maior risco de insegurança alimentar e nutricional e hídrica;",
+                    "Pessoas em situação de rua;",
+                    "Populações do campo, floresta e águas;",
+                    "Populações que vivem em localidades de difícil acesso geográfico;",
+                    "Pessoas em situação de vulnerabilidade socioeconômica;",
+                    "Pessoas que vivem em comunidades periféricas e/ou em ilhas urbanas de calor, com menor acesso a áreas verdes;",
+                    "Pessoas que vivem em áreas propensas a alagamentos e deslizamentos;",
+                    "Pessoas que vivem ou trabalham em áreas costeiras sob risco de fenômenos meteorológicos extremos;",
+                    "Pessoas que vivem ou trabalham próximas a locais com índices de qualidade do ar considerados prejudiciais à saúde humana;",
+                    "Trabalhadores expostos à poluição do ar em situações de queimadas (como bombeiros e brigadistas) e ao tráfego intenso (como motoristas);",
+                    "Pessoas sem acesso a ambientes climatizados;",
+                    "Trabalhadores ao ar livre e expostos ao sol;",
+                    "Trabalhadores do campo, das águas e das florestas."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Impacto aos serviços de saúde",
+            "icone": "fas fa-users-medical",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Sobrecarga e demanda assistencial:</b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Aumento da demanda por atendimento, exigindo a readequação de recursos humanos, físicos, estruturais e de insumos;",
+                    "Mudança no perfil epidemiológico de doenças transmissíveis e acidentes por animais peçonhentos, exigindo adaptação dos protocolos assistenciais e intensificação da vigilância epidemiológica;",
+                    "Aumento da pressão sobre os trabalhadores da saúde, que também são afetados pela crise climática e enfrentam jornadas mais intensas, escassez de insumos, estresse físico e emocional, além de riscos relacionados a doenças transmissíveis e falta de infraestrutura adequada."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Barreiras de acesso e logística:</b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Dificuldades logísticas para transporte fluvial e aéreo em áreas indígenas, rurais e ribeirinhas devido à seca, estiagem, inundações ou incêndios florestais;",
+                    "Interrupção de comunicações por falhas no acesso à internet e telefonia durante eventos climáticos extremos;",
+                    "Falta de acesso à água potável nas unidades de saúde durante secas ou inundações;",
+                    "Interrupções no fornecimento de energia elétrica e outros serviços essenciais, comprometendo o funcionamento de equipamentos, conservação de medicamentos e atendimento emergencial."
+                  ]
+                }
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Comprometimento do abastecimento de medicamentos, insumos e equipamentos durante emergências climáticas;",
+                    "Falhas no sistema de ar-condicionado em períodos de calor extremo, prejudicando o conforto térmico e o armazenamento de medicamentos e insumos sensíveis;",
+                    "Alagamentos e danos estruturais em unidades de saúde não adaptadas para resistir a ventos fortes, enchentes ou calor extremo, evidenciando a falta de resiliência urbana."
+                  ]
+                }
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "A intensidade dos danos aos serviços de saúde é agravada por desigualdades socioeconômicas, condições demográficas e fatores geográficos específicos de cada território;",
+                    "Impactos climáticos sobre o território — como destruição de moradias, deslocamento populacional ou insegurança alimentar — afetam diretamente a capacidade de resposta e a pressão sobre os serviços de saúde locais."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
         }
       ],
       "secoes": [
@@ -74,17 +205,7 @@
               "tipo": "lista",
               "dados": {
                 "titulo": "Vulneráveis",
-                "itens": [
-                  "Crianças e pessoas idosas;",
-                  "Gestantes;",
-                  "Pessoas com doenças crônicas e comorbidades;",
-                  "Pessoas com transtorno mental, principalmente as formas graves;",
-                  "Pessoas com transtorno do desenvolvimento intelectual;",
-                  "Pessoas dependentes de drogas ilícitas ou álcool;",
-                  "Pessoas acamadas ou com mobilidade limitada e em cuidados paliativos;",
-                  "População indígena menor de 5 anos;",
-                  "População indígena isolada e/ou de recente contato."
-                ]
+                "itens": []
               }
             },
             {
@@ -606,20 +727,30 @@
               "tipo": "quadro",
               "dados": {
                 "titulo": "Quadro 1 - Doenças relacionadas ao calor",
-                "texto": [
-                  "O calor pode causar diversas condições de saúde, desde sintomas leves até emergências médicas graves.",
-                  "É importante reconhecer os sinais precoces e tomar medidas preventivas adequadas."
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "O calor pode causar diversas condições de saúde, desde sintomas leves até emergências médicas graves.",
+                      "É importante reconhecer os sinais precoces e tomar medidas preventivas adequadas."
+                    ]
+                  },
+                  {
+                    "tipo": "lista",
+                    "dados": {
+                      "titulo": "",
+                      "itens": [
+                        "Edema por calor: inchaço nas extremidades devido à vasodilatação",
+                        "Cãibras musculares: espasmos dolorosos por desidratação e perda de eletrólitos",
+                        "Rash por calor: erupção cutânea por obstrução dos dutos sudoríparos",
+                        "Síncope por calor: desmaio devido à vasodilatação periférica",
+                        "Exaustão pelo calor: fadiga, náusea, taquicardia, temperatura até 40°C",
+                        "Insolação: emergência médica com temperatura acima de 40°C e alteração mental"
+                      ]
+                    }
+                  }
                 ],
-                "lista": {
-                  "itens": [
-                    "Edema por calor: inchaço nas extremidades devido à vasodilatação",
-                    "Cãibras musculares: espasmos dolorosos por desidratação e perda de eletrólitos",
-                    "Rash por calor: erupção cutânea por obstrução dos dutos sudoríparos",
-                    "Síncope por calor: desmaio devido à vasodilatação periférica",
-                    "Exaustão pelo calor: fadiga, náusea, taquicardia, temperatura até 40°C",
-                    "Insolação: emergência médica com temperatura acima de 40°C e alteração mental"
-                  ]
-                },
                 "alt": [
                   "Fonte: Ministério da Saúde",
                   "Referência: Guia de Práticas Clínicas - 2024",
@@ -1751,124 +1882,188 @@
       "icone": "fas fa-apple-alt",
       "conteudo": [
         {
-          "tipo": "texto",
-          "dados": [
-            "Impactos das mudanças climáticas na segurança alimentar.",
-            "Conceitos fundamentais e indicadores.",
-            "Estratégias para garantia do direito humano à alimentação."
-          ]
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Segurança Alimentar e Nutricional (SAN)",
+            "icone": "fas fa-balance-scale",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Existe quando todas as pessoas em qualquer momento tem acesso físico e econômico a alimentos em quantidade suficiente, seguros e nutritivos capazes de atingir as necessidades nutricionais e estão de acordo com as preferências alimentares para uma vida saudável.",
+                  "<b>Como avaliar?</b>",
+                  "Através de escalas validadas como a EBIA (Escala Brasileira de Insegurança Alimentar). Para povos indígenas e comunidades tradicionais, deve-se medir através de metodologias construídas localmente com a comunidade. A ideia de SAN difere em cada contexto."
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Fome",
+            "icone": "fas fa-bread-slice",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "A fome é uma sensação física desconfortável ou dolorosa causada pelo consumo insuficiente de energia dietética. Ela se torna crônica quando a pessoa não consome uma quantidade suficiente de calorias regularmente para levar uma vida normal, ativa e saudável (FAO, IFAD, UNICEF, WFP and WHO, 2024).",
+                  "<b>Como avaliar?</b>",
+                  "Por décadas, a FAO tem usado o indicador Prevalência de Subnutrição para estimar a extensão da fome no mundo, portanto, \"fome\" também pode ser chamada de subnutrição."
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Segurança dos alimentos",
+            "icone": "fas fa-shield-alt",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Inclui atividades, processos e políticas que compreendem cadeia de suprimento de alimentos com o objetivo de garantir comida segura para o consumo nos aspectos microbiológicos, físicos e químicos.",
+                  "<b>Como avaliar?</b>",
+                  "Observar boas práticas de manipulação de alimentos (higiene, sanitização, preparação, conservação), uso da água, de forma culturalmente apropriada."
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Direito Humano à Alimentação Adequada (DHAA)",
+            "icone": "fas fa-utensils",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Direito humano indivisível, universal e não discriminatório que assegura a qualquer ser humano uma alimentação saudável e condizente com seus hábitos culturais. É dever do Estado estabelecer políticas que melhorem o acesso à alimentação.",
+                  "<b>Como avaliar?</b>",
+                  "Existem diversas políticas e programas que podem ser articulados para satisfazer o DHAA, como a Programa Nacional de Alimentação Escolar (PNAE), Programa de Fortalecimento Emergencial do Atendimento do Cadastro Único no Sistema Único da Assistência Social (PROCAD-SUAS), entre outros."
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Desnutrição",
+            "icone": "fas fa-weight",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Expressão biológica da carência prolongada da ingestão de nutrientes essenciais à manutenção, ao crescimento e ao desenvolvimento do organismo humano. Refere-se normalmente ao tipo de desnutrição energético-proteica.",
+                  "<b>Como avaliar?</b>",
+                  "Através de indicadores antropométricos adequados para cada contexto; marcadores bioquímicos de deficiências nutricionais; e marcadores de consumo alimentar."
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Ciguaterra",
+            "icone": "fas fa-procedures",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Ciguaterra: intoxicação alimentar relacionadas às mudanças climáticas</b>",
+                  "O aquecimento dos oceanos, uma consequência das mudanças climáticas, está associado a um aumento na incidência de envenenamento por ciguatera. A ciguatera é uma intoxicação alimentar causada pela ingestão de peixes de recife contaminados com ciguatoxinas (CTXs), que são neurotoxinas produzidas por dinoflagelados bentônicos dos gêneros Gambierdiscus e Fukuyoa (Gingold; Strickland; Hess, 2014; Zheng et al., 2020). Essas toxinas são lipossolúveis e se acumulam na cadeia alimentar marinha, afetando principalmente peixes carnívoros como pargos, garoupas e barracudas (Chinain et al., 2021). Clinicamente, a ciguatera se manifesta por uma ampla gama de sintomas, incluindo distúrbios gastrointestinais (diarreia, dor abdominal, náuseas), neurológicos (parestesias, disgeusia, alterações na percepção de temperatura) e cardiovasculares (bradicardia, hipotensão) (Résière et al., 2022). Os sintomas neurológicos são particularmente notáveis e podem persistir ou reaparecer após a fase aguda da intoxicação (L’Herondelle et al., 2020). Embora a ciguatera seja mais comumente associada a regiões do Pacífico e do Caribe, a presença desses organismos no Brasil indica que eventos de ciguatera podem ocorrer, embora possam ser subnotificados devido à falta de reconhecimento e monitoramento sistemático (Chinain et al., 2021)."
+                ]
+              }
+            ],
+            "alt": [
+              "Fonte: Elaboração Própria."
+            ]
+          }
         }
       ],
-      "secoes": [
-        {
-          "id": "cap-9-1",
-          "slug": "seguranca-alimentar-e-nutricional-san",
-          "titulo": "Segurança Alimentar e Nutricional (SAN)",
-          "icone": "fas fa-balance-scale",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Existe quando todas as pessoas em qualquer momento tem acesso físico e econômico a alimentos em quantidade suficiente, seguros e nutritivos capazes de atingir as necessidades nutricionais e estão de acordo com as preferências alimentares para uma vida saudável.",
-                "<b>Como avaliar?</b>",
-                "Através de escalas validadas como a EBIA (Escala Brasileira de Insegurança Alimentar). Para povos indígenas e comunidades tradicionais, deve-se medir através de metodologias construídas localmente com a comunidade. A ideia de SAN difere em cada contexto."
-              ]
-            }
-          ],
-          "pontos": []
-        },
-        {
-          "id": "cap-9-2",
-          "slug": "fome",
-          "titulo": "Fome",
-          "icone": "fas fa-bread-slice",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A fome é uma sensação física desconfortável ou dolorosa causada pelo consumo insuficiente de energia dietética. Ela se torna crônica quando a pessoa não consome uma quantidade suficiente de calorias regularmente para levar uma vida normal, ativa e saudável (FAO, IFAD, UNICEF, WFP and WHO, 2024).",
-                "<b>Como avaliar?</b>",
-                "Por décadas, a FAO tem usado o indicador Prevalência de Subnutrição para estimar a extensão da fome no mundo, portanto, \"fome\" também pode ser chamada de subnutrição."
-              ]
-            }
-          ],
-          "pontos": []
-        },
-        {
-          "id": "cap-9-3",
-          "slug": "seguranca-dos-alimentos",
-          "titulo": "Segurança dos alimentos",
-          "icone": "fas fa-shield-alt",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Inclui atividades, processos e políticas que compreendem cadeia de suprimento de alimentos com o objetivo de garantir comida segura para o consumo nos aspectos microbiológicos, físicos e químicos.",
-                "<b>Como avaliar?</b>",
-                "Observar boas práticas de manipulação de alimentos (higiene, sanitização, preparação, conservação), uso da água, de forma culturalmente apropriada."
-              ]
-            }
-          ],
-          "pontos": []
-        },
-        {
-          "id": "cap-9-4",
-          "slug": "direito-humano-a-alimentacao-adequada-dhaa",
-          "titulo": "Direito Humano à Alimentação Adequada (DHAA)",
-          "icone": "fas fa-scale-balanced",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Direito humano indivisível, universal e não discriminatório que assegura a qualquer ser humano uma alimentação saudável e condizente com seus hábitos culturais. É dever do Estado estabelecer políticas que melhorem o acesso à alimentação.",
-                "<b>Como avaliar?</b>",
-                "Existem diversas políticas e programas que podem ser articulados para satisfazer o DHAA, como a Programa Nacional de Alimentação Escolar (PNAE), Programa de Fortalecimento Emergencial do Atendimento do Cadastro Único no Sistema Único da Assistência Social (PROCAD-SUAS), entre outros."
-              ]
-            }
-          ],
-          "pontos": []
-        },
-        {
-          "id": "cap-9-5",
-          "slug": "desnutricao",
-          "titulo": "Desnutrição",
-          "icone": "fas fa-weight",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Expressão biológica da carência prolongada da ingestão de nutrientes essenciais à manutenção, ao crescimento e ao desenvolvimento do organismo humano. Refere-se normalmente ao tipo de desnutrição energético-proteica.",
-                "<b>Como avaliar?</b>",
-                "Através de indicadores antropométricos adequados para cada contexto; marcadores bioquímicos de deficiências nutricionais; e marcadores de consumo alimentar."
-              ]
-            }
-          ],
-          "pontos": []
-        }
-      ]
+      "secoes": []
     },
     {
       "id": "cap-10",
       "slug": "acidentes-e-violencias",
       "titulo": "Acidentes e violências",
-      "icone": "fa-exclamation-triangle",
+      "icone": "fas fa-exclamation-triangle",
       "conteudo": [
         {
           "tipo": "texto",
           "dados": [
-            "Relação entre mudanças climáticas e aumento de acidentes.",
-            "Impactos nas dinâmicas sociais e violências.",
-            "Proteção de grupos vulneráveis."
+            "Os efeitos das mudanças climáticas podem ocasionar traumas e lesões, aumentando a morbimortalidade por agravos . Além disso, as mudanças climáticas têm o potencial de desarticular a organização social de comunidades e aprofundar iniquidades e vulnerabilidades sociais, econômicas e políticas, que contribuem para aumentar a ocorrência de violências e acidentes."
           ]
         },
         {
           "tipo": "quadro",
           "dados": {
+            "titulo": "Populações em risco:",
+            "icone": "fas fa-users",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "O aumento das temperaturas contribui para a ocorrência de afogamentos, uma vez que, em dias mais quentes, as pessoas tendem a buscar ambientes aquáticos — como rios, lagos, mar e piscinas — para amenizar o calor. As condições climáticas adversas também representam riscos para o trânsito, o transporte e a mobilidade, comprometendo a segurança de todos. No caso das vias públicas, deslizamentos de terra, danos ao pavimento e trechos alagados são comuns durante condições meteorológicas adversas. Após o recuo das águas, podem ser expostas camadas de rochas e o pavimento pode estar parcial ou totalmente danificado, dificultando ou até impedindo a circulação de veículos e pedestre. Fatores associados ao ambiente físico como piso escorregadio, tapetes soltos, objetos em áreas de circulação, ausência de barras de apoio e corrimãos, móveis instáveis e iluminação inadequada podem aumentar o risco de quedas."
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "<b>Crianças e Adolescentes:</b>",
+                    "Crianças e adolescentes são especialmente vulneráveis aos impactos das mudanças climáticas devido ao seu estágio de desenvolvimento, que os tornam mais suscetíveis a estressores ambientais e sociais. Dependem diretamente de adultos para proteção, alimentação, moradia, educação e acesso a serviços."
+                  ]
+                }
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "<b>Meninas e Mulheres:</b>",
+                    "Meninas e mulheres também estão mais vulneráveis aos impactos das mudanças climáticas, uma vez que esses eventos tendem a reforçar desigualdades e interferir nas dinâmicas de poder, normas de gênero e padrões discriminatórios, contribuindo para o aumento da violência contra mulheres e meninas. Além disso, por assumirem majoritariamente responsabilidades de cuidado no ambiente doméstico, as mulheres enfrentam sobrecarga física e emocional, agravando sua vulnerabilidade social."
+                  ]
+                }
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "<b>Pessoas idosas:</b>",
+                    "Após eventos climáticos extremos, há um aumento significativo de vulnerabilidades que expõem as pessoas idosas a diversas formas de violência, especialmente a negligência, maior risco de abandono, exploração financeira e econômica, além da perda de acesso a redes de apoio fundamentais. Além disso, em pessoas idosas, fatores como mobilidade reduzida, doenças crônicas, deficiências, entre outros, aumentam a vulnerabilidade às consequências de acidentes, resultando em períodos mais prolongados de internação e reabilitação, além de um maior risco de dependência futura e mortalidade."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
             "titulo": "Acidentes",
-            "texto": [],
-            "lista": {
-              "itens": []
-            },
+            "icone": "fas fa-car-crash",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "O aumento das temperaturas contribui para a ocorrência de afogamentos, uma vez que, em dias mais quentes, as pessoas tendem a buscar ambientes aquáticos — como rios, lagos, mar e piscinas — para amenizar o calor. As condições climáticas adversas também representam riscos para o trânsito, o transporte e a mobilidade, comprometendo a segurança de todos. No caso das vias públicas, deslizamentos de terra, danos ao pavimento e trechos alagados são comuns durante condições meteorológicas adversas. Após o recuo das águas, podem ser expostas camadas de rochas e o pavimento pode estar parcial ou totalmente danificado, dificultando ou até impedindo a circulação de veículos e pedestre. Fatores associados ao ambiente físico como piso escorregadio, tapetes soltos, objetos em áreas de circulação, ausência de barras de apoio e corrimãos, móveis instáveis e iluminação inadequada podem aumentar o risco de quedas."
+                ]
+              }
+            ],
             "alt": []
           }
         },
@@ -1876,30 +2071,20 @@
           "tipo": "quadro",
           "dados": {
             "titulo": "Violências",
-            "texto": [
-              "As mudanças climáticas podem agravar os fatores que contribuem para as situações de violência. Evidências indicam que os efeitos das alterações climáticas, como as desigualdades socioeconômicas, o aumento de deslocamentos forçados, a interrupção de serviços essenciais e os impactos na saúde mental das populações, podem agravar vulnerabilidades já existentes, contribuindo para o aumento das diferentes formas de violência. A insegurança econômica pode favorecer o aliciamento de pessoas, principalmente mulheres e crianças, para o tráfico de seres humanos e exploração sexual. Esses impactos são ainda maiores em grupos populacionais em situação de maior vulnerabilidade, como pessoas negras, indígenas, LGBTQIA+ e pessoas com deficiências. Os serviços de saúde públicos e privados devem notificar todo caso suspeito e confirmado de violência contra crianças, adolescentes, mulheres, pessoas idosas, pessoas com deficiência, indígenas e população LGBTQIA+, bem como homens vítimas de violência doméstica/intrafamiliar, sexual ou autoprovocada, e casos de tráfico de pessoas, trabalho escravo, trabalho infantil, tortura e intervenção legal.",
-              "<b>Populações em risco:</b>"
+            "icone": "fas fa-sad-tear",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "As mudanças climáticas podem agravar os fatores que contribuem para as situações de violência. Evidências indicam que os efeitos das alterações climáticas, como as desigualdades socioeconômicas, o aumento de deslocamentos forçados, a interrupção de serviços essenciais e os impactos na saúde mental das populações, podem agravar vulnerabilidades já existentes, contribuindo para o aumento das diferentes formas de violência. A insegurança econômica pode favorecer o aliciamento de pessoas, principalmente mulheres e crianças, para o tráfico de seres humanos e exploração sexual. Esses impactos são ainda maiores em grupos populacionais em situação de maior vulnerabilidade, como pessoas negras, indígenas, LGBTQIA+ e pessoas com deficiências.  Os serviços de saúde públicos e privados devem notificar todo caso suspeito e confirmado de violência contra crianças, adolescentes, mulheres, pessoas idosas, pessoas com deficiência, indígenas e população LGBTQIA+, bem como homens vítimas de violência doméstica/intrafamiliar, sexual ou autoprovocada, e casos de tráfico de pessoas, trabalho escravo, trabalho infantil, tortura e intervenção legal."
+                ]
+              }
             ],
-            "lista": {
-              "itens": [
-                "<b>Pessoas idosas:</b>",
-                "Após eventos climáticos extremos, há um aumento significativo de vulnerabilidades que expõem as pessoas idosas a diversas formas de violência, especialmente a negligência, maior risco de abandono, exploração financeira e econômica, além da perda de acesso a redes de apoio fundamentais. Além disso, em pessoas idosas, fatores como mobilidade reduzida, doenças crônicas, deficiências, entre outros, aumentam a vulnerabilidade às consequências de acidentes, resultando em períodos mais prolongados de internação e reabilitação, além de um maior risco de dependência futura e mortalidade."
-              ]
-            },
             "alt": []
           }
         }
       ],
-      "secoes": [
-        {
-          "id": "cap-10-2",
-          "slug": "violencias",
-          "titulo": "Violências",
-          "icone": "fas fa-angry",
-          "conteudo": [],
-          "pontos": []
-        }
-      ]
+      "secoes": []
     },
     {
       "id": "cap-11",
@@ -1910,27 +2095,54 @@
         {
           "tipo": "texto",
           "dados": [
-            "Desafios para a rede de frio em cenários de mudanças climáticas.",
-            "Proteção da eficácia das vacinas.",
-            "Adaptação dos serviços de imunização."
+            "A Rede de Frio de Imunobiológicos é um sistema constituído por uma estrutura física e técnico-administrativa, orientado pelas diretrizes do Programa Nacional de Imunizações (PNI), por meio de processos normativos, de planejamento, avaliação, financiamento, provimento e distribuição de imunobiológicos, bem como, pelo controle de qualidade. A manutenção das condições adequadas de conservação, assegura a qualidade, segurança e eficácia das vacinas utilizadas nas ações de imunização contribuindo para a concretização dos objetivos do PNI colaborando, direta ou indiretamente, para o sucesso da Vigilância em Saúde no âmbito do SUS. As vacinas são produtos biológicos sensíveis, e sua degradação ocorre quando expostas a variações de temperatura fora da faixa recomendada, e por um período de tempo acima do preconizado, resultando na perda de eficácia e, consequentemente, na inativação das substâncias ativas. A maioria das vacinas deve ser mantida entre +2°C e +8°C desde a sua produção até a administração. Manter essa temperatura constante é crucial para garantir a potência e a segurança do imunobiológico. Contudo, a variação da temperatura e ocorrência dos eventos extremos devido a condições climáticas podem afetar essa estabilidade de diversas maneiras"
           ]
         },
         {
           "tipo": "quadro",
           "dados": {
-            "titulo": "Rede de Frio e Clima",
-            "texto": [
-              "A Rede de Frio de Imunobiológicos é um sistema constituído por uma estrutura física e técnico-administrativa, orientado pelas diretrizes do Programa Nacional de Imunizações (PNI), por meio de processos normativos, de planejamento, avaliação, financiamento, provimento e distribuição de imunobiológicos, bem como, pelo controle de qualidade. A manutenção das condições adequadas de conservação, assegura a qualidade, segurança e eficácia das vacinas utilizadas nas ações de imunização contribuindo para a concretização dos objetivos do PNI colaborando, direta ou indiretamente, para o sucesso da Vigilância em Saúde no âmbito do SUS. As vacinas são produtos biológicos sensíveis, e sua degradação ocorre quando expostas a variações de temperatura fora da faixa recomendada, e por um período de tempo acima do preconizado, resultando na perda de eficácia e, consequentemente, na inativação das substâncias ativas. A maioria das vacinas deve ser mantida entre +2°C e +8°C desde a sua produção até a administração. Manter essa temperatura constante é crucial para garantir a potência e a segurança do imunobiológico. Contudo, a variação da temperatura e ocorrência dos eventos extremos devido a condições climáticas podem afetar essa estabilidade de diversas maneiras.",
-              "<b>Exposição ao Calor Excessivo:</b>",
-              "A elevação da temperatura aumenta a pressão sobre a Cadeia de Frio, exigindo maiores investimentos em equipamentos, monitoramento e estratégias para manter as condições ideais de armazenamento. Imunobiológicos são sensíveis ao calor e podem perder sua potência se a temperatura ideal for ultrapassada, mesmo que temporariamente e de forma recorrente.",
-              "<b>Exposição ao Frio Excessivo:</b>",
-              "Estudos de estabilidade dos imunobiológicos evidenciam que a exposição a temperaturas abaixo de +2°C e consequente congelamento, pode comprometer a eficácia de algumas vacinas.",
-              "<b>Interrupção da Cadeia de Frio:</b>",
-              "Eventos climáticos extremos, como ondas de calor, tempestades e enchentes, podem causar interrupções no fornecimento de energia, afetando o funcionamento dos equipamentos de refrigeração e comprometendo a integridade das vacinas, sendo esta uma das principais causas de perdas de imunobiológicos no Brasil."
+            "titulo": "Exposição ao calor excessivo:",
+            "icone": "fas fa-thermometer-full",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "A elevação da temperatura aumenta a pressão sobre a Cadeia de Frio, exigindo maiores investimentos em equipamentos, monitoramento e estratégias para manter as condições ideais de armazenamento. Imunobiológicos são sensíveis ao calor e podem perder sua potência se a temperatura ideal for ultrapassada, mesmo que temporariamente e de forma recorrente."
+                ]
+              }
             ],
-            "lista": {
-              "itens": []
-            },
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Exposição ao frio excessivo:",
+            "icone": "fas fa-igloo",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Estudos de estabilidade dos imunobiológicos evidenciam que a exposição a temperaturas abaixo de +2°C e consequente congelamento, pode comprometer a eficácia de algumas vacinas."
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Interrupção da Cadeia de Frio:",
+            "icone": "fas fa-truck",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Eventos climáticos extremos, como ondas de calor, tempestades e enchentes, podem causar interrupções no fornecimento de energia, afetando o funcionamento dos equipamentos de refrigeração e comprometendo a integridade das vacinas, sendo esta uma das principais causas de perdas de imunobiológicos no Brasil."
+                ]
+              }
+            ],
             "alt": []
           }
         }
@@ -1941,44 +2153,345 @@
       "id": "cap-12",
       "slug": "o-que-comunicar-a-comunidade",
       "titulo": "O que comunicar à comunidade",
-      "icone": "fas fa-bullhorn",
+      "icone": "fas fa-users",
       "conteudo": [
         {
           "tipo": "texto",
           "dados": [
-            "Orientações práticas para a população sobre adaptação às mudanças climáticas.",
-            "Ações individuais e coletivas de mitigação.",
-            "Participação social e empoderamento comunitário."
+            "Aqui elencou-se orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos dessas mudanças sobre a saúde."
           ]
         },
         {
           "tipo": "quadro",
           "dados": {
-            "titulo": "Orientações para a população de como enfrentar os impactos das mudanças climáticas na saúde",
-            "texto": [
-              "Aqui elencou-se orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos desses mudanças sobre a saúde:"
+            "titulo": "Alimentação saudável e sustentável",
+            "icone": "fas fa-utensils",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Aqui elencou-se orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos desses mudanças sobre a saúde:"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Orientar e estimular uma alimentação saudável, de menor impacto ambiental e com baixa pegada de carbono, priorizando o consumo de alimentos oriundos da agricultura familiar e de sistemas agroecológicos e de hortas comunitárias, que respeitam os ciclos naturais dos ecossistemas, evitam agrotóxicos e valorizam a biodiversidade e a saúde do solo;",
+                    "Orientar a redução do consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e incentivar o consumo de alimentos frescos e minimamente processados (verduras, legumes e frutas)."
+                  ]
+                }
+              }
             ],
-            "lista": {
-              "itens": [
-                "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
-                "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
-                "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária).",
-                "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
-                "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
-                "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis, recicláveis ou compostáveis;",
-                "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
-                "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
-                "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
-                "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
-                "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
-                "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
-              ]
-            },
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Mobilidade sustentável",
+            "icone": "fas fa-bus-alt",
+            "conteudo": [
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Promover o uso de transporte ativo (bicicletas, caminhada) e transporte público, considerando as condições do território e a segurança;",
+                    "Incentivar, sempre que possível, o uso compartilhado de veículos em grupos de confiança e a aquisição, quando possível, de meios de transporte com baixa emissão de carbono e poluentes."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Gestão sustentável de resíduos",
+            "icone": "fas fa-recycle",
+            "conteudo": [
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Estimular a coleta seletiva e a destinação adequada de resíduos secos e orgânicos;",
+                    "Buscar apoio da gestão municipal para viabilizar a coleta seletiva onde ela ainda não existe;",
+                    "Incentivar a redução da geração de resíduos e o consumo consciente, estimulando a economia circular e adotando atitudes como repensar, recusar, reduzir, reutilizar, reciclar e reparar;",
+                    "Apoiar cooperativas de reciclagem, inclusive para o descarte adequado de resíduos contaminados;",
+                    "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis, recicláveis ou compostáveis;",
+                    "Estimular a compostagem, inclusive em serviços de saúde, como estratégia para reduzir a poluição do ar e do solo, seja por empresas especializadas ou por iniciativas caseiras e comunitárias."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Eficiência energética e uso racional de recursos",
+            "icone": "fas fa-solar-panel",
+            "conteudo": [
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Promover ações de eficiência energética, como desligar luzes e aparelhos fora de uso, optar por lâmpadas LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
+                    "Incentivar a conservação da água, evitando desperdícios, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
+                    "Reduzir o uso de papel, priorizando documentos digitais e fluxos de trabalho eletrônicos."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Cuidado integral em saúde",
+            "icone": "fas fa-user-md",
+            "conteudo": [
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Promover o cuidado integral e racional à saúde, considerando os princípios da prevenção quaternária na solicitação de exames e prescrição de medicamentos e procedimentos;",
+                    "Valorizar a reconexão com a natureza como forma de autocuidado e promoção da saúde, por meio de atividades ao ar livre e cultivo de áreas verdes;",
+                    "Estimular práticas educativas e de comunicação em saúde e clima, com base em informações confiáveis, e compartilhá-las com familiares, amigos e comunidades;",
+                    "Apoiar o uso de produtos livres de substâncias tóxicas à saúde humana, animal e ambiental."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Participação social",
+            "icone": "fas fa-user-friends",
+            "conteudo": [
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Fortalecer tecnologias coletivas, como associações e conselhos locais de saúde para a construção de planos comunitários de adaptação às mudanças climáticas;",
+                    "Desenvolver, de forma coletiva, o planejamento de ações de adaptação e mitigação às mudanças climáticas em nível local, identificando os principais riscos e vulnerabilidades humanas e ambientais, bem como as potencialidades que os territórios possuem ou podem produzir para enfrentar os efeitos das mudanças climáticas;",
+                    "Estimular ações de Vigilância Popular em Saúde nos territórios a partir do monitoramento de indicadores locais de saúde, ambiente e clima;",
+                    "Articular com diversos setores para apoiar projetos voltados às mudanças climáticas e equidade em saúde no território;",
+                    "Estimular o contato com representantes políticos para reivindicar o compromisso com políticas públicas de mitigação, adaptação e resiliência às mudanças climáticas;",
+                    "Reivindicar melhores condições de trabalho, equidade de gênero e justiça socioambiental, com garantia de direitos como saúde, educação e moradia de qualidade;",
+                    "Apoiar empresas comprometidas com a responsabilidade socioambiental, sem estimular o consumo excessivo;",
+                    "Incentivar a cultura da paz, solidariedade e de cuidado mútuo, incorporados a uma relação comunitária forte e resiliente."
+                  ]
+                }
+              }
+            ],
             "alt": []
           }
         }
       ],
-      "secoes": []
+      "secoes": [
+        {
+          "id": "cap-12-1",
+          "slug": "populacao-em-geral",
+          "titulo": "População em geral",
+          "icone": "fas fa-users",
+          "conteudo": [
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Orientações para a população de como enfrentar os impactos das mudanças climáticas na saúde",
+                "icone": "fas fa-comments",
+                "conteudo": [
+                  {
+                    "tipo": "lista",
+                    "dados": {
+                      "titulo": "",
+                      "itens": [
+                        "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
+                        "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
+                        "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária).",
+                        "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
+                        "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
+                        "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis.s, recicláveis ou compostáveis;",
+                        "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
+                        "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
+                        "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
+                        "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
+                        "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - Fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
+                        "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
+                      ]
+                    }
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Calor Intenso",
+                "icone": "fas fa-sun",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:"
+                    ]
+                  },
+                  {
+                    "tipo": "lista",
+                    "dados": {
+                      "titulo": "",
+                      "itens": [
+                        "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
+                        "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
+                        "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
+                        "Evitar roupas sintéticas;",
+                        "Procurar manter a pele sempre hidratada;",
+                        "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
+                        "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
+                        "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde). Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:",
+                        "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
+                        "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
+                        "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
+                        "Evitar roupas sintéticas;",
+                        "Procurar manter a pele sempre hidratada;",
+                        "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
+                        "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
+                        "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde). Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:",
+                        "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
+                        "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
+                        "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
+                        "Evitar roupas sintéticas;",
+                        "Procurar manter a pele sempre hidratada;",
+                        "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
+                        "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
+                        "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde)."
+                      ]
+                    }
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Frio Intenso",
+                "icone": "fas fa-igloo",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Diante de extremos de temperatura como o frio intenso, seguir algumas orientações:"
+                    ]
+                  },
+                  {
+                    "tipo": "lista",
+                    "dados": {
+                      "titulo": "",
+                      "itens": [
+                        "Manter os ambientes internos protegidos do vento e do frio, vedando janelas e frestas se possível, mas garantindo ventilação adequada para evitar o acúmulo de gases ou poluentes;",
+                        "Usar roupas com tecidos quentes, protegendo especialmente as extremidades como mãos, pés e cabeça;",
+                        "Usar cobertores e roupas de cama adequadas durante o sono, especialmente para crianças, pessoas idosas e pessoas acamadas;",
+                        "Manter o ambiente seco em locais com alta umidade, evitando mofo e agravamento das doenças respiratórias;",
+                        "Evitar banhos com água muito fria e não ficar exposto por muito tempo a ambientes externos;",
+                        "Utilizar aquecedores com segurança, mantendo o ambiente ventilado e evitar o uso de carvão para o aquecimento, por aumentar o risco de intoxicação por monóxido de carbono;",
+                        "Manter a ingestão de água e líquidos, mesmo durante os dias frios;",
+                        "Observar sinais de hipotermia, tais como: tremores intensos, extremidades muito frias, confusão mental, lentidão nos movimentos, caso de suspeita, procurar atendimento na unidade de saúde mais próxima da sua casa."
+                      ]
+                    }
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Enchentes e Inundações",
+                "icone": "fas fa-water",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Diante de extremos de precipitação como enchentes e inundações, seguir algumas orientações:"
+                    ]
+                  },
+                  {
+                    "tipo": "lista",
+                    "dados": {
+                      "titulo": "",
+                      "itens": [
+                        "Observar se sua residência ou trabalho se encontra em área de risco, em caso positivo, recomenda-se sair do local preventivamente, mesmo diante de cenários de menor gravidade. Com a previsão de chuvas intensas, a evacuação deve ocorrer com antecedência;",
+                        "Procurar saber os locais onde estão localizados os abrigos e pontos de apoio disponíveis na sua área de residência;",
+                        "Manter os animais de estimação com as vacinas atualizadas e levá-los junto em caso de evacuação;",
+                        "Manter a caixa d’água sempre tampada;",
+                        "Proteger a casa contra a entrada de animais silvestres que podem ir em busca de abrigo durante as enchentes;",
+                        "Deixar separados números de telefones de pessoas próximas, documentos, receitas médicas de medicamentos de uso contínuo e demais itens essenciais de uso individual/família;",
+                        "Armazenar os alimentos duráveis e de fácil armazenamento;",
+                        "Deixar disponível lanternas, rádio a pilha ou bateria e pilhas extras;",
+                        "Ao menor sinal de aumento do nível da água, proteger seus pertences de valor, guardar os produtos de limpeza, medicamentos e alimentos em locais elevados;",
+                        "Desligar o fornecimento de gás, água e a chave geral de energia elétrica antes de deixar o imóvel;",
+                        "Em caso de uso de geradores, gás propanos ou churrasqueiras a carvão, deixá-los a pelo menos 6 metros de distância da residência;",
+                        "Evitar se locomover de carro durante enchentes e inundações, devido aos riscos de acidentes e consequentemente afogamentos;",
+                        "Não entrar e atravessar áreas alagadas, mesmo que seja para socorrer outras pessoas, melhor acionar o resgate profissional, ou jogar um objeto flutuante e aguardar a chegada dos socorristas;",
+                        "Ficar atento às orientações das autoridades locais em relação a liberação das vias para o tráfego seguro de veículos e pedestres;",
+                        "Não consumir e nem utilizar água proveniente de enchentes e inundações para higiene ou alimentação;",
+                        "Evitar o contato direto com a água de enchentes e inundações, utilizar botas, luvas e capas protetoras durante os deslocamentos;",
+                        "Ficar atento aos sinais de qualquer situação suspeita de violência e, caso identifique, informar imediatamente a algum profissional da rede de proteção ou utilizar os canais de denúncia: Disque 100 e/ou ligue 180;",
+                        "Ficar atento aos sinais e sintomas de doenças infecciosas de transmissão hídrica e, se necessário, buscar atendimento em unidades de saúde."
+                      ]
+                    }
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Estiagem e Secas Prolongadas",
+                "icone": "fas fa-sun",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Diante de extremos de precipitação como estiagem e secas prolongadas, seguir algumas orientações:"
+                    ]
+                  },
+                  {
+                    "tipo": "lista",
+                    "dados": {
+                      "titulo": "",
+                      "itens": [
+                        "Evitar o desperdício de água e proteger as fontes de abastecimento;",
+                        "Manter uma reserva de água potável devidamente armazenada;",
+                        "Coletar e armazenar água da chuva para uso não potável, como aguar as plantas e descarga sanitária;",
+                        "Realizar o tratamento de água utilizando o hipoclorito de sódio disponível na unidade de saúde, ou por fervura, para o consumo humano."
+                      ]
+                    }
+                  }
+                ],
+                "alt": []
+              }
+            }
+          ],
+          "pontos": []
+        }
+      ]
     }
   ]
 }
