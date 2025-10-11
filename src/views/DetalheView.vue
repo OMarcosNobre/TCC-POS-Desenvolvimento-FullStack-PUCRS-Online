@@ -7,10 +7,12 @@
 
     <!-- Conteúdo do Detalhe -->
     <div v-if="detalhe" class="detalhe-content">
-      <h1 class="h1 mb-4">{{ detalhe.titulo }}</h1>
-      
       <!-- Renderiza o conteúdo sequencial -->
-      <ContentRenderer :conteudo="detalhe.conteudo" />
+      <ContentRenderer 
+        :conteudo="detalhe.conteudo" 
+        :title="detalhe.titulo"
+        :icon="detalhe.icone"
+      />
       
       <!-- Navegação entre Detalhes -->
       <div v-if="detalhesList.length > 1" class="detalhe-navigation mt-5 pt-4 border-top">
@@ -55,6 +57,7 @@ import { useRoute } from 'vue-router'
 import { loadGuiaData, getPontoBySlugs } from '../services/dataService.js'
 import Breadcrumb from '../components/Breadcrumb.vue'
 import ContentRenderer from '../components/ContentRenderer.vue'
+// import ContentHeader from '../components/ContentHeader.vue' // No longer needed here
 import LoadingSpinner from '../components/LoadingSpinner.vue'
 
 const route = useRoute()

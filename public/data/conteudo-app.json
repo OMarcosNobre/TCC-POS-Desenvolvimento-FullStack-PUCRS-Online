@@ -338,45 +338,13 @@
       "id": "cap-2",
       "slug": "como-podemos-contribuir",
       "titulo": "Como podemos contribuir",
-      "icone": "fa-users-medical",
+      "icone": "fas fa-hands-helping",
       "conteudo": [
         {
           "tipo": "texto",
           "dados": [
             "Capítulo dedicado às ações práticas que profissionais e população podem adotar para enfrentar os impactos das mudanças climáticas na saúde."
           ]
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Atenção à Saúde",
-            "icone": "fas fa-hand-holding-heart",
-            "conteudo": [
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Identificar e prestar atendimento qualificado e em rede aos agravos à saúde atribuíveis às mudanças climáticas;",
-                    "Atentar para os alertas precoces de fenômenos meteorológicos e previsões de surtos de doenças sensíveis ao clima, organizando atendimento para responder em contextos individuais e comunitários;",
-                    "Aprimorar os procedimentos de atenção e monitoramento da saúde durante ondas de calor, considerando o aumento dos riscos associados;",
-                    "Qualificar o atendimento às pessoas expostas aos extremos de temperatura, extremos de precipitação e a poluição do ar.",
-                    "Identificar por meio da análise da situação de saúde as populações expostas ou vulneráveis às mudanças climáticas e reconhecer estratégias de adaptação desenvolvidas pela sociedade civil e pela comunidade;",
-                    "Contribuir na promoção e comunicação em saúde para a população sobre os impactos das mudanças climáticas na saúde, destacando cobenefícios para a saúde associados ao meio ambiente e outros setores;",
-                    "Participar de programas de educação continuada e formação de profissionais promovendo a compreensão da relação entre mudanças climáticas e saúde;",
-                    "Sensibilizar a equipe para a importância de um cuidado integral durante eventos meteorológicos extremos, considerando aspectos individuais, emocionais, sociais, culturais, espirituais e ambientais;",
-                    "Promover ações coletivas de autocuidado e prevenção ao esgotamento dos profissionais da saúde, respeitando os próprios limites e os dos colegas, contribuindo para adaptações necessárias na organização do trabalho devido às mudanças climáticas;",
-                    "Contribuir para a construção de Planos de Adaptação à Mudança do Clima do Setor Saúde desenvolvidos no âmbito dos estados, Distrito Federal e municípios;",
-                    "Dialogar com os diferentes setores do governo e da sociedade civil, reconhecendo a saúde como elemento central afetada e necessária para responder aos impactos climáticos;",
-                    "Refletir e promover novas formas de viver alinhadas ao enfoque ecossistêmico, especialmente os saberes dos povos originários e comunidades tradicionais brasileiras;",
-                    "Estimular o respeito e a reconexão com a natureza como estratégia para promoção de uma saúde integral;",
-                    "Realizar a notificação compulsória, preenchendo a ficha individual e/ou de surto, conforme cada situação, e dar início à investigação epidemiológica dos casos suspeitos ou confirmados de doenças, agravos ou eventos de saúde pública identificados durante o atendimento."
-                  ]
-                }
-              }
-            ],
-            "alt": []
-          }
         }
       ],
       "secoes": [

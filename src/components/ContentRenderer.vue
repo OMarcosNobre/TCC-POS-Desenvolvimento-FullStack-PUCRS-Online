@@ -2,6 +2,9 @@
   <!-- Render with container if not nested -->
   <div v-if="!isNested" class="content-renderer">
     <div class="sus-card-info border-acessivel rounder-md p-4">
+      <!-- Render the main header if title is provided -->
+      <ContentHeader v-if="title" :title="title" :icon="icon" />
+
       <div v-for="(item, index) in conteudo" :key="index" class="content-item">
 
         <!-- Texto -->
@@ -178,6 +181,8 @@
 </template>
 
 <script setup>
+import ContentHeader from './ContentHeader.vue';
+
 defineProps({
   conteudo: {
     type: Array,
@@ -187,6 +192,14 @@ defineProps({
   isNested: {
     type: Boolean,
     default: false
+  },
+  title: {
+    type: String,
+    default: null
+  },
+  icon: {
+    type: String,
+    default: null
   }
 })
 </script>

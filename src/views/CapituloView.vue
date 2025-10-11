@@ -16,16 +16,13 @@
       </div>
 
       <div v-else>
-        <!-- Cabeçalho do capítulo -->
-        <!-- <header class="mb-5">
-          <div class="d-flex align-items-center mb-3">
-            <i :class="[capitulo.icone, 'fa-2x', 'text-primary', 'me-3']"></i>
-            <h1 class="h2 mb-0">{{ capitulo.titulo }}</h1>
-          </div>
-        </header> -->
-
         <!-- Conteúdo sequencial usando o ContentRenderer -->
-        <ContentRenderer v-if="capitulo.conteudo && capitulo.conteudo.length > 0" :conteudo="capitulo.conteudo" />
+        <ContentRenderer 
+          v-if="capitulo.conteudo && capitulo.conteudo.length > 0" 
+          :conteudo="capitulo.conteudo" 
+          :title="capitulo.titulo"
+          :icon="capitulo.icone"
+        />
 
         <!-- Cards de navegação para seções -->
         <section v-if="capitulo.secoes && capitulo.secoes.length > 0" class="mt-0">
@@ -60,6 +57,7 @@ import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import CardNavegacao from '../components/CardNavegacao.vue'
 import ContentRenderer from '../components/ContentRenderer.vue'
+// import ContentHeader from '../components/ContentHeader.vue' // No longer needed here
 import { getCapituloBySlug, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()

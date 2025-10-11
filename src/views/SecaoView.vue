@@ -16,16 +16,13 @@
       </div>
 
       <div v-else>
-        <!-- Cabeçalho da seção -->
-        <!-- <header class="mb-5">
-          <div class="d-flex align-items-center mb-3">
-            <i :class="[secao.icone, 'fa-2x', 'text-primary', 'me-3']"></i>
-            <h1 class="h2 mb-0">{{ secao.titulo }}</h1>
-          </div>
-        </header> -->
-
         <!-- Conteúdo sequencial usando o ContentRenderer -->
-        <ContentRenderer v-if="secao.conteudo && secao.conteudo.length > 0" :conteudo="secao.conteudo" />
+        <ContentRenderer 
+          v-if="secao.conteudo && secao.conteudo.length > 0" 
+          :conteudo="secao.conteudo" 
+          :title="secao.titulo"
+          :icon="secao.icone"
+        />
 
         <!-- Cards de navegação para pontos -->
         <section v-if="secao.pontos && secao.pontos.length > 0" class="mt-0">
@@ -60,6 +57,7 @@ import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import CardNavegacao from '../components/CardNavegacao.vue'
 import ContentRenderer from '../components/ContentRenderer.vue'
+// import ContentHeader from '../components/ContentHeader.vue' // No longer needed here
 import { getSecaoBySlugs, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()

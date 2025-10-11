@@ -16,16 +16,13 @@
       </div>
 
       <div v-else>
-        <!-- Cabeçalho do ponto -->
-        <!-- <header class="mb-5">
-          <div class="d-flex align-items-center mb-3">
-            <i :class="[ponto.icone, 'fa-2x', 'text-primary', 'me-3']"></i>
-            <h1 class="h2 mb-0">{{ ponto.titulo }}</h1>
-          </div>
-        </header> -->
-
         <!-- Conteúdo sequencial usando o ContentRenderer -->
-        <ContentRenderer v-if="ponto.conteudo && ponto.conteudo.length > 0" :conteudo="ponto.conteudo" />
+        <ContentRenderer 
+          v-if="ponto.conteudo && ponto.conteudo.length > 0" 
+          :conteudo="ponto.conteudo" 
+          :title="ponto.titulo"
+          :icon="ponto.icone"
+        />
 
         <!-- Navegação para Detalhes -->
         <div v-if="ponto.detalhes && ponto.detalhes.length > 0" class="detalhes-section mt-5 pt-4 border-top">
@@ -54,6 +51,7 @@
 import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import ContentRenderer from '../components/ContentRenderer.vue'
+// import ContentHeader from '../components/ContentHeader.vue' // No longer needed here
 import { getPontoBySlugs, loadGuiaData } from '../services/dataService'
 
 const route = useRoute()
