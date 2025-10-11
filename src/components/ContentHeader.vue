@@ -23,6 +23,7 @@ defineProps({
   font-size: 1.5rem;
   height: 40px;
   width: 40px;
+  min-width: 40px;
   background-color: var(--color-sus-default);
   color: var(--color-sus-bg);
   display: flex;
