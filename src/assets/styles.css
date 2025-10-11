@@ -955,7 +955,7 @@ a.br-item:not(:disabled):hover {
 }
 
 .quadro-content{
-  background-color: #f0f7ff;
+  background-color: var(--color-sus-light);
   border-radius: 8px;
   border: 1px solid var(--border-dark);
 }
