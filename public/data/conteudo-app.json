@@ -131,7 +131,7 @@
           "tipo": "quadro",
           "dados": {
             "titulo": "Impacto aos serviços de saúde",
-            "icone": "fas fa-users-medical",
+            "icone": "fas fa-clinic-medical",
             "conteudo": [
               {
                 "tipo": "texto",
@@ -192,205 +192,147 @@
             ],
             "alt": []
           }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Recomendações para os serviços de saúde",
+            "icone": "fas fa-file-medical",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Fortalecimento institucional e da capacidade de adaptação: </b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
+                    "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
+                    "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
+                    "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
+                    "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Promoção de práticas clínicas sustentáveis e baseadas em evidência</b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
+                    "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
+                    "Priorizar medicamentos eficazes que também tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
+                    "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Educação, formação e comunicação em saúde: </b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
+                    "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
+                    "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
+                    "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
+                    "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Infraestrutura e sustentabilidade dos serviços: </b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
+                    "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
+                    "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
+                    "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
+                    "Reduzir a peada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
+                    "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Pesquisa, financiamento e intersetorialidade: </b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
+                    "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
+                    "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Organização e processo de trabalho: </b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
+                    "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
+                    "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
+                    "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
+                    "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Mudanças climáticas e migrações",
+            "icone": "fas fa-hiking",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "As mudanças climáticas intensificam os fatores ambientais que impactam a migração de pessoas. Mudanças nos padrões climáticos e eventos climáticos extremos, como ciclones, enchentes, secas prolongadas e incêndios florestais, podem forçar as pessoas a se deslocarem de seus territórios. E podem afetar a migração por meio de seus efeitos adversos nos fatores socioeconômicos, incluindo o comprometimento da produção, impactos negativos na saúde pública, além do surgimento ou intensificação de conflitos (IOM, 2025)."
+                ]
+              }
+            ],
+            "alt": []
+          }
         }
       ],
-      "secoes": [
-        {
-          "id": "cap-1-1",
-          "slug": "populacoes-e-individuos-de-maior-risco",
-          "titulo": "Populações e indivíduos de maior risco",
-          "icone": "fas fa-users",
-          "conteudo": [
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Vulneráveis",
-                "itens": []
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Vulnerabilizados:",
-                "itens": [
-                  "Mulheres;",
-                  "População LGBTQIA+;",
-                  "População negra;",
-                  "População indígena;",
-                  "Povos e Comunidades Tradicionais;",
-                  "Pessoas em maior risco de insegurança alimentar e nutricional e hídrica;",
-                  "Pessoas em situação de rua;",
-                  "Populações do campo, floresta e águas;",
-                  "Populações que vivem em localidades de difícil acesso geográfico;",
-                  "Pessoas em situação de vulnerabilidade socioeconômica;",
-                  "Pessoas que vivem em comunidades periféricas e/ou em ilhas urbanas de calor, com menor acesso a áreas verdes;",
-                  "Pessoas que vivem em áreas propensas a alagamentos e deslizamentos;",
-                  "Pessoas que vivem ou trabalham em áreas costeiras sob risco de fenômenos meteorológicos extremos;",
-                  "Pessoas que vivem ou trabalham próximas a locais com índices de qualidade do ar considerados prejudiciais à saúde humana;",
-                  "Trabalhadores expostos à poluição do ar em situações de queimadas (como bombeiros e brigadistas) e ao tráfego intenso (como motoristas);",
-                  "Pessoas sem acesso a ambientes climatizados;",
-                  "Trabalhadores ao ar livre e expostos ao sol;",
-                  "Trabalhadores do campo, das águas e das florestas."
-                ]
-              }
-            }
-          ],
-          "pontos": []
-        },
-        {
-          "id": "cap-1-2",
-          "slug": "impacto-aos-servicos-de-saude",
-          "titulo": "Impacto aos serviços de saúde",
-          "icone": "fas fa-users-medical",
-          "conteudo": [
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Sobrecarga e demanda assistencial:",
-                "itens": [
-                  "Aumento da demanda por atendimento, exigindo a readequação de recursos humanos, físicos, estruturais e de insumos;",
-                  "Mudança no perfil epidemiológico de doenças transmissíveis e acidentes por animais peçonhentos, exigindo adaptação dos protocolos assistenciais e intensificação da vigilância epidemiológica;",
-                  "Aumento da pressão sobre os trabalhadores da saúde, que também são afetados pela crise climática e enfrentam jornadas mais intensas, escassez de insumos, estresse físico e emocional, além de riscos relacionados a doenças transmissíveis e falta de infraestrutura adequada."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Barreiras de acesso e logística:",
-                "itens": [
-                  "Dificuldades logísticas para transporte fluvial e aéreo em áreas indígenas, rurais e ribeirinhas devido à seca, estiagem, inundações ou incêndios florestais;",
-                  "Interrupção de comunicações por falhas no acesso à internet e telefonia durante eventos climáticos extremos;",
-                  "Falta de acesso à água potável nas unidades de saúde durante secas ou inundações;",
-                  "Interrupções no fornecimento de energia elétrica e outros serviços essenciais, comprometendo o funcionamento de equipamentos, conservação de medicamentos e atendimento emergencial."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Falhas na cadeia de suprimentos e infraestrutura:",
-                "itens": [
-                  "Comprometimento do abastecimento de medicamentos, insumos e equipamentos durante emergências climáticas;",
-                  "Falhas no sistema de ar-condicionado em períodos de calor extremo, prejudicando o conforto térmico e o armazenamento de medicamentos e insumos sensíveis;",
-                  "Alagamentos e danos estruturais em unidades de saúde não adaptadas para resistir a ventos fortes, enchentes ou calor extremo, evidenciando a falta de resiliência urbana."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Vulnerabilidades territoriais:",
-                "itens": [
-                  "A intensidade dos danos aos serviços de saúde é agravada por desigualdades socioeconômicas, condições demográficas e fatores geográficos específicos de cada território;",
-                  "Impactos climáticos sobre o território — como destruição de moradias, deslocamento populacional ou insegurança alimentar — afetam diretamente a capacidade de resposta e a pressão sobre os serviços de saúde locais."
-                ]
-              }
-            }
-          ],
-          "pontos": []
-        },
-        {
-          "id": "cap-1-3",
-          "slug": "recomendacoes-para-os-servicos-de-saude",
-          "titulo": "Recomendações para os serviços de saúde",
-          "icone": "fas fa-users-medical",
-          "conteudo": [
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Fortalecimento institucional e da capacidade de adaptação:",
-                "itens": [
-                  "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
-                  "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
-                  "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
-                  "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
-                  "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Promoção de práticas clínicas sustentáveis e baseadas em evidência",
-                "itens": [
-                  "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
-                  "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
-                  "Priorizar medicamentos eficazes que também tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
-                  "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Educação, formação e comunicação em saúde:",
-                "itens": [
-                  "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
-                  "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
-                  "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
-                  "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
-                  "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Infraestrutura e sustentabilidade dos serviços:",
-                "itens": [
-                  "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
-                  "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
-                  "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
-                  "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
-                  "Reduzir a peada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
-                  "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Pesquisa, financiamento e intersetorialidade:",
-                "itens": [
-                  "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
-                  "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
-                  "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
-                ]
-              }
-            },
-            {
-              "tipo": "lista",
-              "dados": {
-                "titulo": "Organização e processo de trabalho:",
-                "itens": [
-                  "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
-                  "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
-                  "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
-                  "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
-                  "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
-                ]
-              }
-            }
-          ],
-          "pontos": []
-        },
-        {
-          "id": "cap-1-4",
-          "slug": "mudancas-climaticas-e-migracoes",
-          "titulo": "Mudanças climáticas e migrações",
-          "icone": "fas fa-users-medical",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As mudanças climáticas intensificam os fatores ambientais que impactam a migração de pessoas. Mudanças nos padrões climáticos e eventos climáticos extremos, como ciclones, enchentes, secas prolongadas e incêndios florestais, podem forçar as pessoas a se deslocarem de seus territórios. E podem afetar a migração por meio de seus efeitos adversos nos fatores socioeconômicos, incluindo o comprometimento da produção, impactos negativos na saúde pública, além do surgimento ou intensificação de conflitos (IOM, 2025)."
-              ]
-            }
-          ],
-          "pontos": []
-        }
-      ]
+      "secoes": []
     },
     {
       "id": "cap-2",
@@ -403,6 +345,38 @@
           "dados": [
             "Capítulo dedicado às ações práticas que profissionais e população podem adotar para enfrentar os impactos das mudanças climáticas na saúde."
           ]
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Atenção à Saúde",
+            "icone": "fas fa-hand-holding-heart",
+            "conteudo": [
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Identificar e prestar atendimento qualificado e em rede aos agravos à saúde atribuíveis às mudanças climáticas;",
+                    "Atentar para os alertas precoces de fenômenos meteorológicos e previsões de surtos de doenças sensíveis ao clima, organizando atendimento para responder em contextos individuais e comunitários;",
+                    "Aprimorar os procedimentos de atenção e monitoramento da saúde durante ondas de calor, considerando o aumento dos riscos associados;",
+                    "Qualificar o atendimento às pessoas expostas aos extremos de temperatura, extremos de precipitação e a poluição do ar.",
+                    "Identificar por meio da análise da situação de saúde as populações expostas ou vulneráveis às mudanças climáticas e reconhecer estratégias de adaptação desenvolvidas pela sociedade civil e pela comunidade;",
+                    "Contribuir na promoção e comunicação em saúde para a população sobre os impactos das mudanças climáticas na saúde, destacando cobenefícios para a saúde associados ao meio ambiente e outros setores;",
+                    "Participar de programas de educação continuada e formação de profissionais promovendo a compreensão da relação entre mudanças climáticas e saúde;",
+                    "Sensibilizar a equipe para a importância de um cuidado integral durante eventos meteorológicos extremos, considerando aspectos individuais, emocionais, sociais, culturais, espirituais e ambientais;",
+                    "Promover ações coletivas de autocuidado e prevenção ao esgotamento dos profissionais da saúde, respeitando os próprios limites e os dos colegas, contribuindo para adaptações necessárias na organização do trabalho devido às mudanças climáticas;",
+                    "Contribuir para a construção de Planos de Adaptação à Mudança do Clima do Setor Saúde desenvolvidos no âmbito dos estados, Distrito Federal e municípios;",
+                    "Dialogar com os diferentes setores do governo e da sociedade civil, reconhecendo a saúde como elemento central afetada e necessária para responder aos impactos climáticos;",
+                    "Refletir e promover novas formas de viver alinhadas ao enfoque ecossistêmico, especialmente os saberes dos povos originários e comunidades tradicionais brasileiras;",
+                    "Estimular o respeito e a reconexão com a natureza como estratégia para promoção de uma saúde integral;",
+                    "Realizar a notificação compulsória, preenchendo a ficha individual e/ou de surto, conforme cada situação, e dar início à investigação epidemiológica dos casos suspeitos ou confirmados de doenças, agravos ou eventos de saúde pública identificados durante o atendimento."
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
         }
       ],
       "secoes": [
@@ -410,7 +384,7 @@
           "id": "cap-2-1",
           "slug": "atencao-a-saude",
           "titulo": "Atenção à Saúde",
-          "icone": "fas fa-users-medical",
+          "icone": "fas fa-hand-holding-heart",
           "conteudo": [
             {
               "tipo": "lista",
@@ -583,15 +557,7 @@
           "slug": "populacao-em-geral",
           "titulo": "População em Geral",
           "icone": "fas fa-users-medical",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "<b>ORIENTAÇÕES PARA A POPULAÇÃO DE COMO ENFRENTAR OS IMPACTOS DAS MUDANÇAS CLIMÁTICAS NA SAÚDE</b>",
-                "Aqui estão algumas ações para serem utilizadas de forma individual e/ou coletiva para adaptação e mitigação em relação as mudanças climáticas. Lembrando sempre que cada indivíduo, família, comunidade e território apresenta suas especificidades e as ações devem ser inseridas dentro de cada contexto social, cultural e econômico."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": [
             {
               "id": "cap-2-4-1",
@@ -789,13 +755,6 @@
               "icone": "fas fa-exclamation-triangle",
               "conteudo": [
                 {
-                  "tipo": "texto",
-                  "dados": [
-                    "<b>Golpe de calor - É uma emergência!</b>",
-                    "Caracterizado por disfunção termorreguladora grave, com extravasamento de endotoxinas, síndrome de resposta inflamatória sistêmica, apoptose celular e disfunção de múltiplos órgãos."
-                  ]
-                },
-                {
                   "tipo": "lista",
                   "dados": {
                     "titulo": "Sinais e sintomas:",
@@ -817,14 +776,7 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-heart",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "O calor elevado pode ocasionar uma variedade de síndromes clínicas resultantes da interrupção da termorregulação em pessoas expostas. Essas síndromes variam desde uma gravidade leve como edema pelo calor, até gravidade alta no caso de insolação, com a presença de uma disfunção termorreguladora grave. O estresse por calor pode produzir de sintomas leves a severos, levando inclusive ao coma e morte. Já os sintomas leves incluem edema, cãibras musculares associadas à atividade física (principalmente ao ar livre), e rash por calor (miliária rubra). Os sintomas moderados incluem: colapso ou desmaio relacionado à atividade física (síncope por calor) e estresse por calor (ou exaustão por calor). E como sintoma grave a insolação, que apesar, do nome utilizado ser \"insolação\", a pessoa não precisa, necessariamente, ter sido exposta ao sol, apenas à extremos de temperatura. Além disso, é comum confundir doenças relacionadas ao calor com desidratação, porém, a desidratação pode fazer parte do quadro, mas não é uma entidade nosológica em si."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -832,16 +784,7 @@
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
           "icone": "fas fa-lungs",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Estresse por calor está relacionado a um aumento na mortalidade cardiorrespiratória e esse efeito é agravado pela poluição do ar. As mudanças climáticas aumentam a frequência e a intensidade das ondas de calor e a exposição a índices de calor mais elevados também está correlacionada com um aumento nas hospitalizações e visitas ambulatoriais de pessoas com doenças respiratórias, como asma, bronquite e Doença Pulmonar Obstrutiva Crônica (DPOC), com variações observadas de acordo com o período do ano, idade e etnia. Além disso, a distribuição de pólen pode ser significativamente afetada por ondas de calor, o que, por sua vez, impacta nas doenças respiratórias.",
-                "<b>Populações em risco:</b>",
-                "Crianças e idosos, indivíduos com condições respiratórias pré-existentes e comorbidades estão mais em risco dos efeitos adversos das ondas de calor, por terem menor capacidade de termorregulação. Pessoas em condições de habitação inadequadas, falta de acesso a conforto térmico e que vivem próximo a ilhas urbanas de calor também estão em maior risco."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -849,14 +792,7 @@
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
           "icone": "fas fa-kidneys",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição ao calor pode causar danos progressivos aos tecidos renais e contribuir para o risco de doença renal aguda ou crônica através de vários mecanismos patofisiológicos. O estresse por calor atua em diversas vias e de forma mais complexa, a desidratação é um dos efeitos do calor e não uma entidade nosológica em si. O estresse por calor reduz o fluxo sanguíneo renal devido à redistribuição do sangue para a pele para dissipar o calor, o que pode causar isquemia renal e hipóxia, especialmente nos túbulos renais. Isso pode ser exacerbado pela ativação do sistema renina-angiotensina-aldosterona, que ocorre em resposta à hipovolemia induzida pelo calor. Além disso, o aumento da temperatura corporal central pode induzir estresse oxidativo e inflamação nos rins, contribuindo para a lesão tubular. A ativação do sistema imunológico inato, incluindo neutrófilos e macrófagos, também desempenha um papel significativo na lesão renal induzida pelo calor e insolação. a insolação, esta é caracterizada por disfunção do sistema nervoso central e uma temperatura corporal central superior aos valores normais, alcançando temperatura maior que 40°C. Quando o ganho de calor excede a perda de calor (fase não compensatória), a temperatura corporal segue aumentando e desencadeando distúrbios circulatórios, citotoxicidade e respostas inflamatórias mal adaptativas, que induzem disfunção multiorgânica, incluindo lesão renal aguda. Esta insuficiência renal aguda causada por insolação pode evoluir para doença renal crônica. O calor também pode provocar quadros de infecção urinária e urolitíase, o último principalmente através de mecanismos relacionados à desidratação e alterações na composição urinária, em parte devido à desidratação que leva a volumes urinários mais baixos e maior concentração de solutos na urina. Há outras apresentações relacionadas ao estresse pelo calor, incluindo síncope pelo calor, exaustão, fadiga e cãibras pelo calor. Essas condições também podem estar associadas a anormalidades eletrolíticas e lesão renal."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -864,14 +800,7 @@
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
           "icone": "fas fa-eye",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Altas temperaturas favorecem a evaporação da lágrima e o desenvolvimento ou agravamento da síndrome do olho seco (DED), especialmente em crianças. Além disso, o calor extremo ativa vias inflamatórias, como a HSP90–AKT–NF-κB, provocando dor, vermelhidão e inchaço ocular. O calor também contribui para a recorrência de infecções virais oculares e pode interferir na biomecânica da córnea, afetando a pressão intraocular."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -879,14 +808,7 @@
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
           "icone": "fas fa-hand",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição ao calor pode induzir ao excesso de sudorese que se acumula na superfície da pele, o que pode provocar prurido e irritação na pele. A transpiração causada pelo calor e o desequilíbrio de fluidos e eletrólitos podem ser um indutor para agravamento de lesões cutâneas. Na ocorrência de muita perda de água transepidérmica a função da barreira cutânea é interrompida por meio de uma variedade de mecanismos, de modo que a pele ficará mais sensível a estimulantes físicos e químicos. Em situações de aumento de temperatura, associada com maior exposição a raios ultravioletas, deve-se estar atento para condições como eritema solar, queimadura de sol e câncer de pele."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -894,16 +816,7 @@
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
           "icone": "fas fa-stomach",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "O estresse por calor pode comprometer a integridade da barreira epitelial intestinal. Isso ocorre devido à hipertermia e hipóxia, que resultam em redistribuição do fluxo sanguíneo, levando a um \"intestino permeável\". Essa condição permite a translocação de antígenos luminais, endotoxinas e bactérias patogênicas, desencadeando inflamação local e sistêmica. O estresse por calor está associado ainda ao aumento da produção de citocinas pró-inflamatórias e ao estresse oxidativo, que contribuem para a disfunção da barreira intestinal. Do mesmo modo, a insolação está associada a um aumento nos níveis de endotoxinas e citocinas pró-inflamatórias no sangue, o que pode contribuir para a disfunção de múltiplos órgãos. Ainda, sintomas gastrointestinais como náuseas, vômitos e diarreia são comuns em pacientes com insolação e estão associados a piores desfechos clínicos, incluindo maior tempo de internação em unidades de terapia intensiva e aumento da mortalidade.",
-                "<b>Populações em risco:</b>",
-                "Crianças, idosos, pessoas com doenças crônicas, e em situação de vulnerabilidade social. Estudos indicam que crianças, especialmente menores de um ano, são particularmente suscetíveis a infecções gastrointestinais durante ondas de calor, devido à sua menor capacidade de regular a temperatura corporal e à maior exposição a patógenos em ambientes quentes."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -911,14 +824,7 @@
           "slug": "sistema-neurologico",
           "titulo": "Sistema Neurológico",
           "icone": "fas fa-brain",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As ondas de calor podem exacerbar várias doenças neurológicas, especialmente aquelas que já comprometem a termorregulação e a função autonômica dos pacientes. Entre as condições mais afetadas estão as doenças neurodegenerativas, como a Doença de Alzheimer, a Doença de Parkinson e as Doenças do Neurônio Motor, incluindo a Esclerose Lateral Amiotrófica (ELA), possivelmente devido ao estresse oxidativo, inflamação e disfunção termorregulatória. As ondas de calor têm sido associadas a um aumento no risco de acidente vascular cerebral (AVC), particularmente o AVC isquêmico."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -926,14 +832,7 @@
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
           "icone": "fas fa-head-side-virus",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "O calor pode afetar a saúde mental por meio de diversos mecanismos biológicos e sociais, impactando especialmente as populações mais vulneráveis, como pessoas idosas e indivíduos com condições em saúde mental preexistentes. A regulação da temperatura corporal é um processo fisiológico complexo que pode ser prejudicado em ambientes quentes, principalmente entre pacientes com quadros moderados a severos, cuja percepção ambiental pode estar comprometida. Além disso, o uso de psicofármacos, como antipsicóticos e estabilizadores de humor, pode interferir na termorregulação, exacerbando os efeitos adversos do calor. Portanto, é muito importante que os profissionais de saúde estejam atentos às prescrições medicamentosas durante esses episódios. O calor também afeta negativamente a qualidade do sono, fator que agrava sintomas em pessoas com condições em saúde mental, especialmente durante períodos de ondas de calor. Pessoas com demência, incluindo aqueles com doença de Alzheimer, podem apresentar maior agitação, confusão e desorganização cognitiva durante períodos de calor extremo. Entre populações indígenas, os efeitos das mudanças climáticas, incluindo o calor extremo, contribuem para a intensificação de problemas como estresse, ansiedade e depressão."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -941,14 +840,7 @@
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
           "icone": "fas fa-baby",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As alterações anatômicas e fisiológicas durante a gestação alteram as respostas termorregulatórias. O aumento do débito cardíaco e do volume plasmático, além do calor gerado pelo metabolismo fetal e depósitos adicionais de gordura, aumentam a vulnerabilidade das gestantes à exposição ao calor, especialmente nos estágios finais da gravidez. Os riscos relacionados ao calor durante a gravidez incluem parto prematuro, natimorto, baixo peso ao nascer (nascidos vivos com menos de 2500g), diabetes mellitus gestacional, ruptura prematura de membranas, anomalias congênitas, aumento de distúrbios hipertensivos e eventos cardiovasculares durante o parto. Essas condições não afetam apenas os resultados da gravidez, mas também têm implicações de longo prazo para parturientes e crianças."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -956,14 +848,7 @@
           "slug": "sistema-endocrinologico",
           "titulo": "Sistema Endocrinológico",
           "icone": "fas fa-gland",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição a temperaturas mais altas, como em ondas de calor, está associado a alterações na regulação hormonal, que podem afetar a termorregulação e aumentar o risco de doenças relacionadas ao calor, especialmente em indivíduos com doenças endócrinas. as mulheres são particularmente vulneráveis, haja vista as mudanças hormonais experienciadas ao longo da vida. O aumento da temperatura média e eventos extremos de calor influenciam a manifestação de sintomas vasomotores e tendem a afetar sintomas relacionados à termorregulação na menopausa."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1014,17 +899,7 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-heart",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Os mecanismos fisiopatológicos associados à exposição ao frio são diversos. Temperaturas mais baixas provocam vasoconstrição, elevação da pressão arterial, hipercoagulabilidade e comprometimento da barreira epitelial das vias respiratórias, favorecendo infartos, AVC, infecções e crises respiratórias. Além dos efeitos diretos, o frio também contribui para riscos indiretos, como o aumento de infecções virais e o agravamento de doenças crônicas. Essas interações complexas nem sempre são imediatamente reconhecidas na prática clínica, exigindo atenção especial dos profissionais de saúde para que riscos climáticos sejam incorporados à anamnese, ao diagnóstico diferencial e às estratégias de vigilância. A combinação entre baixas temperaturas e poluentes atmosféricos, especialmente o dióxido de nitrogênio (NO₂), intensifica os riscos de mortalidade cardiovascular, com efeito mais evidente em idosos e em pessoas com comorbidades. A fisiopatologia cardiovascular associada ao frio inclui o aumento da viscosidade sanguínea, alterações eletrolíticas e maior ativação do sistema simpático, fatores que aumentam o risco de arritmias, infarto agudo do miocárdio e acidente vascular cerebral.",
-                "<b>Populações em risco:</b>",
-                "Populações em risco de agravamento de doenças cardiovasculares devido ao frio e ao calor extremo compartilham fatores biológicos e sociais que aumentam sua vulnerabilidade. Idosos por apresentarem menor capacidade de termorregulação e na sua maioria convivem com doenças crônicas como insuficiência cardíaca ou hipertensão, que se descompensam em temperaturas extremas. Pessoas em situação de vulnerabilidade socioeconômica. Do mesmo modo, pessoas acamadas, em cuidados paliativos ou com mobilidade reduzida, sofrem com a limitação na adaptação ao ambiente térmico.",
-                "O risco também se estende a crianças, gestantes e pessoas que vivem ou trabalham em áreas sem acesso a aclimatação adequada, como zonas rurais e regiões de clima severo. Em relação ao calor, atletas, trabalhadores expostos ao sol e pessoas em situação de rua também integram o grupo de risco, pois estão mais sujeitos à desidratação e sobrecarga cardiovascular, induzida pelo estresse térmico."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1032,16 +907,7 @@
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
           "icone": "fas fa-lungs",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição ao frio é um fator de risco reconhecido para o agravamento de doenças respiratórias, especialmente entre indivíduos com asma, DPOC e outras condições crônicas. A inalação de ar frio provoca alterações funcionais nas vias aéreas, como o ressecamento da mucosa, broncoconstrição e aumento da inflamação, podendo levar ao agravamento e maior demanda por serviços de saúde. Esses efeitos são ainda mais expressivos em contextos de vulnerabilidade socioespacial, como moradias precárias ou falta de acesso a sistemas de climatização e aquecimento.",
-                "<b>Populações em risco:</b>",
-                "Crianças e idosos, indivíduos com condições respiratórias pré-existentes e comorbidades. Pessoas em condições de habitação inadequadas, falta de acesso a conforto térmico e que vivem próximo a ilhas urbanas de calor também estão em maior risco. Pessoas com asma mal controlada, em especial os fumantes ou com obesidade/sobrepeso."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1049,16 +915,7 @@
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
           "icone": "fas fa-kidneys",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição a temperaturas extremamente baixas pode impactar negativamente a função renal, especialmente entre indivíduos com doenças crônicas como diabetes, hipertensão e doença renal crônica (DRC), particularmente abaixo de −1°C . Acredita-se que o frio intenso possa provocar vasoconstrição, aumento da pressão arterial e alterações hemodinâmicas que comprometem a perfusão renal, contribuindo para a piora da função renal em indivíduos vulneráveis. Embora os achados sobre o frio ainda não tenham alcançado significância estatística robusta, eles apontam para a necessidade de mais estudos e de estratégias de monitoramento da função renal durante períodos de frio extremo.",
-                "<b>Populações em risco:</b>",
-                "Pacientes em diálise, idosos (principalmente aqueles com doença renal crônica), crianças, gestantes, pacientes com comorbidades (especialmente doenças renais, diabetes, doenças cardiovasculares relacionadas), população negra, pessoas em situações de vulnerabilidade social, pessoas acamadas e em cuidados paliativos, trabalhadores expostos às intempéries, inclusive frio (trabalhadores da construção civil, agricultores), pessoas em situação de rua e gestantes. Pessoas em insegurança hídrica e acesso limitado à água potável também podem estar em risco (veja mais na seção \"Segurança alimentar e hídrica\")."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1066,14 +923,7 @@
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
           "icone": "fas fa-eye",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Baixas temperaturas, por sua vez, estão associadas ao aumento de casos de glaucoma agudo por fechamento angular, especialmente em idosos e mulheres, e ao agravamento de sintomas de olho seco por exposição ao ar frio e seco."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1081,14 +931,7 @@
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
           "icone": "fas fa-hand",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição ao frio pode desencadear agravos dermatológicos como a urticária ao frio e a dermatite atópica. A primeira é caracterizada por urticas e angioedema após contato com temperaturas baixas, podendo evoluir para anafilaxia em casos graves. Já a dermatite atópica, induzida pelo frio, apresenta maior incidência em períodos frios, com agravamento dos sintomas devido à disfunção da barreira cutânea induzida por citocinas inflamatórias e ativação de canais sensoriais. Ambas as condições afetam a qualidade de vida e requerem medidas preventivas, como evitar exposição ao frio e uso de anti-histamínicos ou hidratantes específicos."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1096,14 +939,7 @@
           "slug": "sistema-neurologico",
           "titulo": "Sistema Neurológico",
           "icone": "fas fa-brain",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição ao frio pode desencadear agravos neurológicos relevantes, especialmente entre indivíduos com doenças neurodegenerativas e condições crônicas. Estudos indicam que temperaturas extremamente baixas aumentam o risco de morte por demência, Alzheimer e outras formas de neurodegeneração, com maior impacto em pessoas idosas, mulheres e pessoas com baixa escolaridade. O frio também pode atuar como fator precipitante para acidentes vasculares cerebrais, por meio da elevação da pressão arterial, vasoconstrição e aumento da coagulabilidade sanguínea — efeitos fisiológicos observados mesmo após exposições moderadas."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1111,16 +947,7 @@
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
           "icone": "fas fa-head-side-virus",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "O estresse térmico causado por frio intenso - que é um fenômeno esperado dentro das mudanças climáticas - pode afetar a saúde mental. Pesquisas mostram que a exposição a temperaturas muito baixas pode aumentar o risco de crises entre pessoas com diagnóstico de esquizofrenia. Parece haver um padrão sazonal na incidência dessas condições, com aumento de casos nos meses de inverno e início da primavera, períodos que costumam apresentar níveis elevados de poluição atmosférica. Essa combinação pode ter um impacto sinérgico na saúde mental, aumentando a vulnerabilidade de populações já expostas a múltiplos fatores de risco.",
-                "<b>Populações em risco:</b>",
-                "Pessoas idosas, pessoas com deficiência intelectual, autismo e outras condições em saúde mental, como esquizofrenia e bipolaridade, estão em maior risco de crises e hospitalizações devido ao calor. Populações indígenas são particularmente vulneráveis devido à sua dependência dos recursos naturais para subsistência e à sua conexão cultural e espiritual com a terra, de maneira que o calor pode intensificar as condições socioeconômicas adversas, aumentando o estresse psicológico e os problemas de saúde mental. Além disso, pessoas com abuso de substâncias apresentam maior vulnerabilidade, pessoas de baixa renda, que trabalham/vivem em áreas rurais, pessoas em situação de rua, também podem estar mais suscetíveis."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1128,14 +955,7 @@
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
           "icone": "fas fa-baby",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição a temperaturas muito baixas representa risco aumentado de hipotermia para o corpo humano. Gestantes, dada a maior demanda fisiológica, podem enfrentar uma sobrecarga adicional para manter a termorregulação em ambientes frios, além da possibilidade de elevação dos níveis de hormônio de estresse materno em situação de temperatura ambiente extremamente baixa. Outro ponto de atenção são os meses mais frios do ano, quando há aumento na incidência de infecções respiratórias. Nestes períodos, é fundamental orientar gestantes sobre os cuidados necessários com sua saúde, especialmente em ambientes com baixa ventilação ou aglomeração."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1189,17 +1009,7 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-heart-pulse",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A poluição do ar é uma das principais causas de morbidade e mortalidade cardiovascular no mundo. Condições atmosféricas extremas gerando seca e calor, são favoráveis para poluição atmosférica elevada e baixa qualidade do ar. A exposição a poluentes atmosféricos, em especial o material particulado fino (MP), derivados da queima de biomassa e combustão de combustíveis fósseis (destaca-se o uso para a mobilidade urbana), está associada a eventos cardiovasculares agudos, como síndrome coronariana aguda e acidente vascular cerebral, bem como a condições crônicas, como aterosclerose e insuficiência cardíaca.",
-                "As mortes por poluição do ar são atribuíveis à exposição de longo prazo (semanas, meses e anos) e de curto prazo (horas e dias). Os riscos resultantes da poluição atmosférica são classificados como: de ar exterior (ambiente ou outdoor) e domiciliar (interno ou indoor). Em estimativa global, a poluição do ar foi responsável por 8,1 milhões de mortes em 2021, tornando-se o segundo principal fator de risco para morte, incluindo para crianças menores de cinco anos. No Brasil, conforme dados disponibilizados no Painel VigiAr, do Ministério da Saúde, estima-se que a proporção de óbitos atribuíveis a exposição ao MP 2.5(µg/m3), entre 2021 e 2023, esteja concentrada principalmente na região sudeste e norte do país.",
-                "<b>Populações em risco:</b>",
-                "Pessoas com comorbidades pré-estabelecidas (doenças cardiovasculares, doenças respiratórias, diabetes e obesidade), idosos, crianças, gestantes, a população negra, indígena, os povos e comunidades tradicionais ; pessoas em situação de vulnerabilidade social, com maior chance de exposição à poluição do ar proveniente de queima de lixo, moradia próxima a tráfego intenso, com poeira em suspenção, uso de lenha ou outros materiais para se aquecer, cozinhar ou iluminar o ambiente e profissões com riscos ocupacionais como: motoristas, pessoas que trabalham em usinas de carvão e pessoas que trabalham com queima de biomassa, como canaviais ou roças, dentre outras profissões que envolvam a queima de materiais."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1207,16 +1017,7 @@
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
           "icone": "fas fa-lungs-virus",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A poluição do ar afeta o sistema respiratório principalmente por meio de mecanismos de estresse oxidativo, inflamação e disfunção imunológica. A exposição crônica a poluentes pode levar a alterações na plasticidade epitelial com transições do epitélio e remodelação das vias aéreas em especial em doenças como asma e DPOC, além de aumentar a suscetibilidade a infecções respiratórias.",
-                "<b>Populações em risco:</b>",
-                "Crianças e indivíduos com doenças pulmonares preexistentes, como asma e doença pulmonar obstrutiva crônica (DPOC), são particularmente suscetíveis. Crianças que vivem em áreas urbanas com alta poluição industrial e de tráfego são mais propensas a desenvolver asma e outras doenças respiratórias devido à exposição a poluentes como material particulado e compostos orgânicos voláteis. Pessoas que vivem próximas a regiões de queimadas de florestas, em especial na região da floresta Amazônica, também estão em grande risco de internações hospitalares e morbimortalidade relacionadas à poluição do ar."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1224,16 +1025,7 @@
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
           "icone": "fas fa-kidneys",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A poluição do ar tem sido associada como risco importante a alterações do sistema renal. Já é de conhecimento consistente que a exposição prolongada a substâncias nocivas como material particulado fino (MP2,5), ozônio (O3) e dióxido de nitrogênio (NO2) está ligada a um aumento do risco de disfunção renal aguda e crônica por alterações patofisiológicas, como inflamação sistêmica crônica e estresse oxidativo, que evoluem para o desenvolvimento de doenças renais. A poluição do ar pode exacerbar fatores de risco tradicionais para doenças renais, como hipertensão e diabetes, acelerando assim a progressão da doença. No quadro de lesão renal aguda, a exposição a essas toxinas, foi associada a um risco aumentado de hospitalizações e pode agravar a lesão renal isquêmica-reperfusional, aumentando a resposta inflamatória local e a disfunção mitocondrial.",
-                "<b>Populações em risco:</b>",
-                "Os grupos mais vulneráveis estarão entre os que mais são expostos a poluição do ar, como também pacientes em diálise, particularmente idosos, pois são mais suscetíveis a poluentes atmosféricos. Além disso, crianças podem ter elevação da pressão arterial, provocada pela poluição do ar e consequentes efeitos de alteração na taxa estimada de filtração glomerular."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1241,14 +1033,7 @@
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
           "icone": "fas fa-eye",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição a poluentes atmosféricos como PM2.5, PM10, NO₂, O₃, CO e SO₂ está fortemente associada ao aparecimento de sintomas e ao desenvolvimento de diversas doenças oculares. Conjuntivite, olho seco, uveíte, pterígio, blefarite, catarata, glaucoma e degeneração macular relacionada à idade. Os mecanismos envolvem inflamação crônica, estresse oxidativo e disfunção da barreira epitelial ocular."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1256,14 +1041,7 @@
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
           "icone": "fas fa-hand",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A poluição do ar pode comprometer a função da barreira cutânea, contribuindo para condições como a dermatite atópica e o fotoenvelhecimento. A exposição a poluentes atmosféricos, como material particulado (MP), está associada ao aumento do estresse oxidativo na pele. Além disso, a exposição a poluentes pode desencadear respostas inflamatórias e imunológicas, exacerbando os sintomas das dermatites e atopia."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1271,16 +1049,7 @@
           "slug": "sistema-neurologico",
           "titulo": "Sistema Neurológico",
           "icone": "fas fa-brain",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A poluição do ar tem um impacto significativo no sistema neurológico, afetando tanto, o desenvolvimento neurocognitivo em crianças, quanto a progressão de doenças neurodegenerativas em adultos. Além de estar envolvido no aumento do risco de AVC, podendo desencadear a doença mesmo após exposição a curto prazo ou ainda, aumentar o risco de eventos futuros. Poluentes atmosféricos, como material particulado fino (MP), em especial MP 2,5, óxidos de nitrogênio (NOx) e ozônio (O3) são os principais envolvidos nestes riscos. A exposição ao material particulado fino transportado pelo ar é responsável por desencadear neuroinflamação, estresse oxidativo, ativação microglial, disfunção cerebrovascular e ruptura da barreira hematoencefálica.",
-                "<b>Populações em risco:</b>",
-                "Os idosos e pacientes com doenças cardiovasculares, por ter aumento no risco de demência; residentes urbanos, especialmente em proximidade a complexos industriais ou rodovias de tráfego intenso, por estarem expostas a níveis mais altos de poluição do ar; pessoas em situação de rua. Fatores socioeconômicos como renda, acesso a recursos de saúde, e disponibilidade de espaços verdes e instalações esportivas podem modular os impactos da poluição do ar na saúde neurológica."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1288,14 +1057,7 @@
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
           "icone": "fas fa-head-side-virus",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "O impacto da poluição do ar na saúde mental é um tema emergente na pesquisa científica, com diversas revisões evidenciando uma associação entre a exposição a altos níveis de poluentes atmosféricos e o aumento das condições em saúde mental. Sugere-se que a poluição do ar está associada ao aumento de sintomas e comportamentos depressivos e ansiosos, e a alterações em regiões do cérebro implicadas no risco de psicopatologias."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1303,14 +1065,7 @@
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
           "icone": "fas fa-baby",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A combinação de ondas de calor e poluição do ar pode ter efeitos sinérgicos, aumentando ainda mais o risco de partos prematuros. Estudos forneceram evidências de que a exposição de gestantes à poluição do ar e fumaça de queimadas durante a gravidez aumenta o risco de baixo peso ao nascer, prematuridade, e restrição do crescimento intrauterino, transtornos renais e outros que implicam nos resultados dos nascimentos."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1318,14 +1073,7 @@
           "slug": "sistema-endocrinologico",
           "titulo": "Sistema Endocrinológico",
           "icone": "fas fa-gland",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição a poluentes atmosféricos, especialmente ao material particulado (PM), pode atuar como um desregulador endócrino, interferindo na atividade estrogênica e androgênica. Compostos presentes no PM têm potencial para ativar ou inibir receptores hormonais, afetando eixos hormonais essenciais, como o eixo Hipoltálamo-Hipófise-Gonadal. Além disso, poluentes como o dióxido de nitrogênio (NO₂), dióxido de enxofre (SO₂), ozônio (O₃) e monóxido de carbono (CO), podem alterar a produção hormonal da tireoide, contribuindo para o risco de disfunções endócrinas e reprodutivas. Nesse contexto, as mulheres são particularmente vulneráveis e evidências apontam para os impactos da exposição ampliada a poluentes e toxinas ambientais na modulação dos mecanismos de envelhecimento ovariano e possível influência sobre o desencadeamento da menopausa."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1379,15 +1127,7 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-heart",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As secas são eventos meteorológicos extremos que podem exacerbar condições cardiovasculares pré-existentes e aumentar o risco de eventos agudos, como infarto e acidente vascular cerebral. Isso ocorre por meio de mecanismos como estresse térmico, desidratação e piora da qualidade do ar. Esses eventos não ocorrem isoladamente: as secas frequentemente se associam a elevação de temperaturas e aumento do risco de incêndios florestais, ampliando o impacto sobre a saúde.",
-                "No Brasil, a ocorrência simultânea de estiagens prolongadas, calor extremo e queimadas em regiões como o Nordeste, Sudeste, Amazônia e Pantanal aumenta a liberação de partículas finas (PM2.5), as quais estão diretamente relacionadas ao aumento da mortalidade cardiovascular e da incidência de hipertensão, arritmias e insuficiência cardíaca. Além disso, o estresse ambiental prolongado afeta infraestruturas de saúde, abastecimento de água e energia, agravando o cuidado de pessoas com doenças crônicas. Deste modo, a necessidade de intervenções abrangentes, voltadas à mitigação das mudanças climáticas e à adaptação dos sistemas de saúde, é urgente para reduzir os riscos cardiovasculares relacionados às secas."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1395,14 +1135,7 @@
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
           "icone": "fas fa-lungs",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A saúde respiratória pode ser afetada de forma significativa pelas secas, especialmente devido à piora da qualidade do ar. Além disso, a alteração nos padrões de precipitação e nos períodos de seca interfere na concentração e circulação de alérgenos ambientais como o pólen, cuja estação de polinização tem seu início, duração e intensidade modificados pelas mudanças climáticas. Os alérgenos de pólen e mofo são capazes de desencadear a liberação de mediadores pró-inflamatórios e imunomoduladores, acelerando o início da sensibilização alérgica mediada por IgE, e contribuindo para asma e rinite alérgica."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1410,14 +1143,7 @@
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
           "icone": "fas fa-kidneys",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A seca pode ter um impacto significativo sobre a saúde renal, especialmente quando associadas ao estresse térmico. A pouca disponibilidade de água de boa qualidade para consumo humano associado as frequentes elevações de temperatura, expõe a população ao risco de desidratação, um fator de risco bem estabelecido tanto para lesão renal aguda (LRA) quanto para o desenvolvimento ou agravamento da doença renal crônica (DRC). A perda de fluido corporal leva à hipovolemia, o que reduz a perfusão renal e ativa o sistema renina-angiotensina-aldosterona, contribuindo para lesão renal. A desidratação crônica também aumenta o risco de formação de cálculos renais, devido à maior concentração urinária. Populações rurais e ribeirinhas são particularmente vulneráveis durante secas, devido à exposição a riscos geoambientais e agroambientais, como a má qualidade da água e o uso de produtos químicos agrícolas, que podem aumentar o risco de nefropatia tóxica. Adicionalmente, regiões com escassez hídrica são descritas como áreas de risco para doenças renais, dada a exposição a toxinas renais ambientais, como arsênio e pesticidas, cujos efeitos são potencializados pelas mudanças climáticas."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1425,14 +1151,7 @@
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
           "icone": "fas fa-eye",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Eventos extremos, como secas prolongadas e inundações, também afetam a saúde ocular. A seca e a insegurança alimentar aumentam o risco de desnutrição e deficiência de vitamina A, com consequências como xeroftalmia e catarata."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1440,14 +1159,7 @@
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
           "icone": "fas fa-hand",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A seca pode ter um impacto significativo na saúde da pele, principalmente devido à redução da umidade ambiental, que afeta a barreira da pele. Ambientes com baixa umidade, como em períodos de seca, podem levar a um aumento na perda de água transepidérmica, resultando em pele seca e irritação. Essa condição pode exacerbar dermatoses preexistentes, como a dermatite atópica, devido à diminuição da função de barreira da pele e ao aumento da suscetibilidade a irritantes e alérgenos."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1455,14 +1167,7 @@
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
           "icone": "fas fa-stomach",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As secas podem reduzir a disponibilidade de água potável, levando a práticas de higiene inadequadas e aumentando a concentração de patógenos em fontes de água, o que eleva o risco de doenças diarreicas."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1470,14 +1175,7 @@
           "slug": "saude-neurologica",
           "titulo": "Saúde Neurológica",
           "icone": "fas fa-brain",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Após um evento climático extremo, como secas, enchentes e inundações o estresse que gradualmente se instala como resultado de dificuldades econômicas ou deslocamento forçado, pode desencadear sintomas de estresse pós-traumático. Durante esses eventos meteorológicos ocorre comprometimento da qualidade da água para consumo humano, aumentando o risco de contaminações por toxinas ambientais. Além disso, é comum que o acesso a água de má qualidade aumente a ocorrência de doenças de transmissão hídrica. Pessoas já vulnerabilizadas, com condições neurológicas de base, podem estar sob maior risco de sofrerem durante eventos climáticos extremos ou terem seu tratamento e acompanhamento prejudicado após essas situações. Especial atenção deve ser dada a pessoas com doenças demenciais e pessoas em cuidados paliativos que tenham sua mobilidade comprometida ou capacidade de interação social prejudicadas."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1485,14 +1183,7 @@
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
           "icone": "fas fa-head-side-virus",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A seca, especialmente quando combinada com ondas de calor, tem efeitos significativos sobre a saúde gestacional e perinatal, particularmente em regiões com maior vulnerabilidade socioambiental. Por sua vez, a exposição de gestantes a temperaturas elevadas está associada a desfechos adversos na gestação, como baixo peso ao nascer. Outro fator crítico em períodos de seca é a insegurança alimentar e nutricional, que afeta especialmente mulheres gestantes em situação de vulnerabilidade, comprometendo a diversidade alimentar e a nutrição materna. Além disso, a dificuldade de acesso aos serviços de saúde durante secas prolongadas, sobretudo em regiões que dependem do transporte hidroviário, é um desafio adicional para o cuidado pré-natal e o acompanhamento da gestação de risco."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1500,14 +1191,7 @@
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
           "icone": "fas fa-baby",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A seca, especialmente quando combinada com ondas de calor, tem efeitos significativos sobre a saúde gestacional e perinatal, particularmente em regiões com maior vulnerabilidade socioambiental. Por sua vez, a exposição de gestantes a temperaturas elevadas está associada a desfechos adversos na gestação, como baixo peso ao nascer. Outro fator crítico em períodos de seca é a insegurança alimentar e nutricional, que afeta especialmente mulheres gestantes em situação de vulnerabilidade, comprometendo a diversidade alimentar e a nutrição materna. Além disso, a dificuldade de acesso aos serviços de saúde durante secas prolongadas, sobretudo em regiões que dependem do transporte hidroviário, é um desafio adicional para o cuidado pré-natal e o acompanhamento da gestação de risco."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1556,17 +1240,7 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-heart",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Eventos extremos como chuvas intensas, enchentes, inundações, tempestades e ciclones estão associados a um aumento significativo na incidência de doenças cardiovasculares, incluindo infarto do miocárdio, acidente vascular cerebral e insuficiência cardíaca. Esses agravos são impulsionados tanto por estressores agudos durante os eventos (como medo, perda de bens e deslocamento) quanto pelas consequências estruturais e sociais prolongadas, como a interrupção dos serviços de saúde, da mobilidade urbana e do abastecimento de água, energia e alimentos.",
-                "Do mesmo modo, há evidências de que esses eventos agravam condições cardiovasculares já existentes, como hipertensão e arritmias.",
-                "<b>Populações em maior risco:</b>",
-                "Idosos, crianças, pessoas com doenças cardiovasculares pré-existentes, comunidades de baixa renda, povos indígenas, negros, quilombolas e outros grupos em situação de vulnerabilidade social estão desproporcionalmente expostos aos impactos cardiovasculares dos eventos climáticos extremos (Esmaeili et al., 2024; Khraishah et al., 2022, 2025). O acesso desigual à saúde, à informação e à proteção ambiental acentua esses efeitos, tornando ainda mais urgente o fortalecimento de políticas públicas baseadas em equidade."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1574,16 +1248,7 @@
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
           "icone": "fas fa-lungs",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As enchentes, inundações e tempestades chuvosas estão diretamente relacionadas ao agravamento de diversas doenças respiratórias, sobretudo pela proliferação de mofo em ambientes úmidos e pela exposição a poluentes atmosféricos. Durante e após enchentes, há um aumento significativo da presença de partículas finas (PM2.5), que são conhecidas por agravar condições respiratórias crônicas. O mofo formado após enchentes ou umidade excessiva pode causar infecções micóticas das vias aéreas, assim como aumentar o risco de pneumonia e infecções respiratórias agudas, especialmente quando há contaminação da água e do ambiente por patógenos. Esses impactos são agravados por condições de vida precárias durante e após os eventos, incluindo situações de aglomeração, falta de ventilação e exposição direta à água contaminada das enchentes, que pode estar carregando microrganismos prejudiciais à saúde respiratória.",
-                "<b>Populações em maior risco:</b>",
-                "Crianças e idosos, indivíduos com condições respiratórias pré-existentes e comorbidades. Além disso populações e trabalhadores em abrigos temporários por problemas de ventilação e exposição a patógenos podem também estar mais sujeitas a afecções respiratórias."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1591,14 +1256,7 @@
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
           "icone": "fas fa-kidneys",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As enchentes e inundações estão frequentemente associadas ao aumento do risco de doenças infecciosas, incluindo aquelas transmitidas pela água contaminada ou por vetores, que podem levar a lesões renais agudas. Essa exposição pode resultar em infecções bacterianas, virais ou parasitárias, causas conhecidas de LRA, especialmente em regiões tropicais. Além disso, enchentes e inundações causam frequentemente deslocamento populacional e interrupção no acesso a cuidados médicos essenciais, como o fornecimento de diálise, medicamentos e água potável, o que pode agravar doenças renais preexistentes e aumentar o risco de desidratação e complicações agudas. Os pacientes em diálise ou com transplante renal são especialmente vulneráveis pela sua dependência de infraestruturas tecnológicas complexas, que frequentemente colapsam em situações de desastre."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1606,16 +1264,7 @@
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
           "icone": "fas fa-eye",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Durante enchentes e inundações, a exposição à água contaminada pode levar a surtos de conjuntivite hemorrágica, ceratite por micro-organismos oportunistas e retinocoroidite por toxoplasmose. Ao mesmo tempo, doenças transmitidas por vetores, como dengue, zika e chikungunya, podem desencadear complicações oculares como uveíte, retinite e neuropatias ópticas.",
-                "<b>Populações em maior risco:</b>",
-                "Diversos estudos apontam que os efeitos das mudanças climáticas na saúde ocular são amplificados em populações vulneráveis como crianças, idosos e mulheres e em populações vulnerabilizadas, como pessoas negras, comunidades indígenas, populações em situação de rua ou sem acesso a saneamento básico enfrentam riscos desproporcionais. Trabalhadores informais e do campo, pescadores e pessoas que vivem em regiões expostas à poluição do ar, queimadas ou em situação de insegurança hídrica têm maior probabilidade de sofrer agravos oculares relacionados ao ambiente."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1623,14 +1272,7 @@
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
           "icone": "fas fa-hand",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As enchentes e inundações aumentam a prevalência de doenças dermatológicas infecciosas e não infecciosas, como impetigo, leptospirose, dengue, tinea corporis, e condições inflamatórias como dermatite de contato irritativa."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1638,14 +1280,7 @@
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
           "icone": "fas fa-stomach",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As enchentes e inundações podem causar a contaminação das fontes de água com esgoto e outros resíduos, aumentando a exposição a patógenos e, consequentemente, o risco de diarreia e outras doenças."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1653,14 +1288,7 @@
           "slug": "sistema-neurologico",
           "titulo": "Sistema Neurológico",
           "icone": "fas fa-brain",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Após um evento climático extremo, como secas, enchentes e inundações o estresse que gradualmente se instala como resultado de dificuldades econômicas ou deslocamento forçado, pode desencadear sintomas de estresse pós-traumático. Durante esses eventos meteorológicos ocorre comprometimento da qualidade da água para consumo humano, aumentando o risco de contaminações por toxinas ambientais. Além disso, é comum que o acesso a água de má qualidade aumente a ocorrência de doenças de transmissão hídrica. Pessoas já vulnerabilizadas, com condições neurológicas de base, podem estar sob maior risco de sofrerem durante eventos climáticos extremos ou terem seu tratamento e acompanhamento prejudicado após essas situações. Especial atenção deve ser dada a pessoas com doenças demenciais e pessoas em cuidados paliativos que tenham sua mobilidade comprometida ou capacidade de interação social prejudicadas."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1668,16 +1296,7 @@
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
           "icone": "fas fa-head-side-virus",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição a enchentes e inundações está associada a um aumento na prevalência de condições de saúde mental, incluindo Transtorno de Estresse Pós-Traumático (TEPT), depressão e ansiedade. Estressores secundários após enchentes — como deslocamento forçado, dificuldades com indenizações, perdas materiais e descontinuidade dos serviços públicos — intensificam o sofrimento psicossocial das populações afetadas.",
-                "<b>Populações em maior risco:</b>",
-                "Pessoas em situação de vulnerabilidade, pessoas de baixa renda (como pessoas em situação de rua, residentes de áreas de risco), especialmente mulheres em situação de vulnerabilidade, pessoas idosas, pessoas acamadas e em cuidados paliativos, crianças e adolescentes. Em geral, pessoas que podem perder sua moradia e bens ou necessitam migrar durante eventos meteorológicos extremos (Escobar Carías et al., 2022; Nöthling et al., 2024). Populações indígenas, do campo, da água e das florestas também estão em risco, pela possibilidade de perder sua subsistência ou formas de vida."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1686,12 +1305,6 @@
           "titulo": "Saúde Gestacional e Perinatal",
           "icone": "fas fa-baby",
           "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "A exposição a enchentes e inundações está relacionada ao aumento do risco de baixo peso ao nascer e à redução do acesso aos serviços de saúde materno-infantil, cuja oferta pode ser interrompida ou dificultada durante eventos extremos. A interrupção no acompanhamento pré-natal, no parto assistido e no acesso a cuidados neonatais representa um risco adicional para a saúde da gestante e do recém-nascido. Tanto secas quanto enchentes (e ondas de calor) podem contribuir para o aumento da transmissão de doenças infecciosas, como malária e arboviroses, que afetam desproporcionalmente gestantes. A infecção placentária por esses agentes pode levar a complicações como parto prematuro, mortalidade perinatal e baixo peso ao nascer."
-              ]
-            },
             {
               "tipo": "lista",
               "dados": {
@@ -1772,12 +1385,6 @@
           "icone": "fas fa-mosquito",
           "conteudo": [
             {
-              "tipo": "texto",
-              "dados": [
-                "Doenças transmitidas por vetores são causadas por patógenos que dependem de organismos vivos - como mosquitos, flebotomíneos, triatomíneos, moluscos e outros artrópodes - para serem transportados entre humanos, ou de animais para humanos. Essas doenças são sensíveis às variações ambientais e climáticas, o que as torna especialmente relevantes no contexto das mudanças climáticas. Já as arboviroses constituem um grupo específico de doenças vetoriais causadas por vírus transmitidos por artrópodes hematófagos. Para essas doenças não existe tratamentos etiológicos específicos, apenas tratamento de suporte, sendo as medidas de prevenção importantes estratégias de saúde pública para o enfrentamento."
-              ]
-            },
-            {
               "tipo": "lista",
               "dados": {
                 "titulo": "Entre as principais doenças de transmissão vetorial não virais, destacam-se:",
@@ -1808,16 +1415,7 @@
           "slug": "doencas-de-transmissao-hidrico-alimentar",
           "titulo": "Doenças de Transmissão Hídrico Alimentar",
           "icone": "fas fa-tint",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As doenças de transmissão hídrica e alimentar (DTHA) continuam a representar uma contribuição significativa para a carga global de doenças. Esse grupo de doenças pode ser causado por bactérias e suas toxinas, vírus, parasitas intestinais oportunistas e substâncias químicas. A exposição aos agentes e patógenos pode ocorrer por meio da ingestão de água e alimentos contaminados. Dentro das DTHA, as Doenças Diarreias Agudas (DDA) tem destaque especial, sendo apontadas como a segunda principal causa de morte entre crianças com menos de cinco anos segundo a Organização Mundial da Saúde.",
-                "<b>Populações em risco:</b>",
-                "Populações em maior risco de doenças transmitidas por alimentos e pela água incluem crianças pequenas, idosos, gestantes e indivíduos imunocomprometidos e pessoas em situação de vulnerabilidade, inclusive expostas a ambientes com saneamento básico precário."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1825,22 +1423,7 @@
           "slug": "zoonoses-sensiveis-ao-clima",
           "titulo": "Zoonoses sensíveis ao clima",
           "icone": "fas fa-paw",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Dentre as zoonoses, algumas zoonoses têm demonstrado maior relação de alteração no padrão de transmissão devido às mudanças climáticas. Nesse sentido, destacam-se a leptospirose, a febre maculosa, a hantavirose e a doença de chagas.",
-                "<b>Leptospirose</b>",
-                "A leptospirose é uma zoonose de grande relevância em países tropicais, particularmente em áreas urbanas com infraestrutura precária e exposição frequente a enchentes. É causada por bactérias do gênero Leptospira, geralmente transmitidas por meio do contato com água ou solo contaminados pela urina de animais infectados, principalmente roedores. Com as mudanças climáticas, há um aumento na frequência e intensidade de eventos extremos, como chuvas intensas e enchentes, que ampliam o risco de exposição da população humana a ambientes contaminados.",
-                "<b>Hantavirose</b>",
-                "A hantavirose é uma zoonose causada por hantavírus transmitidos por roedores silvestres, por meio do contato com urina, fezes ou saliva contaminadas, principalmente via inalação de aerossóis. Fatores ambientais e climáticos influenciam diretamente a dinâmica populacional de roedores e a taxa de infecção viral em ambientes rurais e silvestres. Estudos longitudinais apontam que alterações na temperatura, umidade e disponibilidade de alimentos — muitas vezes associadas a mudanças climáticas — afetam a densidade de roedores e, consequentemente, o risco de transmissão ao ser humano. O deslocamento de habitats naturais devido a queimadas, enchentes ou alterações no uso da terra pode aproximar esses animais da população humana, elevando os riscos de surtos. Nesse contexto, torna-se imprescindível que os serviços de saúde incorporem critérios ambientais em suas estratégias de prevenção, diagnóstico e manejo de doenças infecciosas emergentes e reemergentes.",
-                "<b>Febre Maculosa</b>",
-                "A Febre Maculosa é uma zoonose grave causada por bactérias do gênero Rickettsia, transmitidas por carrapatos, principalmente Amblyomma sculptum e A. aureolatum. Embora a incidência nacional seja relativamente baixa, a doença apresenta alta letalidade, podendo atingir até 60% em algumas regiões, especialmente quando o diagnóstico é tardio ou o tratamento não é iniciado nos primeiros dias de sintomas. Diversos fatores ambientais e antrópicos favorecem a manutenção do ciclo de transmissão, incluindo a expansão de áreas urbanas sobre habitats naturais, a presença de hospedeiros amplificadores como capivaras e cães em áreas periurbanas, e a circulação dos vetores em ambientes modificados. O calor e umidade aumentam a atividade e sobrevivência dos carrapatos vetores; chuvas intensas e inundações contribuem para o crescimento da vegetação e a presença de hospedeiros, enquanto períodos de seca podem reduzir temporariamente a densidade vetorial.",
-                "<b>Populações em risco:</b>",
-                "Grupos em maior risco incluem moradores de comunidades com deficiência de saneamento básico, pessoas em situação de rua, trabalhadores da limpeza urbana, da construção civil, catadores de materiais recicláveis e trabalhadores da agricultura, pesca e mineração. Esses grupos frequentemente estão expostos a ambientes contaminados por água e solo com urina de roedores infectados, sobretudo durante enchentes e alagamentos, eventos que tendem a se intensificar com as mudanças climáticas. Já a hantavirose ocorre principalmente em zonas rurais, sendo transmitida por roedores silvestres infectados. Populações em maior risco incluem trabalhadores rurais, como cortadores de cana-de-açúcar, agricultores e comunidades indígenas, especialmente em regiões como a Amazônia, Centro-Oeste e Norte do país. A febre maculosa, por sua vez, está relacionada à exposição ocupacional ou recreativa em áreas com presença de carrapatos infectados, frequentemente em locais habitados por capivaras, como margens de rios, represas e áreas verdes urbanas. Profissionais de campo, militares, pescadores, trabalhadores da construção civil e moradores de áreas periurbanas próximas a fragmentos florestais compõem os grupos mais vulneráveis."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1848,14 +1431,7 @@
           "slug": "acidentes-por-animais-peconhentos",
           "titulo": "Acidentes por Animais peçonhentos",
           "icone": "fas fa-spider",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "As mudanças climáticas têm contribuído significativamente para a intensificação dos acidentes por animais peçonhentos no Brasil. Fatores como o aumento das temperaturas médias, chuvas intensas, períodos prolongados de seca e alterações nos habitats naturais favorecem a expansão geográfica e a proliferação de espécies como escorpiões, serpentes e aranhas. Além disso, há evidências de que eventos climáticos extremos — como enchentes, queimadas e desmatamento — estão relacionados ao deslocamento de animais peçonhentos para áreas de maior contato com a população humana."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         },
         {
@@ -1863,14 +1439,7 @@
           "slug": "doencas-de-transmissao-direta-entre-humanos-sensiveis-ao-clima",
           "titulo": "Doenças de Transmissão Direta entre Humanos Sensíveis ao Clima",
           "icone": "fas fa-user-friends",
-          "conteudo": [
-            {
-              "tipo": "texto",
-              "dados": [
-                "Embora tradicionalmente não estejam associadas à dinâmica ecológica dos vetores ou do ambiente, diversas doenças transmitidas diretamente entre pessoas, por via respiratória, fecal-oral, sexual ou vertical, também podem ser influenciadas pelas mudanças climáticas. Fatores como migrações forçadas, insegurança alimentar e hídrica, colapsos nos sistemas de saneamento e saúde pública durante eventos climáticos extremos, e aumento das desigualdades sociais favorecem a disseminação dessas doenças e dificultam seu controle. Nesse sentido, quando em períodos de chuva e/ou frio há maior tendência de aglomeração em ambientes internos, elevando o risco de transmissão, o que tende a se intensificar em eventos climáticos extremos."
-              ]
-            }
-          ],
+          "conteudo": [],
           "pontos": []
         }
       ]
