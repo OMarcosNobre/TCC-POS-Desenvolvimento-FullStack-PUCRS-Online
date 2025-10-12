@@ -1,5 +1,5 @@
 <template>
-  <div v-if="title" class="custom-header border-bottom pb-2 mb-3 d-flex align-items-center">
+  <div v-if="title" class="custom-header border-bottom pb-2 mb-0 d-flex align-items-center">
     <i v-if="icon" :class="[icon, 'me-2']"></i>
     <h4 class="custom-title mb-0 fw-bold">{{ title }}</h4>
   </div>

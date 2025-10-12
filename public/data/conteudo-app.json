@@ -1,9 +1,5 @@
 {
-  "site": {
-    "Nome": "Guia de Mudanças Climáticas e Saúde",
-    "Descricao": "Guia para profissionais de saúde sobre impactos das mudanças climáticas na saúde",
-    "Url": "https://guiadoclima.saude.gov.br/"
-  },
+  "site": {},
   "branding": {
     "Logo": "/images/logo-app.svg",
     "LogoContraste": "/images/logo-app-contraste.svg",
@@ -525,7 +521,15 @@
           "slug": "populacao-em-geral",
           "titulo": "População em Geral",
           "icone": "fas fa-users-medical",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "<b>ORIENTAÇÕES PARA A POPULAÇÃO DE COMO ENFRENTAR OS IMPACTOS DAS MUDANÇAS CLIMÁTICAS NA SAÚDE</b>",
+                "Aqui estão algumas ações para serem utilizadas de forma individual e/ou coletiva para adaptação e mitigação em relação as mudanças climáticas. Lembrando sempre que cada indivíduo, família, comunidade e território apresenta suas especificidades e as ações devem ser inseridas dentro de cada contexto social, cultural e econômico."
+              ]
+            }
+          ],
           "pontos": [
             {
               "id": "cap-2-4-1",
@@ -656,48 +660,12 @@
           "slug": "principais-doencas-e-agravos-relacionados-ao-calor",
           "titulo": "Principais doenças e agravos relacionados ao calor",
           "icone": "fas fa-thermometer-full",
-          "conteudo": [
-            {
-              "tipo": "quadro",
-              "dados": {
-                "titulo": "Quadro 1 - Doenças relacionadas ao calor",
-                "icone": "",
-                "conteudo": [
-                  {
-                    "tipo": "texto",
-                    "dados": [
-                      "O calor pode causar diversas condições de saúde, desde sintomas leves até emergências médicas graves.",
-                      "É importante reconhecer os sinais precoces e tomar medidas preventivas adequadas."
-                    ]
-                  },
-                  {
-                    "tipo": "lista",
-                    "dados": {
-                      "titulo": "",
-                      "itens": [
-                        "Edema por calor: inchaço nas extremidades devido à vasodilatação",
-                        "Cãibras musculares: espasmos dolorosos por desidratação e perda de eletrólitos",
-                        "Rash por calor: erupção cutânea por obstrução dos dutos sudoríparos",
-                        "Síncope por calor: desmaio devido à vasodilatação periférica",
-                        "Exaustão pelo calor: fadiga, náusea, taquicardia, temperatura até 40°C",
-                        "Insolação: emergência médica com temperatura acima de 40°C e alteração mental"
-                      ]
-                    }
-                  }
-                ],
-                "alt": [
-                  "Fonte: Ministério da Saúde",
-                  "Referência: Guia de Práticas Clínicas - 2024",
-                  "Elaboração: Equipe Técnica"
-                ]
-              }
-            }
-          ],
+          "conteudo": [],
           "pontos": [
             {
               "id": "cap-3-1-1",
-              "slug": "doencas-leves-e-moderadas",
-              "titulo": "Doenças Leves e Moderadas",
+              "slug": "doencas-leves",
+              "titulo": "Doenças Leves",
               "icone": "fas fa-temperature-low",
               "conteudo": [
                 {
@@ -718,20 +686,218 @@
             },
             {
               "id": "cap-3-1-2",
-              "slug": "golpe-de-calor",
-              "titulo": "Golpe de Calor",
+              "slug": "doencas-moderadas",
+              "titulo": "Doenças Moderadas",
+              "icone": "fas fa-temperature-low",
+              "conteudo": [
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "",
+                    "itens": []
+                  }
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Exaustão pelo Calor",
+                    "icone": "fas fa-thermometer-empty",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Patofisiologia:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Disfunção termorreguladora leve, hipovolemia com vasoconstrição e hipotensão esplâncnica, disfunção multiorgânica precoce."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Sintomas:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Sede, cefaleia, fadiga, taquicardia, fraqueza, ataxia, síncope, náusea, vômito, diarreia, pele fria e úmida, temperatura central de 38,3 a 40ºC."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Tratamento inicial:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Levar a pessoa para um local fresco e arejado.",
+                            "Posicionar a pessoa em decúbito dorsal.",
+                            "Elevar os membros inferiores.",
+                            "Iniciar o resfriamento em região de dobras.",
+                            "Iniciar reidratação intravenosa ou oral.",
+                            "Se a pessoa não responder às medidas iniciais em até 30 minutos ou tiver piora do quadro, demanda avaliação adicional laboratorial e encaminhamento para emergência."
+                          ]
+                        }
+                      }
+                    ],
+                    "alt": []
+                  }
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Desmaio Relacionado à Atividade Física (Síncope por Calor)",
+                    "icone": "fas fa-thermometer-empty",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Patofisiologia:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Vasodilatação periférica profunda, depleção de volume e diminuição do tônus vasomotor, diminuição do retorno venoso e subsequente síncope ou pré-síncope."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Sintomas:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Tontura, ortostase, perda transitória de consciência imediatamente após interromper a atividade."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Tratamento inicial:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Levar a pessoa para um local fresco e arejado.",
+                            "Posicionar a pessoa em decúbito dorsal.",
+                            "Elevar os membros inferiores.",
+                            "Iniciar a reidratação oral ou intravenosa.",
+                            "Se recuperação prolongada ou fatores de risco cardiovasculares significativos, revisar uso de medicamentos e monitoramento do paciente; considerar, com cautela, a suspensão de substâncias que podem agravar os sintomas."
+                          ]
+                        }
+                      }
+                    ],
+                    "alt": []
+                  }
+                }
+              ],
+              "detalhes": []
+            },
+            {
+              "id": "cap-3-1-3",
+              "slug": "doencas-graves",
+              "titulo": "Doenças Graves",
               "icone": "fas fa-exclamation-triangle",
               "conteudo": [
                 {
                   "tipo": "lista",
                   "dados": {
-                    "titulo": "Sinais e sintomas:",
-                    "itens": [
-                      "Estado mental alterado, convulsões, coma",
-                      "Taquicardia, hipotensão, hiperventilação",
-                      "Temperatura central > 40°C",
-                      "Pele úmida ou seca no colapso"
-                    ]
+                    "titulo": "",
+                    "itens": []
+                  }
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Golpe de Calor",
+                    "icone": "fas fa-thermometer-empty",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Patofisiologia:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Disfunção termorreguladora grave, resultando em extravasamento de endotoxinas, síndrome de resposta inflamatória sistêmica, apoptose celular e disfunção de múltiplos órgãos."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Sintomas:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Estado mental alterado;",
+                            "Convulsões;",
+                            "Coma;",
+                            "Taquicardia;",
+                            "Hipotensão;",
+                            "Hiperventilação;",
+                            "Sudorese (a pele pode estar úmida ou seca no momento do colapso);",
+                            "Temperatura central > 40ºC."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Tratamento inicial:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "É UMA EMERGÊNCIA! Contate SAMU 192 ou serviço de emergência.",
+                            "Gerenciar vias aéreas.",
+                            "Realizar o ABCDE da emergência.",
+                            "Levar a pessoa para um local fresco e arejado.",
+                            "Realizar a imersão do corpo da pessoa em água fria/gelada ou colocar compressas frias em região de dobras.",
+                            "Iniciar reidratação intravenosa.",
+                            "Encaminhar a pessoa para emergência."
+                          ]
+                        }
+                      }
+                    ],
+                    "alt": []
                   }
                 }
               ],
@@ -744,7 +910,14 @@
           "slug": "sistema-cardiovascular",
           "titulo": "Sistema Cardiovascular",
           "icone": "fas fa-heart",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "O calor elevado pode ocasionar uma variedade de síndromes clínicas resultantes da interrupção da termorregulação em pessoas expostas. Essas síndromes variam desde uma gravidade leve como edema pelo calor, até gravidade alta no caso de insolação, com a presença de uma disfunção termorreguladora grave. O estresse por calor pode produzir de sintomas leves a severos, levando inclusive ao coma e morte. Já os sintomas leves incluem edema, cãibras musculares associadas à atividade física (principalmente ao ar livre), e rash por calor (miliária rubra). Os sintomas moderados incluem: colapso ou desmaio relacionado à atividade física (síncope por calor) e estresse por calor (ou exaustão por calor). E como sintoma grave a insolação, que apesar, do nome utilizado ser \"insolação\", a pessoa não precisa, necessariamente, ter sido exposta ao sol, apenas à extremos de temperatura. Além disso, é comum confundir doenças relacionadas ao calor com desidratação, porém, a desidratação pode fazer parte do quadro, mas não é uma entidade nosológica em si."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -752,7 +925,16 @@
           "slug": "sistema-respiratorio",
           "titulo": "Sistema Respiratório",
           "icone": "fas fa-lungs",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Estresse por calor está relacionado a um aumento na mortalidade cardiorrespiratória e esse efeito é agravado pela poluição do ar. As mudanças climáticas aumentam a frequência e a intensidade das ondas de calor e a exposição a índices de calor mais elevados também está correlacionada com um aumento nas hospitalizações e visitas ambulatoriais de pessoas com doenças respiratórias, como asma, bronquite e Doença Pulmonar Obstrutiva Crônica (DPOC), com variações observadas de acordo com o período do ano, idade e etnia. Além disso, a distribuição de pólen pode ser significativamente afetada por ondas de calor, o que, por sua vez, impacta nas doenças respiratórias.",
+                "<b>Populações em risco:</b>",
+                "Crianças e idosos, indivíduos com condições respiratórias pré-existentes e comorbidades estão mais em risco dos efeitos adversos das ondas de calor, por terem menor capacidade de termorregulação. Pessoas em condições de habitação inadequadas, falta de acesso a conforto térmico e que vivem próximo a ilhas urbanas de calor também estão em maior risco."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -760,7 +942,14 @@
           "slug": "sistema-renal",
           "titulo": "Sistema Renal",
           "icone": "fas fa-kidneys",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "A exposição ao calor pode causar danos progressivos aos tecidos renais e contribuir para o risco de doença renal aguda ou crônica através de vários mecanismos patofisiológicos. O estresse por calor atua em diversas vias e de forma mais complexa, a desidratação é um dos efeitos do calor e não uma entidade nosológica em si. O estresse por calor reduz o fluxo sanguíneo renal devido à redistribuição do sangue para a pele para dissipar o calor, o que pode causar isquemia renal e hipóxia, especialmente nos túbulos renais. Isso pode ser exacerbado pela ativação do sistema renina-angiotensina-aldosterona, que ocorre em resposta à hipovolemia induzida pelo calor. Além disso, o aumento da temperatura corporal central pode induzir estresse oxidativo e inflamação nos rins, contribuindo para a lesão tubular. A ativação do sistema imunológico inato, incluindo neutrófilos e macrófagos, também desempenha um papel significativo na lesão renal induzida pelo calor e insolação. a insolação, esta é caracterizada por disfunção do sistema nervoso central e uma temperatura corporal central superior aos valores normais, alcançando temperatura maior que 40°C. Quando o ganho de calor excede a perda de calor (fase não compensatória), a temperatura corporal segue aumentando e desencadeando distúrbios circulatórios, citotoxicidade e respostas inflamatórias mal adaptativas, que induzem disfunção multiorgânica, incluindo lesão renal aguda. Esta insuficiência renal aguda causada por insolação pode evoluir para doença renal crônica. O calor também pode provocar quadros de infecção urinária e urolitíase, o último principalmente através de mecanismos relacionados à desidratação e alterações na composição urinária, em parte devido à desidratação que leva a volumes urinários mais baixos e maior concentração de solutos na urina. Há outras apresentações relacionadas ao estresse pelo calor, incluindo síncope pelo calor, exaustão, fadiga e cãibras pelo calor. Essas condições também podem estar associadas a anormalidades eletrolíticas e lesão renal."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -768,7 +957,14 @@
           "slug": "alteracoes-oftalmologicas",
           "titulo": "Alterações Oftalmológicas",
           "icone": "fas fa-eye",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Altas temperaturas favorecem a evaporação da lágrima e o desenvolvimento ou agravamento da síndrome do olho seco (DED), especialmente em crianças. Além disso, o calor extremo ativa vias inflamatórias, como a HSP90–AKT–NF-κB, provocando dor, vermelhidão e inchaço ocular. O calor também contribui para a recorrência de infecções virais oculares e pode interferir na biomecânica da córnea, afetando a pressão intraocular."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -776,7 +972,14 @@
           "slug": "sistema-tegumentar",
           "titulo": "Sistema Tegumentar",
           "icone": "fas fa-hand",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "A exposição ao calor pode induzir ao excesso de sudorese que se acumula na superfície da pele, o que pode provocar prurido e irritação na pele. A transpiração causada pelo calor e o desequilíbrio de fluidos e eletrólitos podem ser um indutor para agravamento de lesões cutâneas. Na ocorrência de muita perda de água transepidérmica a função da barreira cutânea é interrompida por meio de uma variedade de mecanismos, de modo que a pele ficará mais sensível a estimulantes físicos e químicos. Em situações de aumento de temperatura, associada com maior exposição a raios ultravioletas, deve-se estar atento para condições como eritema solar, queimadura de sol e câncer de pele."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -784,7 +987,16 @@
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
           "icone": "fas fa-stomach",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "O estresse por calor pode comprometer a integridade da barreira epitelial intestinal. Isso ocorre devido à hipertermia e hipóxia, que resultam em redistribuição do fluxo sanguíneo, levando a um \"intestino permeável\". Essa condição permite a translocação de antígenos luminais, endotoxinas e bactérias patogênicas, desencadeando inflamação local e sistêmica. O estresse por calor está associado ainda ao aumento da produção de citocinas pró-inflamatórias e ao estresse oxidativo, que contribuem para a disfunção da barreira intestinal. Do mesmo modo, a insolação está associada a um aumento nos níveis de endotoxinas e citocinas pró-inflamatórias no sangue, o que pode contribuir para a disfunção de múltiplos órgãos. Ainda, sintomas gastrointestinais como náuseas, vômitos e diarreia são comuns em pacientes com insolação e estão associados a piores desfechos clínicos, incluindo maior tempo de internação em unidades de terapia intensiva e aumento da mortalidade.",
+                "<b>Populações em risco:</b>",
+                "Crianças, idosos, pessoas com doenças crônicas, e em situação de vulnerabilidade social. Estudos indicam que crianças, especialmente menores de um ano, são particularmente suscetíveis a infecções gastrointestinais durante ondas de calor, devido à sua menor capacidade de regular a temperatura corporal e à maior exposição a patógenos em ambientes quentes."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -792,7 +1004,14 @@
           "slug": "sistema-neurologico",
           "titulo": "Sistema Neurológico",
           "icone": "fas fa-brain",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "As ondas de calor podem exacerbar várias doenças neurológicas, especialmente aquelas que já comprometem a termorregulação e a função autonômica dos pacientes. Entre as condições mais afetadas estão as doenças neurodegenerativas, como a Doença de Alzheimer, a Doença de Parkinson e as Doenças do Neurônio Motor, incluindo a Esclerose Lateral Amiotrófica (ELA), possivelmente devido ao estresse oxidativo, inflamação e disfunção termorregulatória. As ondas de calor têm sido associadas a um aumento no risco de acidente vascular cerebral (AVC), particularmente o AVC isquêmico."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -800,7 +1019,14 @@
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
           "icone": "fas fa-head-side-virus",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "O calor pode afetar a saúde mental por meio de diversos mecanismos biológicos e sociais, impactando especialmente as populações mais vulneráveis, como pessoas idosas e indivíduos com condições em saúde mental preexistentes. A regulação da temperatura corporal é um processo fisiológico complexo que pode ser prejudicado em ambientes quentes, principalmente entre pacientes com quadros moderados a severos, cuja percepção ambiental pode estar comprometida. Além disso, o uso de psicofármacos, como antipsicóticos e estabilizadores de humor, pode interferir na termorregulação, exacerbando os efeitos adversos do calor. Portanto, é muito importante que os profissionais de saúde estejam atentos às prescrições medicamentosas durante esses episódios. O calor também afeta negativamente a qualidade do sono, fator que agrava sintomas em pessoas com condições em saúde mental, especialmente durante períodos de ondas de calor. Pessoas com demência, incluindo aqueles com doença de Alzheimer, podem apresentar maior agitação, confusão e desorganização cognitiva durante períodos de calor extremo. Entre populações indígenas, os efeitos das mudanças climáticas, incluindo o calor extremo, contribuem para a intensificação de problemas como estresse, ansiedade e depressão."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -808,7 +1034,14 @@
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
           "icone": "fas fa-baby",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "As alterações anatômicas e fisiológicas durante a gestação alteram as respostas termorregulatórias. O aumento do débito cardíaco e do volume plasmático, além do calor gerado pelo metabolismo fetal e depósitos adicionais de gordura, aumentam a vulnerabilidade das gestantes à exposição ao calor, especialmente nos estágios finais da gravidez. Os riscos relacionados ao calor durante a gravidez incluem parto prematuro, natimorto, baixo peso ao nascer (nascidos vivos com menos de 2500g), diabetes mellitus gestacional, ruptura prematura de membranas, anomalias congênitas, aumento de distúrbios hipertensivos e eventos cardiovasculares durante o parto. Essas condições não afetam apenas os resultados da gravidez, mas também têm implicações de longo prazo para parturientes e crianças."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
@@ -816,7 +1049,14 @@
           "slug": "sistema-endocrinologico",
           "titulo": "Sistema Endocrinológico",
           "icone": "fas fa-gland",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "A exposição a temperaturas mais altas, como em ondas de calor, está associado a alterações na regulação hormonal, que podem afetar a termorregulação e aumentar o risco de doenças relacionadas ao calor, especialmente em indivíduos com doenças endócrinas. as mulheres são particularmente vulneráveis, haja vista as mudanças hormonais experienciadas ao longo da vida. O aumento da temperatura média e eventos extremos de calor influenciam a manifestação de sintomas vasomotores e tendem a afetar sintomas relacionados à termorregulação na menopausa."
+              ]
+            }
+          ],
           "pontos": []
         },
         {
