@@ -1815,8 +1815,8 @@
     },
     {
       "id": "cap-9",
-      "slug": "seguranca-alimentar-e-nutricional-e-hidrica",
-      "titulo": "Segurança Alimentar e Nutricional e Hídrica",
+      "slug": "seguranca-alimentar-e-nutricional",
+      "titulo": "Segurança Alimentar e Nutricional",
       "icone": "fas fa-apple-alt",
       "conteudo": [
         {
@@ -2026,8 +2026,8 @@
     },
     {
       "id": "cap-11",
-      "slug": "imunizacoes-e-integridade-da-cadeia-de-frios",
-      "titulo": "Imunizações e Integridade da Cadeia de Frios",
+      "slug": "imunizacoes-e-integridade-da-cadeia-de-frio",
+      "titulo": "Imunizações e Integridade da Cadeia de Frio",
       "icone": "fas fa-syringe",
       "conteudo": [
         {
