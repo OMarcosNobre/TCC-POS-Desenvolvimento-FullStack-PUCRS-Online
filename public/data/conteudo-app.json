@@ -1,5 +1,9 @@
 {
-  "site": {},
+  "site": {
+    "Nome": "Guia de Mudanças Climáticas e Saúde",
+    "Descricao": "Guia para profissionais de saúde sobre impactos das mudanças climáticas na saúde",
+    "Url": "https://guiadoclima.saude.gov.br/"
+  },
   "branding": {
     "Logo": "/images/logo-app.svg",
     "LogoContraste": "/images/logo-app-contraste.svg",
@@ -671,14 +675,171 @@
                 {
                   "tipo": "lista",
                   "dados": {
-                    "titulo": "Doenças de gravidade leve a moderada:",
-                    "itens": [
-                      "<b>Edema por calor:</b> Vasodilatação cutânea, resultando em aumento do líquido intersticial",
-                      "<b>Cãibras musculares:</b> Uso excessivo de músculos devido à atividade física",
-                      "<b>Rash por calor:</b> Vasodilatação dos vasos da pele com dutos sudoríparos obstruídos",
-                      "<b>Síncope por calor:</b> Vasodilatação periférica profunda, depleção de volume",
-                      "<b>Exaustão pelo calor:</b> Disfunção termorreguladora leve, hipovolemia"
-                    ]
+                    "titulo": "",
+                    "itens": []
+                  }
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Cãibras Musculares Associadas à Atividade Física",
+                    "icone": "fas fa-thermometer-empty",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Patofisiologia:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Sintomas:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Edema e ocasionalmente flush facial."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Tratamento inicial:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Levar a pessoa para um local fresco e arejado.",
+                            "Elevar as extremidades inferiores. O uso de diuréticos não é indicado."
+                          ]
+                        }
+                      }
+                    ],
+                    "alt": []
+                  }
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Edema por Calor",
+                    "icone": "fas fa-thermometer-empty",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Patofisiologia:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Uso excessivo de músculos devido à atividade física ou similar, hiperatividade neuromuscular, depleção de líquidos e eletrólitos."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Sintomas:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Espasmos musculares, pele molhada e fria, temperatura corporal normal."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Tratamento inicial:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Levar a pessoa para um local fresco e arejado.",
+                            "Orientar repouso.",
+                            "Realizar a elevação dos membros inferiores, alongamento e massagem.",
+                            "Realizar a reposição de eletrólitos/líquidos por via oral."
+                          ]
+                        }
+                      }
+                    ],
+                    "alt": []
+                  }
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Rash por Calor (Miliária Rubra)",
+                    "icone": "fas fa-thermometer-empty",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Patofisiologia:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Vasodilatação dos vasos da pele com dutos/poros sudoríparos obstruídos; possibilidade de infecção secundária."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Sintomas:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Erupção de pápulas ou pústulas vermelhas, principalmente no pescoço, membros superiores, tronco e virilha."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Tratamento inicial:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Levar a pessoa para um local fresco e arejado.",
+                            "Retirar a roupa da pessoa.",
+                            "Deixar o corpo esfriar por evaporação.",
+                            "Desaconselhar o uso de cremes tópicos."
+                          ]
+                        }
+                      }
+                    ],
+                    "alt": []
                   }
                 }
               ],
