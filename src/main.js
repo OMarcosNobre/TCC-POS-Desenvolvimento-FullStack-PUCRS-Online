@@ -9,8 +9,7 @@ import './assets/styles.css'
 
 // Import services that need to run globally
 import metaService from './services/metaService.js'
-// import pwaService from './services/pwaService.js' // PWA Desativado
-import analyticsService from './services/analyticsService.js'
+import pwaService from './services/pwaService.js'
 
 // Create the Vue app instance
 const app = createApp(App)
@@ -20,8 +19,7 @@ app.use(router)
 
 // Initialize global services before mounting
 metaService.initialize()
-// pwaService.initialize() // PWA Desativado
-analyticsService.initialize()
+pwaService.initialize()
 
 // Mount the app to the DOM
 app.mount('#app')
