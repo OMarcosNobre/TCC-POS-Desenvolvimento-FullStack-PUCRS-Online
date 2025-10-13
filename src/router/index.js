@@ -43,6 +43,12 @@ const router = createRouter({
       name: 'busca',
       component: BuscaView,
       props: route => ({ query: route.query.q })
+    },
+    // Catch-all 404 route
+    {
+      path: '/:pathMatch(.*)*',
+      name: 'NotFound',
+      component: () => import('../views/NotFoundView.vue')
     }
   ],
   scrollBehavior(to, from, savedPosition) {

@@ -1,11 +1,18 @@
 <template>
-  <div v-if="showCookieBar" class="br-cookiebar-custom fixed-bottom p-3 bg-pure-0 shadow-lg">
+  <div v-if="showCookieBar" class="br-cookiebar-custom fixed-bottom p-3 py-4 bg-pure-0 shadow-lg">
     <div class="container-lg d-flex flex-column flex-md-row align-items-center justify-content-between">
-      <p class="br-message text-small mb-3 mb-md-0 me-md-3">
-        Nós utilizamos cookies essenciais e tecnologias semelhantes de acordo com a nossa <a href="https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html" target="_blank" rel="noopener noreferrer" class="br-link">Política de Privacidade</a> e, ao continuar navegando, você concorda com estas condições.
+      <p class="br-message text-small mb-3 mb-md-0 mr-4 me-md-3">
+        <span>
+          Para melhorar a sua experiência na plataforma e prover serviços personalizados, utilizamos cookies. Ao
+          aceitar, você terá acesso a todas as funcionalidades do site.
+          <strong>Se clicar em "Rejeitar Cookies", os cookies que não forem estritamente necessários serão desativados.
+          </strong>
+          Saiba mais em nossa <a href="https://www.gov.br/pt-br/termos-de-uso" target="_blank" rel="noopener noreferrer"
+            class="br-link">Decalaração de Cookies</a>
+        </span>
       </p>
       <div class="d-flex flex-column flex-sm-row">
-        <button class="br-button secondary small mb-2 mb-sm-0 me-sm-3" type="button" @click="rejectCookies">
+        <button class="br-button secondary small mb-2 mr-4 mb-sm-0 me-sm-3" type="button" @click="rejectCookies">
           REJEITAR
         </button>
         <button class="br-button primary small" type="button" @click="acceptCookies">
@@ -52,12 +59,13 @@ const rejectCookies = () => {
   bottom: 0;
   left: 0;
   right: 0;
-  z-index: 1000; /* Garante que esteja acima de outros conteúdos */
+  z-index: 1040; /* Garante que esteja acima de outros conteúdos */
   border-top: 1px solid var(--color-secondary-05);
   padding-top: var(--spacing-scale-2x);
   padding-bottom: var(--spacing-scale-2x);
 }
 .br-cookiebar-custom .br-message {
+  display: block;
   color: var(--color-secondary-08);
 }
 .br-cookiebar-custom .br-link {
@@ -87,4 +95,5 @@ const rejectCookies = () => {
     margin-bottom: 0 !important;
   }
 }
+
 </style>
