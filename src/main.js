@@ -6,6 +6,8 @@ import '@govbr-ds/core/dist/core.min.css';
 import '@govbr-ds/core/dist/core.min.js';
 
 import './assets/styles.css'
+import '@fortawesome/fontawesome-free/css/all.min.css';
+
 
 // Import services that need to run globally
 import metaService from './services/metaService.js'

@@ -9,7 +9,7 @@
 
         <!-- Texto -->
         <div v-if="item.tipo === 'texto'" class="content-item text-content mb-1">
-          <div v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="card-info-text-block">
+          <div v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="card-info-text-block mb-1">
             <p class="mx-0 mb-3 px-0 py-0" v-html="paragrafo"></p>
           </div>
         </div>
@@ -96,8 +96,8 @@
     <template v-for="(item, index) in conteudo" :key="index">
 
       <!-- Texto -->
-      <div v-if="item.tipo === 'texto'" class="content-item text-content mb-1">
-        <div v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="card-info-text-block">
+      <div v-if="item.tipo === 'texto'" class="content-item text-content mb-1 mt-3">
+        <div v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="card-info-text-block mb-1">
           <p class="mx-0 mb-0 px-0 py-0" v-html="paragrafo"></p>
         </div>
       </div>

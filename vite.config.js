@@ -41,6 +41,12 @@ export default defineConfig({
             purpose: 'any maskable'
           }
         ]
+      },
+      workbox: {
+        // Add all assets, including fonts, to the precache
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,gif,woff,woff2,ttf,eot}'],
+        // Fallback for navigation requests (for SPAs)
+        navigateFallback: '/index.html'
       }
     })
   ],
