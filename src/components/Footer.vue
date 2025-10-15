@@ -3,27 +3,25 @@
     <div class="container-lg">
       <div class="d-sm-block">
         <div class="row align-items-end justify-content-between pt-0 pb-5">
-          <a href="https://www.saude.gov.br" 
-             target="_blank" 
-             rel="noopener noreferrer" 
-             class="logo-footer-gov col assigns text-center text-md-right">
+          <a href="https://www.saude.gov.br" target="_blank" rel="noopener noreferrer"
+            class="logo-footer-gov col assigns text-center text-md-right">
             <!-- Marca normal -->
-            <img class="footer-logo normal-logo" 
-                 src="/images/Nova-marca-Gov+Saude-Ago-25-colorida-padrao.png" 
-                 alt="Ministério da Saúde" />
-            
+            <img class="footer-logo normal-logo" src="/images/Nova-marca-Gov+Saude-Ago-25-colorida-padrao.png"
+              alt="Ministério da Saúde" />
+
             <!-- Marca alto contraste -->
-            <img class="footer-logo high-contrast-logo" 
-                 src="/images/Nova-marca-Gov+Saude-Ago-25-mono-branca.png" 
-                 alt="Ministério da Saúde - Alto Contraste" />
+            <img class="footer-logo high-contrast-logo" src="/images/Nova-marca-Gov+Saude-Ago-25-mono-branca.png"
+              alt="Ministério da Saúde - Alto Contraste" />
           </a>
         </div>
       </div>
     </div>
     <div class="orange w-100 p-0 m-0">
       <div class="info">
-        <div class="text-down-01 text-medium py-2">Texto destinado a exibição de informações relacionadas
-          à&nbsp;<strong>licença de uso.</strong></div>
+        <div class="text-down-01 text-medium py-2">
+          Todo o conteúdo deste site está publicado sob a licença <strong><a rel="license" href="https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR">Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada</a>.
+          </strong>
+        </div>
       </div>
     </div>
   </footer>

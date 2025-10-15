@@ -8,9 +8,9 @@
       <template v-for="(item, index) in conteudo" :key="index">
 
         <!-- Texto -->
-        <div v-if="item.tipo === 'texto'" class="content-item text-content mb-1">
+        <div v-if="item.tipo === 'texto'" class="content-item text-content sus-card-info my-1">
           <div v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="card-info-text-block mb-1">
-            <p class="mx-0 mb-3 px-0 py-0" v-html="paragrafo"></p>
+            <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
           </div>
         </div>
 
@@ -20,9 +20,9 @@
             :alt="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')"
             class="img-fluid rounded shadow"
             :aria-label="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')" />
-          
+
           <div v-if="item.dados.alt && (Array.isArray(item.dados.alt) ? item.dados.alt.length > 0 : item.dados.alt)"
-               class="text-muted text-left mt-2 small">
+            class="text-muted text-left mt-2 small">
             <template v-if="Array.isArray(item.dados.alt)">
               <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
             </template>
@@ -31,8 +31,9 @@
         </div>
 
         <!-- Lista -->
-        <div v-else-if="item.tipo === 'lista' && item.dados.itens && item.dados.itens.length > 0" class="content-item list-content mb-1">
-          <h4 v-if="item.dados.titulo" class="mb-3">{{ item.dados.titulo }}</h4>
+        <div v-else-if="item.tipo === 'lista' && item.dados.itens && item.dados.itens.length > 0"
+          class="content-item list-content my-0 ">
+          <h4 v-if="item.dados.titulo" class="mb-3 mt-0">{{ item.dados.titulo }}</h4>
           <ul class="mb-0">
             <li v-for="(listItem, itemIndex) in item.dados.itens" :key="itemIndex" class="mb-2">
               <p class="mb-0" v-html="listItem"></p>
@@ -71,7 +72,8 @@
             </div>
 
             <!-- Rodapé do Quadro (Fonte/Autor) -->
-            <div v-if="item.dados.alt && item.dados.alt.length > 0" class="quadro-alt border-top pt-2 mt-3 text-muted small">
+            <div v-if="item.dados.alt && item.dados.alt.length > 0"
+              class="quadro-alt border-top pt-2 mt-3 text-muted small">
               <template v-if="Array.isArray(item.dados.alt)">
                 <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
               </template>
@@ -81,7 +83,8 @@
         </div>
 
         <!-- Tipo desconhecido -->
-        <div v-else-if="!['texto', 'imagem', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)" class="content-item unknown-content mb-1">
+        <div v-else-if="!['texto', 'imagem', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)"
+          class="content-item unknown-content mb-1">
           <div class="alert alert-warning">
             <i class="fas fa-exclamation-triangle me-2"></i>
             Tipo de conteúdo não suportado: {{ item.tipo }}
@@ -108,9 +111,9 @@
           :alt="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')"
           class="img-fluid rounded shadow"
           :aria-label="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')" />
-        
+
         <div v-if="item.dados.alt && (Array.isArray(item.dados.alt) ? item.dados.alt.length > 0 : item.dados.alt)"
-             class="text-muted text-left mt-2 small">
+          class="text-muted text-left mt-2 small">
           <template v-if="Array.isArray(item.dados.alt)">
             <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
           </template>
@@ -119,7 +122,8 @@
       </div>
 
       <!-- Lista b -->
-      <div v-else-if="item.tipo === 'lista' && item.dados.itens && item.dados.itens.length > 0" class="content-item list-content mb-1 mt-0">
+      <div v-else-if="item.tipo === 'lista' && item.dados.itens && item.dados.itens.length > 0"
+        class="content-item list-content mb-1 mt-0">
         <h4 v-if="item.dados.titulo" class="mb-3">{{ item.dados.titulo }}</h4>
         <ul class="mb-0">
           <li v-for="(listItem, itemIndex) in item.dados.itens" :key="itemIndex" class="mb-2">
@@ -159,7 +163,8 @@
           </div>
 
           <!-- Rodapé do Quadro (Fonte/Autor) -->
-          <div v-if="item.dados.alt && item.dados.alt.length > 0" class="quadro-alt border-top pt-2 mt-3 text-muted small">
+          <div v-if="item.dados.alt && item.dados.alt.length > 0"
+            class="quadro-alt border-top pt-2 mt-3 text-muted small">
             <template v-if="Array.isArray(item.dados.alt)">
               <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
             </template>
@@ -169,7 +174,8 @@
       </div>
 
       <!-- Tipo desconhecido -->
-      <div v-else-if="!['texto', 'imagem', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)" class="content-item unknown-content mb-1">
+      <div v-else-if="!['texto', 'imagem', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)"
+        class="content-item unknown-content mb-1">
         <div class="alert alert-warning">
           <i class="fas fa-exclamation-triangle me-2"></i>
           Tipo de conteúdo não suportado: {{ item.tipo }}

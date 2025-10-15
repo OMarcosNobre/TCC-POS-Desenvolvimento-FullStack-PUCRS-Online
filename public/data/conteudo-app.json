@@ -22,13 +22,12 @@
     "Keywords": "mudanças climáticas, saúde, meio ambiente, sustentabilidade, SUS"
   },
   "capa": {
-    "titulo": "Guia de Mudanças Climáticas",
+    "titulo": "Guia de Mudanças Climáticas e Saúde",
     "conteudo": [
       {
         "tipo": "texto",
         "dados": [
-          "Que bom ter você aqui!",
-          "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. Vamos fortalecer o cuidado com a saúde da população e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
+          "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. E para você cidadão(ã), o aplicativo apresenta orientações de como enfrentar os impactos dessas mudanças. Vamos fortalecer o cuidado com a sua saúde e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
         ]
       },
       {
@@ -43,8 +42,8 @@
   "capitulos": [
     {
       "id": "cap-1",
-      "slug": "equidade-em-saude-e-mudancas-climaticas",
-      "titulo": "Equidade em Saúde e Mudanças Climáticas",
+      "slug": "equidade-em-saude-em-genero-e-mudancas-climaticas",
+      "titulo": "Equidade em Saúde em Gênero e mudanças climáticas",
       "icone": "fas fa-users",
       "conteudo": [
         {
@@ -58,6 +57,8 @@
             "Ainda hoje a estrutura racista da nossa sociedade, mantém pessoas negras, indígenas, moradoras de áreas periféricas, pessoas em situação de rua e em outras condições de vulnerabilidade vivendo, em sua maioria, em áreas de maior risco de enchentes, deslizamentos de terra, falta de acesso à água potável e ao saneamento básico etc. São essas também as populações mais afetadas pelos impactos das mudanças climáticas, embora não sejam as principais responsáveis pela sua intensificação (Invivo, 2022).",
             "<h4>Gênero e mudanças climáticas</h4>",
             "Normas sociais, papeis atribuídos e relações de gênero, influenciam de forma decisiva tanto a vulnerabilidade, quanto a capacidade adaptativa, frente aos impactos das mudanças climáticas na saúde. A crise climática, associada ao aprofundamento das desigualdades sociais, é resultado direto da ação humana e da persistência de estruturas históricas de opressão, como o racismo e o colonialismo (Weaver; Gad; Zota, 2023).",
+            "As mulheres representam cerca de 70% dos 1,3 bilhões de pessoas que vivem atualmente em situação de extrema pobreza, e estão desproporcionalmente expostas os efeitos adversos das mudanças climáticas.",
+            "As mudanças climáticas também amplificam riscos à saúde de pessoas pertencentes a minorias sexuais e de gênero devido à discriminação institucionalizada, ao estigma e à violência de gênero, sobretudo em contextos de deslocamento, emergência humanitária e insegurança alimentar (Kilpatrick et al., 2024; Simmonds et al., 2022).",
             "<b>Vulnerabilidades intrínsecas</b>, associadas a características biológicas, fisiológicas, etárias ou individuais como crianças, gestantes, idosos e pessoas com doenças crônicas ou deficiência, que aumentam a suscetibilidade aos impactos climáticos.",
             "<b>Vulnerabilidades socialmente produzidas</b>, que caracterizam grupos vulnerabilizados, aqueles submetidos a condições historicamente construídas de desigualdade, exclusão e opressão. Nesse caso, a vulnerabilidade não está no indivíduo, mas em seu contexto social, político e econômico."
           ]
@@ -270,7 +271,7 @@
                     "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
                     "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
                     "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
-                    "Reduzir a peada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
+                    "Reduzir a pegada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
                     "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
                   ]
                 }
@@ -654,7 +655,7 @@
         {
           "tipo": "texto",
           "dados": [
-            "Capítulo sobre os efeitos do calor extremo na saúde por sistemas orgânicos."
+            "Episódios de calor extremo estão mais intensos e frequentes, elevando o risco de direto à saúde além de agravar doenças cardiovasculares, respiratórias e renais. O calor extremo afeta especialmente crianças, idosos, gestantes e pessoas com condições crônicas. Este módulo apresenta os efeitos das altas temperaturas sobre o organismo e medidas práticas de prevenção e cuidado para profissionais e serviços de saúde."
           ]
         }
       ],
@@ -668,21 +669,14 @@
           "pontos": [
             {
               "id": "cap-3-1-1",
-              "slug": "doencas-leves",
-              "titulo": "Doenças Leves",
+              "slug": "leves",
+              "titulo": "Leves",
               "icone": "fas fa-temperature-low",
               "conteudo": [
                 {
-                  "tipo": "lista",
-                  "dados": {
-                    "titulo": "",
-                    "itens": []
-                  }
-                },
-                {
                   "tipo": "quadro",
                   "dados": {
-                    "titulo": "Cãibras Musculares Associadas à Atividade Física",
+                    "titulo": "Edema por calor",
                     "icone": "fas fa-thermometer-empty",
                     "conteudo": [
                       {
@@ -690,6 +684,15 @@
                         "dados": [
                           "<b>Patofisiologia:</b>"
                         ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Vasodilatação cutânea, resultando em aumento do líquido intersticial."
+                          ]
+                        }
                       },
                       {
                         "tipo": "texto",
@@ -717,8 +720,9 @@
                         "dados": {
                           "titulo": "",
                           "itens": [
-                            "Levar a pessoa para um local fresco e arejado.",
-                            "Elevar as extremidades inferiores. O uso de diuréticos não é indicado."
+                            "1. Levar a pessoa para um local fresco e arejado.",
+                            "2. Elevar as extremidades inferiores.",
+                            "O uso de diuréticos não é indicado."
                           ]
                         }
                       }
@@ -729,7 +733,7 @@
                 {
                   "tipo": "quadro",
                   "dados": {
-                    "titulo": "Edema por Calor",
+                    "titulo": "Cãibras musculares associadas à atividade física (principalmente ao ar livre)",
                     "icone": "fas fa-thermometer-empty",
                     "conteudo": [
                       {
@@ -773,10 +777,10 @@
                         "dados": {
                           "titulo": "",
                           "itens": [
-                            "Levar a pessoa para um local fresco e arejado.",
-                            "Orientar repouso.",
-                            "Realizar a elevação dos membros inferiores, alongamento e massagem.",
-                            "Realizar a reposição de eletrólitos/líquidos por via oral."
+                            "1. Levar a pessoa para um local fresco e arejado.",
+                            "2. Orientar repouso.",
+                            "3. Realizar a elevação dos membros inferiores, alongamento e massagem.",
+                            "4. Realizar a reposição de eletrólitos/líquidos por via oral."
                           ]
                         }
                       }
@@ -787,7 +791,7 @@
                 {
                   "tipo": "quadro",
                   "dados": {
-                    "titulo": "Rash por Calor (Miliária Rubra)",
+                    "titulo": "Rash por calor (miliária rubra)",
                     "icone": "fas fa-thermometer-empty",
                     "conteudo": [
                       {
@@ -831,10 +835,10 @@
                         "dados": {
                           "titulo": "",
                           "itens": [
-                            "Levar a pessoa para um local fresco e arejado.",
-                            "Retirar a roupa da pessoa.",
-                            "Deixar o corpo esfriar por evaporação.",
-                            "Desaconselhar o uso de cremes tópicos."
+                            "1. Levar a pessoa para um local fresco e arejado.",
+                            "2. Retirar a roupa da pessoa.",
+                            "3. Deixar o corpo esfriar por evaporação.",
+                            "4. Desaconselhar o uso de cremes tópicos."
                           ]
                         }
                       }
@@ -847,15 +851,67 @@
             },
             {
               "id": "cap-3-1-2",
-              "slug": "doencas-moderadas",
-              "titulo": "Doenças Moderadas",
+              "slug": "moderadas",
+              "titulo": "Moderadas",
               "icone": "fas fa-temperature-low",
               "conteudo": [
                 {
-                  "tipo": "lista",
+                  "tipo": "quadro",
                   "dados": {
-                    "titulo": "",
-                    "itens": []
+                    "titulo": "Desmaio Relacionado à Atividade Física (Síncope por Calor)",
+                    "icone": "fas fa-thermometer-empty",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Patofisiologia:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Vasodilatação periférica profunda, depleção de volume e diminuição do tônus vasomotor, diminuição do retorno venoso e subsequente síncope ou pré-síncope."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Sintomas:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Tontura, ortostase, perda transitória de consciência imediatamente após interromper a atividade."
+                          ]
+                        }
+                      },
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Tratamento inicial:</b>"
+                        ]
+                      },
+                      {
+                        "tipo": "lista",
+                        "dados": {
+                          "titulo": "",
+                          "itens": [
+                            "Levar a pessoa para um local fresco e arejado.",
+                            "Posicionar a pessoa em decúbito dorsal.",
+                            "Elevar os membros inferiores.",
+                            "Iniciar a reidratação oral ou intravenosa.",
+                            "Se recuperação prolongada ou fatores de risco cardiovasculares significativos, revisar uso de medicamentos e monitoramento do paciente; considerar, com cautela, a suspensão de substâncias que podem agravar os sintomas."
+                          ]
+                        }
+                      }
+                    ],
+                    "alt": []
                   }
                 },
                 {
@@ -917,73 +973,14 @@
                     ],
                     "alt": []
                   }
-                },
-                {
-                  "tipo": "quadro",
-                  "dados": {
-                    "titulo": "Desmaio Relacionado à Atividade Física (Síncope por Calor)",
-                    "icone": "fas fa-thermometer-empty",
-                    "conteudo": [
-                      {
-                        "tipo": "texto",
-                        "dados": [
-                          "<b>Patofisiologia:</b>"
-                        ]
-                      },
-                      {
-                        "tipo": "lista",
-                        "dados": {
-                          "titulo": "",
-                          "itens": [
-                            "Vasodilatação periférica profunda, depleção de volume e diminuição do tônus vasomotor, diminuição do retorno venoso e subsequente síncope ou pré-síncope."
-                          ]
-                        }
-                      },
-                      {
-                        "tipo": "texto",
-                        "dados": [
-                          "<b>Sintomas:</b>"
-                        ]
-                      },
-                      {
-                        "tipo": "lista",
-                        "dados": {
-                          "titulo": "",
-                          "itens": [
-                            "Tontura, ortostase, perda transitória de consciência imediatamente após interromper a atividade."
-                          ]
-                        }
-                      },
-                      {
-                        "tipo": "texto",
-                        "dados": [
-                          "<b>Tratamento inicial:</b>"
-                        ]
-                      },
-                      {
-                        "tipo": "lista",
-                        "dados": {
-                          "titulo": "",
-                          "itens": [
-                            "Levar a pessoa para um local fresco e arejado.",
-                            "Posicionar a pessoa em decúbito dorsal.",
-                            "Elevar os membros inferiores.",
-                            "Iniciar a reidratação oral ou intravenosa.",
-                            "Se recuperação prolongada ou fatores de risco cardiovasculares significativos, revisar uso de medicamentos e monitoramento do paciente; considerar, com cautela, a suspensão de substâncias que podem agravar os sintomas."
-                          ]
-                        }
-                      }
-                    ],
-                    "alt": []
-                  }
                 }
               ],
               "detalhes": []
             },
             {
               "id": "cap-3-1-3",
-              "slug": "doencas-graves",
-              "titulo": "Doenças Graves",
+              "slug": "graves",
+              "titulo": "Graves",
               "icone": "fas fa-exclamation-triangle",
               "conteudo": [
                 {
@@ -1107,7 +1104,7 @@
             {
               "tipo": "texto",
               "dados": [
-                "A exposição ao calor pode causar danos progressivos aos tecidos renais e contribuir para o risco de doença renal aguda ou crônica através de vários mecanismos patofisiológicos. O estresse por calor atua em diversas vias e de forma mais complexa, a desidratação é um dos efeitos do calor e não uma entidade nosológica em si. O estresse por calor reduz o fluxo sanguíneo renal devido à redistribuição do sangue para a pele para dissipar o calor, o que pode causar isquemia renal e hipóxia, especialmente nos túbulos renais. Isso pode ser exacerbado pela ativação do sistema renina-angiotensina-aldosterona, que ocorre em resposta à hipovolemia induzida pelo calor. Além disso, o aumento da temperatura corporal central pode induzir estresse oxidativo e inflamação nos rins, contribuindo para a lesão tubular. A ativação do sistema imunológico inato, incluindo neutrófilos e macrófagos, também desempenha um papel significativo na lesão renal induzida pelo calor e insolação. a insolação, esta é caracterizada por disfunção do sistema nervoso central e uma temperatura corporal central superior aos valores normais, alcançando temperatura maior que 40°C. Quando o ganho de calor excede a perda de calor (fase não compensatória), a temperatura corporal segue aumentando e desencadeando distúrbios circulatórios, citotoxicidade e respostas inflamatórias mal adaptativas, que induzem disfunção multiorgânica, incluindo lesão renal aguda. Esta insuficiência renal aguda causada por insolação pode evoluir para doença renal crônica. O calor também pode provocar quadros de infecção urinária e urolitíase, o último principalmente através de mecanismos relacionados à desidratação e alterações na composição urinária, em parte devido à desidratação que leva a volumes urinários mais baixos e maior concentração de solutos na urina. Há outras apresentações relacionadas ao estresse pelo calor, incluindo síncope pelo calor, exaustão, fadiga e cãibras pelo calor. Essas condições também podem estar associadas a anormalidades eletrolíticas e lesão renal."
+                "A exposição ao calor pode causar danos progressivos aos tecidos renais e contribuir para o risco de doença renal aguda ou crônica através de vários mecanismos patofisiológicos. O estresse por calor atua em diversas vias e de forma mais complexa, a desidratação é um dos efeitos do calor e não uma entidade nosológica em si. O estresse por calor reduz o fluxo sanguíneo renal devido à redistribuição do sangue para a pele para dissipar o calor, o que pode causar isquemia renal e hipóxia, especialmente nos túbulos renais. Isso pode ser exacerbado pela ativação do sistema renina-angiotensina-aldosterona, que ocorre em resposta à hipovolemia induzida pelo calor. Além disso, o aumento da temperatura corporal central pode induzir estresse oxidativo e inflamação nos rins, contribuindo para a lesão tubular. A ativação do sistema imunológico inato, incluindo neutrófilos e macrófagos, também desempenha um papel significativo na lesão renal induzida pelo calor e insolação. A insolação, esta é caracterizada por disfunção do sistema nervoso central e uma temperatura corporal central superior aos valores normais, alcançando temperatura maior que 40°C. Quando o ganho de calor excede a perda de calor (fase não compensatória), a temperatura corporal segue aumentando e desencadeando distúrbios circulatórios, citotoxicidade e respostas inflamatórias mal adaptativas, que induzem disfunção multiorgânica, incluindo lesão renal aguda. Esta insuficiência renal aguda causada por insolação pode evoluir para doença renal crônica. O calor também pode provocar quadros de infecção urinária e urolitíase, o último principalmente através de mecanismos relacionados à desidratação e alterações na composição urinária, em parte devido à desidratação que leva a volumes urinários mais baixos e maior concentração de solutos na urina. Há outras apresentações relacionadas ao estresse pelo calor, incluindo síncope pelo calor, exaustão, fadiga e cãibras pelo calor. Essas condições também podem estar associadas a anormalidades eletrolíticas e lesão renal."
               ]
             }
           ],
@@ -1147,7 +1144,7 @@
           "id": "cap-3-7",
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
-          "icone": "fas fa-toilet",
+          "icone": "fas fa-plus-square",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1179,7 +1176,7 @@
           "id": "cap-3-9",
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
-          "icone": "fas fa-head-side-virus",
+          "icone": "fas fa-users",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1194,7 +1191,7 @@
           "id": "cap-3-10",
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
-          "icone": "fas fa-baby",
+          "icone": "fas fa-female",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1209,13 +1206,29 @@
           "id": "cap-3-11",
           "slug": "sistema-endocrinologico",
           "titulo": "Sistema Endocrinológico",
-          "icone": "fas fa-gland",
+          "icone": "fas fa-plus-square",
           "conteudo": [
             {
               "tipo": "texto",
               "dados": [
-                "A exposição a temperaturas mais altas, como em ondas de calor, está associado a alterações na regulação hormonal, que podem afetar a termorregulação e aumentar o risco de doenças relacionadas ao calor, especialmente em indivíduos com doenças endócrinas. as mulheres são particularmente vulneráveis, haja vista as mudanças hormonais experienciadas ao longo da vida. O aumento da temperatura média e eventos extremos de calor influenciam a manifestação de sintomas vasomotores e tendem a afetar sintomas relacionados à termorregulação na menopausa."
+                "A exposição a temperaturas mais altas, como em ondas de calor, está associado a alterações na regulação hormonal, que podem afetar a termorregulação e aumentar o risco de doenças relacionadas ao calor, especialmente em indivíduos com doenças endócrinas. As mulheres são particularmente vulneráveis, haja vista as mudanças hormonais experienciadas ao longo da vida. O aumento da temperatura média e eventos extremos de calor influenciam a manifestação de sintomas vasomotores e tendem a afetar sintomas relacionados à termorregulação na menopausa."
               ]
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "O impacto dos micro e nanoplásticos",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Os derivados do plástico representam um problema crescente tanto para a saúde humana quanto para as mudanças climáticas, uma vez que estão intrinsecamente ligados à cadeia de produção do petróleo e têm baixas taxas de reciclagem. No Brasil, apenas 23% dos plásticos são reciclados, contribuindo para o acúmulo de resíduos no meio ambiente (ABREMA, 2024). A presença disseminada de microplásticos já se configura como uma preocupação ambiental global, suscitando questionamentos sobre sua ocorrência no corpo humano e seus potenciais efeitos nocivos à saúde (Amato-Lourenço et al., 2024; Eberhard et al., 2024; Emenike et al., 2023; Li et al., 2024; Marfella et al., 2024). Esses pequenos fragmentos de plástico, com menos de 5 milímetros (microplásticos) e menores que 100 nanômetros (nanoplásticos), têm a capacidade de entrar no corpo humano de diversas formas e causar danos à saúde. Embora muitos desses riscos ainda estejam sendo investigados, a crescente evidência científica aponta para uma série de possíveis efeitos adversos. A toxicidade dos micro e nanoplásticos parece depender de fatores como o tamanho das partículas, a concentração, a forma, a carga superficial e os poluentes associados (Xu et al., 2022). Estudos indicam que os micro e nanoplásticos podem atravessar barreiras biológicas, como a placentária e a hematoencefálica, potencialmente causando toxicidade citotóxica, neurotóxica, reprodutiva e de desenvolvimento (Chakraborty et al., 2024). A inalação e a ingestão dos microplásticos e a sua identificação em diversos sistemas do corpo humano. Evidências científicas já mostraram a presença de microplásticos no sistema pulmonar (Amato-Lourenço et al., 2021), nervoso (Amato-Lourenço et al., 2024), cardiovascular (Marfella et al., 2024), digestório (Horvatits et al., 2022) e reprodutor (Halfar et al., 2023; Montano et al., 2023; Ragusa et al., 2021)). Além disso, partículas de microplásticos foram detectadas na placenta e no líquido amniótico, onde estudos recentes começam a esclarecer os mecanismos de translocação e os possíveis impactos biológicos associados. Entre as consequências já observadas destacam-se processos inflamatórios e a contribuição para a formação de ateromas e placas arteriais, agravando os riscos cardiovasculares (Marfella et al., 2024)."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
             }
           ],
           "pontos": []
@@ -1227,13 +1240,45 @@
           "icone": "fas fa-bullhorn",
           "conteudo": [
             {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Cuidados dos ambientes escolares em vigência de uma onda de calor",
+                "icone": "fas fa-graduation-cap",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Caso não haja aclimatação em ambiente escolar, deve-se proteger as crianças das ondas de calor e evitar, se possível, as atividades escolares até o fim da onda de calor, considerando os riscos de exposição a ambientes sem aclimatação a depender do território. Se houver aclimatação é importante a realização de atividades teóricas e práticas em ambientes climatizados, bem como a disponibilidade de pontos de hidratação e a flexibilização ao uso de roupas mais frescas e leves."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Cuidado para os trabalhadores na vigência de uma onda de calor",
+                "icone": "fas fa-hard-hat",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Deve-se fornecer espaços adequados para os funcionários realizarem as pausas necessárias em locais com sombra, climatizados, com menor temperatura e com fonte de hidratação. Deve-se considerar a flexibilização de horários e funções de trabalho a pessoas que não podem ficar expostas ao sol devido a comorbidades de saúde, como quadros renais e outras condições crônicas sensíveis ao calor. Bem como a revisão pelos órgãos competentes das regras de exposição ao calor incluindo trabalhos em áreas externas e pessoas que possam estar em risco"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
               "tipo": "lista",
               "dados": {
                 "titulo": "Durante os períodos de calor intenso, é importante adotar medidas que ajudem a proteger a saúde de toda a comunidade. Abaixo, algumas orientações para calor extremo:",
                 "itens": [
                   "Em casa: abra as janelas no início da manhã e à noite para deixar o ar mais fresco circular. Durante o dia, mantenha cortinas ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora. (Veja recomendação adequada em caso de elevada poluição do ar quando incêndio florestal e queimada)",
                   "Hidrate-se bem: beba líquidos com frequência, mesmo sem sentir sede. Prefira água ou sucos naturais, evitando bebidas alcoólicas ou com muito açúcar. A recomendação mínima é de 2 litros por dia.",
-                  "Vista-se com conforto: use roupas leves, largas e de cores claras sempre que possível Tecidos naturais como o algodão ajudam o corpo a respirar melhor. Evitar roupas sintéticas e manter a pele hidratada.",
+                  "Vista-se com conforto: use roupas leves, largas e de cores claras sempre que possível. Tecidos naturais como o algodão ajudam o corpo a respirar melhor. Evitar roupas sintéticas e manter a pele hidratada.",
                   "Refresque o corpo: tome banhos frios durante o dia, principalmente antes de dormir.",
                   "Alimente-se de forma leve: sempre que puder escolher prefira refeições frescas e naturais, como frutas, legumes e saladas.",
                   "Cuide de quem mais precisa: identifique pessoas próximas que estejam em maior risco - como pessoas idosas, crianças, gestantes, pessoas com deficiência ou em situação de rua - e ofereça apoio. (Consulte a seção \"Equidade em Saúde e Mudanças Climáticas\");",
@@ -1258,7 +1303,7 @@
         {
           "tipo": "texto",
           "dados": [
-            "Capítulo sobre os efeitos do frio intenso na saúde por sistemas orgânicos."
+            "As baixas temperaturas aumentam a incidência de doenças respiratórias, cardiovasculares e infecciosas, além de causar hipotermia e agravos em populações vulneráveis e em situação de vulnerabilidade. O frio intenso pode afetar a circulação, o sistema imunológico e a saúde mental, especialmente em pessoas em situação de rua, idosos e crianças. Este módulo reúne orientações sobre os principais riscos à saúde associados ao frio extremo."
           ]
         }
       ],
@@ -1309,7 +1354,7 @@
               "dados": [
                 "A exposição a temperaturas extremamente baixas pode impactar negativamente a função renal, especialmente entre indivíduos com doenças crônicas como diabetes, hipertensão e doença renal crônica (DRC), particularmente abaixo de −1°C . Acredita-se que o frio intenso possa provocar vasoconstrição, aumento da pressão arterial e alterações hemodinâmicas que comprometem a perfusão renal, contribuindo para a piora da função renal em indivíduos vulneráveis. Embora os achados sobre o frio ainda não tenham alcançado significância estatística robusta, eles apontam para a necessidade de mais estudos e de estratégias de monitoramento da função renal durante períodos de frio extremo.",
                 "<b>Populações em risco:</b>",
-                "Pacientes em diálise, idosos (principalmente aqueles com doença renal crônica), crianças, gestantes, pacientes com comorbidades (especialmente doenças renais, diabetes, doenças cardiovasculares relacionadas), população negra, pessoas em situações de vulnerabilidade social, pessoas acamadas e em cuidados paliativos, trabalhadores expostos às intempéries, inclusive frio (trabalhadores da construção civil, agricultores), pessoas em situação de rua e gestantes. Pessoas em insegurança hídrica e acesso limitado à água potável também podem estar em risco (veja mais na seção \"Segurança alimentar e hídrica\")."
+                "Pacientes em diálise, idosos (principalmente aqueles com doença renal crônica), crianças, gestantes, pacientes com comorbidades (especialmente doenças renais, diabetes, doenças cardiovasculares relacionadas), população negra, pessoas em situações de vulnerabilidade social, pessoas acamadas e em cuidados paliativos, trabalhadores expostos às intempéries, inclusive frio (trabalhadores da construção civil, agricultores), pessoas em situação de rua e gestantes. Pessoas em insegurança hídrica e acesso limitado à água potável também podem estar em risco (Veja mais na seção: Segurança Alimentar e Nutricional)."
               ]
             }
           ],
@@ -1364,7 +1409,7 @@
           "id": "cap-4-7",
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
-          "icone": "fas fa-head-side-virus",
+          "icone": "fas fa-users",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1380,7 +1425,7 @@
           "id": "cap-4-8",
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
-          "icone": "fas fa-baby",
+          "icone": "fas fa-female",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1430,7 +1475,7 @@
         {
           "tipo": "texto",
           "dados": [
-            "Capítulo sobre os efeitos da poluição do ar na saúde por sistemas orgânicos."
+            "A poluição atmosférica é um dos principais determinantes ambientais da saúde e tende a se agravar com o aumento das queimadas, do uso de combustíveis fósseis e das mudanças climáticas. A exposição a partículas e gases tóxicos afeta especialmente os sistemas respiratório e cardiovascular, agravando doenças como asma, DPOC, infarto e AVC. Este módulo apresenta os efeitos da poluição do ar sobre o organismo e orientações para reduzir a exposição e proteger grupos mais vulneráveis e vulnerabilizados."
           ]
         }
       ],
@@ -1536,7 +1581,7 @@
           "id": "cap-5-7",
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
-          "icone": "fas fa-head-side-virus",
+          "icone": "fas fa-users",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1551,7 +1596,7 @@
           "id": "cap-5-8",
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
-          "icone": "fas fa-baby",
+          "icone": "fas fa-female",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1566,7 +1611,7 @@
           "id": "cap-5-9",
           "slug": "sistema-endocrinologico",
           "titulo": "Sistema Endocrinológico",
-          "icone": "fas fa-gland",
+          "icone": "fas fa-plus-square",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1616,7 +1661,7 @@
         {
           "tipo": "texto",
           "dados": [
-            "Capítulo sobre os efeitos da seca na saúde por sistemas orgânicos."
+            "A redução das chuvas e a escassez de água potável comprometem a higiene, a nutrição e a segurança alimentar, aumentando o risco de doenças infecciosas e agravos por contaminação hídrica. A seca também intensifica a poluição do ar e o estresse térmico, afetando sistemas como o renal, cardiovascular e respiratório. Este módulo aborda os principais impactos e orientações para reduzir os efeitos da falta de água sobre a saúde"
           ]
         }
       ],
@@ -1701,7 +1746,7 @@
           "id": "cap-6-6",
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
-          "icone": "fas fa-toilet",
+          "icone": "fas fa-plus-square",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1731,12 +1776,12 @@
           "id": "cap-6-8",
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
-          "icone": "fas fa-head-side-virus",
+          "icone": "fas fa-users",
           "conteudo": [
             {
               "tipo": "texto",
               "dados": [
-                "A seca, especialmente quando combinada com ondas de calor, tem efeitos significativos sobre a saúde gestacional e perinatal, particularmente em regiões com maior vulnerabilidade socioambiental. Por sua vez, a exposição de gestantes a temperaturas elevadas está associada a desfechos adversos na gestação, como baixo peso ao nascer. Outro fator crítico em períodos de seca é a insegurança alimentar e nutricional, que afeta especialmente mulheres gestantes em situação de vulnerabilidade, comprometendo a diversidade alimentar e a nutrição materna. Além disso, a dificuldade de acesso aos serviços de saúde durante secas prolongadas, sobretudo em regiões que dependem do transporte hidroviário, é um desafio adicional para o cuidado pré-natal e o acompanhamento da gestação de risco."
+                "A seca pode gerar uma ampla gama de efeitos negativos sobre a saúde mental, especialmente em comunidades rurais e agrícolas. Os impactos incluem o aumento de estresse psicológico, podendo gerar sintomas de ansiedade e depressão, aumento no uso de álcool e outras drogas e, em alguns casos, risco de suicídio."
               ]
             }
           ],
@@ -1746,7 +1791,7 @@
           "id": "cap-6-9",
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
-          "icone": "fas fa-baby",
+          "icone": "fas fa-female",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1791,7 +1836,7 @@
         {
           "tipo": "texto",
           "dados": [
-            "Capítulo sobre os efeitos das enchentes e inundações na saúde por sistemas orgânicos."
+            "As enchentes e inundações estão entre os eventos climáticos mais recorrentes e com maior impacto sobre a saúde que tendem a aumentar de intensidade com a mudança do clima. Além dos riscos imediatos de trauma, afogamento e contaminação da água, esses eventos podem desencadear agravos em diferentes sistemas do corpo humano. Este módulo apresenta os principais impactos para orientar a atuação dos profissionais de saúde."
           ]
         }
       ],
@@ -1882,7 +1927,7 @@
           "id": "cap-7-6",
           "slug": "sistema-gastrointestinal",
           "titulo": "Sistema Gastrointestinal",
-          "icone": "fas fa-toilet",
+          "icone": "fas fa-plus-square",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1912,7 +1957,7 @@
           "id": "cap-7-8",
           "slug": "saude-mental",
           "titulo": "Saúde Mental",
-          "icone": "fas fa-head-side-virus",
+          "icone": "fas fa-users",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1929,7 +1974,7 @@
           "id": "cap-7-9",
           "slug": "saude-gestacional-e-perinatal",
           "titulo": "Saúde Gestacional e Perinatal",
-          "icone": "fas fa-baby",
+          "icone": "fas fa-female",
           "conteudo": [
             {
               "tipo": "texto",
@@ -1993,168 +2038,222 @@
         {
           "tipo": "texto",
           "dados": [
-            "Capítulo sobre doenças transmitidas por vetores."
+            "As mudanças climáticas modificam os padrões de ocorrência, distribuição e intensidade das doenças transmissíveis. Este módulo apresenta como os fatores climáticos influenciam a dinâmica de patógenos, vetores e hospedeiros, ampliando o risco de surtos e epidemias. Serão abordadas doenças transmitidas por vetores, água, alimentos e animais peçonhentos, destacando orientações de vigilância e prevenção para os serviços de saúde."
           ]
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Doenças Transmitidas por vetores",
-            "icone": "fas fa-mosquito",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Entre as principais doenças de transmissão vetorial não virais, destacam-se:</b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Malária (transmitida por mosquitos Anopheles);",
-                    "Doença de Chagas (transmitida por triatomíneos);",
-                    "Leishmaniose (transmitida por flebotomíneos);",
-                    "Esquistossomose (transmitida por caramujo)."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Entre as principais arboviroses de importância em saúde pública estão:</b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Dengue, Zika e Chikungunya, cujos vetores são mosquitos das espécies Aedes aegypti e Aedes albopictus;",
-                    "Febre amarela, tendo como principais vetores nas Américas os mosquitos dos gêneros Haemagogus e Sabethes;",
-                    "Febre do Oropouche, transmitida principalmente por insetos da espécie Culicoides paraensis (maruim)."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Populações em maior risco:</b>",
-                  "As populações vulneráveis a doenças transmitidas por vetores no contexto das mudanças climáticas incluem principalmente aquelas em regiões tropicais e subtropicais, onde a transmissão de doenças como dengue, febre amarela, chikungunya, zika e malária é mais alta. As crianças são particularmente vulneráveis devido à sua imaturidade imunológica e dependência de cuidadores, o que pode limitar sua capacidade de resposta a surtos. Ao mesmo tempo, populações em áreas urbanas densamente povoadas enfrentam riscos aumentados devido ao efeito de ilhas de calor urbanas, que podem exacerbar a transmissão de doenças como a dengue."
-                ]
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Doenças de Transmissão Hídrico Alimentar",
-            "icone": "fas fa-tint",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "As doenças de transmissão hídrica e alimentar (DTHA) continuam a representar uma contribuição significativa para a carga global de doenças. Esse grupo de doenças pode ser causado por bactérias e suas toxinas, vírus, parasitas intestinais oportunistas e substâncias químicas. A exposição aos agentes e patógenos pode ocorrer por meio da ingestão de água e alimentos contaminados. Dentro das DTHA, as Doenças Diarreias Agudas (DDA) tem destaque especial, sendo apontadas como a segunda principal causa de morte entre crianças com menos de cinco anos segundo a Organização Mundial da Saúde."
-                ]
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Populações em risco:</b>",
-                  "Populações em maior risco de doenças transmitidas por alimentos e pela água incluem crianças pequenas, idosos, gestantes e indivíduos imunocomprometidos e pessoas em situação de vulnerabilidade, inclusive expostas a ambientes com saneamento básico precário."
-                ]
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Zoonoses sensíveis ao clima",
-            "icone": "fas fa-paw",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "Dentre as zoonoses, algumas zoonoses têm demonstrado maior relação de alteração no padrão de transmissão devido às mudanças climáticas. Nesse sentido, destacam-se a leptospirose, a febre maculosa, a hantavirose e a doença de chagas."
-                ]
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Leptospirose:</b>",
-                  "A leptospirose é uma zoonose de grande relevância em países tropicais, particularmente em áreas urbanas com infraestrutura precária e exposição frequente a enchentes. É causada por bactérias do gênero Leptospira, geralmente transmitidas por meio do contato com água ou solo contaminados pela urina de animais infectados, principalmente roedores. Com as mudanças climáticas, há um aumento na frequência e intensidade de eventos extremos, como chuvas intensas e enchentes, que ampliam o risco de exposição da população humana a ambientes contaminados."
-                ]
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Hantavirose:</b>",
-                  "A hantavirose é uma zoonose causada por hantavírus transmitidos por roedores silvestres, por meio do contato com urina, fezes ou saliva contaminadas, principalmente via inalação de aerossóis. Fatores ambientais e climáticos influenciam diretamente a dinâmica populacional de roedores e a taxa de infecção viral em ambientes rurais e silvestres. Estudos longitudinais apontam que alterações na temperatura, umidade e disponibilidade de alimentos — muitas vezes associadas a mudanças climáticas — afetam a densidade de roedores e, consequentemente, o risco de transmissão ao ser humano. O deslocamento de habitats naturais devido a queimadas, enchentes ou alterações no uso da terra pode aproximar esses animais da população humana, elevando os riscos de surtos. Nesse contexto, torna-se imprescindível que os serviços de saúde incorporem critérios ambientais em suas estratégias de prevenção, diagnóstico e manejo de doenças infecciosas emergentes e reemergentes."
-                ]
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Febre Maculosa:</b>",
-                  "A Febre Maculosa é uma zoonose grave causada por bactérias do gênero Rickettsia, transmitidas por carrapatos, principalmente Amblyomma sculptum e A. aureolatum. Embora a incidência nacional seja relativamente baixa, a doença apresenta alta letalidade, podendo atingir até 60% em algumas regiões, especialmente quando o diagnóstico é tardio ou o tratamento não é iniciado nos primeiros dias de sintomas. Diversos fatores ambientais e antrópicos favorecem a manutenção do ciclo de transmissão, incluindo a expansão de áreas urbanas sobre habitats naturais, a presença de hospedeiros amplificadores como capivaras e cães em áreas periurbanas, e a circulação dos vetores em ambientes modificados. O calor e umidade aumentam a atividade e sobrevivência dos carrapatos vetores; chuvas intensas e inundações contribuem para o crescimento da vegetação e a presença de hospedeiros, enquanto períodos de seca podem reduzir temporariamente a densidade vetorial."
-                ]
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Populações em risco:</b>",
-                  "Grupos em maior risco incluem moradores de comunidades com deficiência de saneamento básico, pessoas em situação de rua, trabalhadores da limpeza urbana, da construção civil, catadores de materiais recicláveis e trabalhadores da agricultura, pesca e mineração. Esses grupos frequentemente estão expostos a ambientes contaminados por água e solo com urina de roedores infectados, sobretudo durante enchentes e alagamentos, eventos que tendem a se intensificar com as mudanças climáticas. Já a hantavirose ocorre principalmente em zonas rurais, sendo transmitida por roedores silvestres infectados. Populações em maior risco incluem trabalhadores rurais, como cortadores de cana-de-açúcar, agricultores e comunidades indígenas, especialmente em regiões como a Amazônia, Centro-Oeste e Norte do país. A febre maculosa, por sua vez, está relacionada à exposição ocupacional ou recreativa em áreas com presença de carrapatos infectados, frequentemente em locais habitados por capivaras, como margens de rios, represas e áreas verdes urbanas. Profissionais de campo, militares, pescadores, trabalhadores da construção civil e moradores de áreas periurbanas próximas a fragmentos florestais compõem os grupos mais vulneráveis."
-                ]
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Acidentes por Animais peçonhentos",
-            "icone": "fas fa-spider",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "As mudanças climáticas têm contribuído significativamente para a intensificação dos acidentes por animais peçonhentos no Brasil. Fatores como o aumento das temperaturas médias, chuvas intensas, períodos prolongados de seca e alterações nos habitats naturais favorecem a expansão geográfica e a proliferação de espécies como escorpiões, serpentes e aranhas. Além disso, há evidências de que eventos climáticos extremos — como enchentes, queimadas e desmatamento — estão relacionados ao deslocamento de animais peçonhentos para áreas de maior contato com a população humana."
-                ]
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Doenças de Transmissão Direta entre Humanos Sensíveis ao Clima",
-            "icone": "fas fa-user-friends",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "Embora tradicionalmente não estejam associadas à dinâmica ecológica dos vetores ou do ambiente, diversas doenças transmitidas diretamente entre pessoas, por via respiratória, fecal-oral, sexual ou vertical, também podem ser influenciadas pelas mudanças climáticas. Fatores como migrações forçadas, insegurança alimentar e hídrica, colapsos nos sistemas de saneamento e saúde pública durante eventos climáticos extremos, e aumento das desigualdades sociais favorecem a disseminação dessas doenças e dificultam seu controle. Nesse sentido, quando em períodos de chuva e/ou frio há maior tendência de aglomeração em ambientes internos, elevando o risco de transmissão, o que tende a se intensificar em eventos climáticos extremos."
-                ]
-              }
-            ],
-            "alt": []
-          }
         }
       ],
-      "secoes": []
+      "secoes": [
+        {
+          "id": "cap-8-1",
+          "slug": "doencas-transmitidas-por-vetores",
+          "titulo": "Doenças Transmitidas por vetores",
+          "icone": "fas fa-mosquito",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Doenças transmitidas por vetores são causadas por patógenos que dependem de organismos vivos - como mosquitos, flebotomíneos, triatomíneos, moluscos e outros artrópodes - para serem transportados entre humanos, ou de animais para humanos. Essas doenças são sensíveis às variações ambientais e climáticas, o que as torna especialmente relevantes no contexto das mudanças climáticas. Já as arboviroses constituem um grupo específico de doenças vetoriais causadas por vírus transmitidos por artrópodes hematófagos. Para essas doenças não existe tratamentos etiológicos específicos, apenas tratamento de suporte, sendo as medidas de prevenção importantes estratégias de saúde pública para o enfrentamento."
+              ]
+            },
+            {
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Entre as principais doenças de transmissão vetorial não virais, destacam-se:",
+                "itens": [
+                  "Malária (transmitida por mosquitos Anopheles);",
+                  "Doença de Chagas (transmitida por triatomíneos);",
+                  "Leishmaniose (transmitida por flebotomíneos);",
+                  "Esquistossomose (transmitida por caramujo)."
+                ]
+              }
+            },
+            {
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Entre as principais arboviroses de importância em saúde pública estão:",
+                "itens": [
+                  "Dengue, Zika e Chikungunya, cujos vetores são mosquitos das espécies Aedes aegypti e Aedes albopictus;",
+                  "Febre amarela, tendo como principais vetores nas Américas os mosquitos dos gêneros Haemagogus e Sabethes;",
+                  "Febre do Oropouche, transmitida principalmente por insetos da espécie Culicoides paraensis (maruim)."
+                ]
+              }
+            },
+            {
+              "tipo": "texto",
+              "dados": [
+                "<h4>Populações em maior risco:</h4>",
+                "As populações vulneráveis a doenças transmitidas por vetores no contexto das mudanças climáticas incluem principalmente aquelas em regiões tropicais e subtropicais, onde a transmissão de doenças como dengue, febre amarela, chikungunya, zika e malária é mais alta. As crianças são particularmente vulneráveis devido à sua imaturidade imunológica e dependência de cuidadores, o que pode limitar sua capacidade de resposta a surtos. Ao mesmo tempo, populações em áreas urbanas densamente povoadas enfrentam riscos aumentados devido ao efeito de ilhas de calor urbanas, que podem exacerbar a transmissão de doenças como a dengue."
+              ]
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "A Doença de Chagas e as Mudanças Climáticas",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Os fatores ambientais influenciam diretamente no ciclo de vida dos triatomíneos, seu comportamento e sua distribuição no território. Notifica-se em território nacional 64 espécies, com ciclos de vida de durações distintas, ecótopos, habitats e distribuição diferentes. A elevação da temperatura leva a maior dispersão dos triatomíneos, ampliando a sua distribuição no território, e encurta os seus ciclos de vida, aumentando o risco de transmissão do Trypanosoma cruzi, uma vez que há um aumento das populações de triatomíneos em um curto período. Em contrapartida, a redução da temperatura aumenta o tempo do ciclo de vida dos triatomíneos.",
+                      "Ademais, o aumento da temperatura e seca em áreas sem abastecimento adequado de água, como o que ocorre em locais com risco de ocorrência de casos agudos, pode impossibilitar as práticas de higiene adequadas, como a lavagem dos frutos consumidos in natura e, assim, aumentar o risco de infecção oral.",
+                      "Considerando que a doença de Chagas é uma condição crônica, que leva aproximadamente 40% dos indivíduos infectados a desenvolverem sinais clínicos com envolvimento cardíaco e/ou digestivo, é importante acompanhar as pessoas com a doença, tendo em vista a fisiopatologia das doenças cardiovasculares em relação aos riscos climáticos, além do impacto na saúde materno-infantil, considerando o contexto da transmissão vertical."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Malária e as Mudanças Climáticas",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "A transmissão da malária é fortemente influenciada por fatores ambientais, especialmente temperatura, umidade e precipitação, que afetam diretamente o ciclo de vida dos mosquitos do gênero Anopheles, vetores do Plasmodium.  O aumento da temperatura acelera o desenvolvimento desses vetores e do parasita em seu interior, reduzindo o período extrínseco de incubação e assim, ampliando o risco de transmissão, inclusive em áreas de maior altitude e regiões anteriormente consideradas não endêmicas (Caminade et al., 2014; Ryan et al., 2019).",
+                      "Outro importante fator relacionado as mudanças climáticas é o risco de introdução, ou reintrodução, da malária em áreas onde a doença historicamente não ocorre ou foi eliminada, como a região extra-amazônica brasileira. O aquecimento global e as alterações nos padrões de precipitação criam condições ambientais favoráveis para a expansão geográfica dos vetores, permitindo que espécies antes restritas à região amazônica se estabeleçam em novas áreas. A convergência entre mudanças climáticas, mobilidade populacional aumentada e presença de vetores receptivos estabelece um cenário de risco crescente para a introdução da malária em regiões anteriormente livres da doença, exigindo vigilância epidemiológica intensificada e estratégias de controle adaptadas a esse novo contexto epidemiológico (Garcia et al., 2022; Ramos et al., 2024).",
+                      "As alterações nos regimes de precipitação e umidade também favorecem a formação e persistência de criadouros, ampliando a distribuição geográfica dos vetores. Na Amazônia brasileira, o desmatamento e as modificações ambientais associadas às mudanças climáticas têm sido correlacionados ao aumento da incidência da malária, em função da transformação dos habitats naturais e da maior exposição de populações humanas vulneráveis (Oliveira-Ferreira et al., 2010).",
+                      "Um aspecto preocupante é a invasão de vetores exóticos, como o Anopheles stephensi espécie originalmente asiática que vem se estabelecendo em regiões urbanas da África e é considerada uma ameaça à saúde pública global. Essa espécie apresenta alta adaptabilidade a ambientes urbanos, utiliza recipientes artificiais para reprodução e demonstra resistência a múltiplos inseticidas, o que dificulta o controle vetorial (Liu et al., 2024; Olatunji et al., 2024; Ryan et al., 2023).",
+                      "Eventos climáticos extremos, como secas prolongadas e enchentes, impactam indiretamente a incidência da malária ao comprometer a capacidade dos sistemas de saúde de implementar ações de prevenção, diagnóstico e tratamento, além de dificultarem o controle vetorial. Esses fatores agravam a vulnerabilidade de populações expostas, sobretudo em áreas remotas e com limitada infraestrutura (WHO, 2023).",
+                      "Compreender os impactos das mudanças climáticas sobre os ciclos biológicos dos vetores e do parasita é essencial para o fortalecimento das estratégias de vigilância e controle. A integração entre políticas ambientais e de saúde pública é cada vez mais necessária para mitigar os efeitos da malária em um contexto de aquecimento global."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "A esquistossomose e as Mudanças Climáticas",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "A esquistossomose é uma importante doença ocupacional, causada pela infecção por Schistosoma mansoni, que tem por vetor caramujos de água doce do gênero Biomphalaria, portanto, o controle das populações de caramujos é fundamental para reduzir o risco de transmissão (De Leo et al., 2020; Glidden et al., 2024).",
+                      "Frequentemente adquirida por meio de atividades em ambientes de água doce, como lavar roupas, pescar ou nadar. O aumento das temperaturas, associado às mudanças climáticas, tende a intensificar o uso recreativo e doméstico de rios, elevando o risco de exposição ao parasita (De Leo et al., 2020; Glidden et al., 2024).",
+                      "As enchentes exercem papel significativo na dispersão das Biomphalaria spp., moluscos vetores da esquistossomose, favorecendo a colonização de novas áreas (De Leo et al., 2020). Esses eventos extremos transportam caramujos infectados para regiões anteriormente não endêmicas e criam condições propícias à sua proliferação, como corpos d’água estagnados com vegetação aquática. A frequência ampliada de contato humano com águas contaminadas durante e após enchentes agrava o risco de infecção (Silva, Andressa Isabela Ferreira Da et al., 2020).",
+                      "Além disso, alterações no curso de rios e a conexão entre habitats promovem a mobilidade dos vetores, tornando fundamental a incorporação da gestão de inundações nas estratégias de vigilância e controle da doença (Glidden et al., 2024).",
+                      "Fatores antrópicos, como urbanização desordenada, desmatamento e práticas agrícolas inadequadas, também influenciam a distribuição dos vetores (Glidden et al., 2024; Scholte et al., 2014). A ausência ou deficiência de sistemas de esgoto, aliada à falta de acesso à água potável e encanada, contribui para o estabelecimento e a persistência de focos de transmissão da esquistossomose (Fonseca et al., 2014; Silva, Andressa Isabela Ferreira Da et al., 2020)."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            }
+          ],
+          "pontos": []
+        },
+        {
+          "id": "cap-8-2",
+          "slug": "doencas-de-transmissao-hidrico-alimentar",
+          "titulo": "Doenças de Transmissão Hídrico Alimentar",
+          "icone": "fas fa-tint",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "As doenças de transmissão hídrica e alimentar (DTHA) continuam a representar uma contribuição significativa para a carga global de doenças. Esse grupo de doenças pode ser causado por bactérias e suas toxinas, vírus, parasitas intestinais oportunistas e substâncias químicas. A exposição aos agentes e patógenos pode ocorrer por meio da ingestão de água e alimentos contaminados. Dentro das DTHA, as Doenças Diarreias Agudas (DDA) tem destaque especial, sendo apontadas como a segunda principal causa de morte entre crianças com menos de cinco anos segundo a Organização Mundial da Saúde.",
+                "<h4>Populações em risco:</h4>",
+                "Populações em maior risco de doenças transmitidas por alimentos e pela água incluem crianças pequenas, idosos, gestantes e indivíduos imunocomprometidos e pessoas em situação de vulnerabilidade, inclusive expostas a ambientes com saneamento básico precário."
+              ]
+            }
+          ],
+          "pontos": []
+        },
+        {
+          "id": "cap-8-3",
+          "slug": "zoonoses-sensiveis-ao-clima",
+          "titulo": "Zoonoses sensíveis ao clima",
+          "icone": "fas fa-paw",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Dentre as zoonoses, algumas zoonoses têm demonstrado maior relação de alteração no padrão de transmissão devido às mudanças climáticas. Nesse sentido, destacam-se a leptospirose, a febre maculosa, a hantavirose e a doença de chagas.",
+                "<h4>Leptospirose:</h4>",
+                "A leptospirose é uma zoonose de grande relevância em países tropicais, particularmente em áreas urbanas com infraestrutura precária e exposição frequente a enchentes. É causada por bactérias do gênero Leptospira, geralmente transmitidas por meio do contato com água ou solo contaminados pela urina de animais infectados, principalmente roedores. Com as mudanças climáticas, há um aumento na frequência e intensidade de eventos extremos, como chuvas intensas e enchentes, que ampliam o risco de exposição da população humana a ambientes contaminados.",
+                "<h4>Hantavirose:</h4>",
+                "A hantavirose é uma zoonose causada por hantavírus transmitidos por roedores silvestres, por meio do contato com urina, fezes ou saliva contaminadas, principalmente via inalação de aerossóis. Fatores ambientais e climáticos influenciam diretamente a dinâmica populacional de roedores e a taxa de infecção viral em ambientes rurais e silvestres. Estudos longitudinais apontam que alterações na temperatura, umidade e disponibilidade de alimentos — muitas vezes associadas a mudanças climáticas — afetam a densidade de roedores e, consequentemente, o risco de transmissão ao ser humano. O deslocamento de habitats naturais devido a queimadas, enchentes ou alterações no uso da terra pode aproximar esses animais da população humana, elevando os riscos de surtos. Nesse contexto, torna-se imprescindível que os serviços de saúde incorporem critérios ambientais em suas estratégias de prevenção, diagnóstico e manejo de doenças infecciosas emergentes e reemergentes.",
+                "<h4>Febre Maculosa:</h4>",
+                "A Febre Maculosa é uma zoonose grave causada por bactérias do gênero Rickettsia, transmitidas por carrapatos, principalmente Amblyomma sculptum e A. aureolatum. Embora a incidência nacional seja relativamente baixa, a doença apresenta alta letalidade, podendo atingir até 60% em algumas regiões, especialmente quando o diagnóstico é tardio ou o tratamento não é iniciado nos primeiros dias de sintomas. Diversos fatores ambientais e antrópicos favorecem a manutenção do ciclo de transmissão, incluindo a expansão de áreas urbanas sobre habitats naturais, a presença de hospedeiros amplificadores como capivaras e cães em áreas periurbanas, e a circulação dos vetores em ambientes modificados. O calor e umidade aumentam a atividade e sobrevivência dos carrapatos vetores; chuvas intensas e inundações contribuem para o crescimento da vegetação e a presença de hospedeiros, enquanto períodos de seca podem reduzir temporariamente a densidade vetorial."
+              ]
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Populações em risco:",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Grupos em maior risco incluem moradores de comunidades com deficiência de saneamento básico, pessoas em situação de rua, trabalhadores da limpeza urbana, da construção civil, catadores de materiais recicláveis e trabalhadores da agricultura, pesca e mineração. Esses grupos frequentemente estão expostos a ambientes contaminados por água e solo com urina de roedores infectados, sobretudo durante enchentes e alagamentos, eventos que tendem a se intensificar com as mudanças climáticas. Já a hantavirose ocorre principalmente em zonas rurais, sendo transmitida por roedores silvestres infectados. Populações em maior risco incluem trabalhadores rurais, como cortadores de cana-de-açúcar, agricultores e comunidades indígenas, especialmente em regiões como a Amazônia, Centro-Oeste e Norte do país. A febre maculosa, por sua vez, está relacionada à exposição ocupacional ou recreativa em áreas com presença de carrapatos infectados, frequentemente em locais habitados por capivaras, como margens de rios, represas e áreas verdes urbanas. Profissionais de campo, militares, pescadores, trabalhadores da construção civil e moradores de áreas periurbanas próximas a fragmentos florestais compõem os grupos mais vulneráveis."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            }
+          ],
+          "pontos": []
+        },
+        {
+          "id": "cap-8-4",
+          "slug": "acidentes-por-animais-peconhentos",
+          "titulo": "Acidentes por Animais peçonhentos",
+          "icone": "fas fa-spider",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "As mudanças climáticas têm contribuído significativamente para a intensificação dos acidentes por animais peçonhentos no Brasil. Fatores como o aumento das temperaturas médias, chuvas intensas, períodos prolongados de seca e alterações nos habitats naturais favorecem a expansão geográfica e a proliferação de espécies como escorpiões, serpentes e aranhas. Além disso, há evidências de que eventos climáticos extremos — como enchentes, queimadas e desmatamento — estão relacionados ao deslocamento de animais peçonhentos para áreas de maior contato com a população humana."
+              ]
+            }
+          ],
+          "pontos": []
+        },
+        {
+          "id": "cap-8-5",
+          "slug": "doencas-de-transmissao-direta-entre-humanos-sensiveis-ao-clima",
+          "titulo": "Doenças de Transmissão Direta entre Humanos Sensíveis ao Clima",
+          "icone": "fas fa-user-friends",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Embora tradicionalmente não estejam associadas à dinâmica ecológica dos vetores ou do ambiente, diversas doenças transmitidas diretamente entre pessoas, por via respiratória, fecal-oral, sexual ou vertical, também podem ser influenciadas pelas mudanças climáticas. Fatores como migrações forçadas, insegurança alimentar e hídrica, colapsos nos sistemas de saneamento e saúde pública durante eventos climáticos extremos, e aumento das desigualdades sociais favorecem a disseminação dessas doenças e dificultam seu controle. Nesse sentido, quando em períodos de chuva e/ou frio há maior tendência de aglomeração em ambientes internos, elevando o risco de transmissão, o que tende a se intensificar em eventos climáticos extremos."
+              ]
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "O impacto dos micro e nanoplásticos",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "Os derivados do plástico representam um problema crescente tanto para a saúde humana quanto para as mudanças climáticas, uma vez que estão intrinsecamente ligados à cadeia de produção do petróleo e têm baixas taxas de reciclagem. No Brasil, apenas 23% dos plásticos são reciclados, contribuindo para o acúmulo de resíduos no meio ambiente (ABREMA, 2024). A presença disseminada de microplásticos já se configura como uma preocupação ambiental global, suscitando questionamentos sobre sua ocorrência no corpo humano e seus potenciais efeitos nocivos à saúde (Amato-Lourenço et al., 2024; Eberhard et al., 2024; Emenike et al., 2023; Li et al., 2024; Marfella et al., 2024). Esses pequenos fragmentos de plástico, com menos de 5 milímetros (microplásticos) e menores que 100 nanômetros (nanoplásticos), têm a capacidade de entrar no corpo humano de diversas formas e causar danos à saúde. Embora muitos desses riscos ainda estejam sendo investigados, a crescente evidência científica aponta para uma série de possíveis efeitos adversos. A toxicidade dos micro e nanoplásticos parece depender de fatores como o tamanho das partículas, a concentração, a forma, a carga superficial e os poluentes associados (Xu et al., 2022). Estudos indicam que os micro e nanoplásticos podem atravessar barreiras biológicas, como a placentária e a hematoencefálica, potencialmente causando toxicidade citotóxica, neurotóxica, reprodutiva e de desenvolvimento (Chakraborty et al., 2024). A inalação e a ingestão dos microplásticos e a sua identificação em diversos sistemas do corpo humano. Evidências científicas já mostraram a presença de microplásticos no sistema pulmonar (Amato-Lourenço et al., 2021), nervoso (Amato-Lourenço et al., 2024), cardiovascular (Marfella et al., 2024), digestório (Horvatits et al., 2022) e reprodutor (Halfar et al., 2023; Montano et al., 2023; Ragusa et al., 2021)). Além disso, partículas de microplásticos foram detectadas na placenta e no líquido amniótico, onde estudos recentes começam a esclarecer os mecanismos de translocação e os possíveis impactos biológicos associados. Entre as consequências já observadas destacam-se processos inflamatórios e a contribuição para a formação de ateromas e placas arteriais, agravando os riscos cardiovasculares (Marfella et al., 2024)."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            }
+          ],
+          "pontos": []
+        }
+      ]
     },
     {
       "id": "cap-9",
       "slug": "seguranca-alimentar-e-nutricional",
       "titulo": "Segurança Alimentar e Nutricional",
-      "icone": "fas fa-apple-alt",
+      "icone": "fas fa-utensils",
       "conteudo": [
         {
           "tipo": "texto",
@@ -2184,7 +2283,7 @@
           "tipo": "quadro",
           "dados": {
             "titulo": "Fome",
-            "icone": "fas fa-bread-slice",
+            "icone": "fas fa-utensils",
             "conteudo": [
               {
                 "tipo": "texto",
@@ -2202,7 +2301,7 @@
           "tipo": "quadro",
           "dados": {
             "titulo": "Segurança dos alimentos",
-            "icone": "fas fa-shield-alt",
+            "icone": "fas fa-utensils",
             "conteudo": [
               {
                 "tipo": "texto",
@@ -2238,7 +2337,7 @@
           "tipo": "quadro",
           "dados": {
             "titulo": "Desnutrição",
-            "icone": "fas fa-weight",
+            "icone": "fas fa-utensils",
             "conteudo": [
               {
                 "tipo": "texto",
@@ -2289,44 +2388,14 @@
         {
           "tipo": "quadro",
           "dados": {
-            "titulo": "Populações em risco:",
-            "icone": "fas fa-users",
+            "titulo": "Violências",
+            "icone": "fas fa-sad-tear",
             "conteudo": [
               {
                 "tipo": "texto",
                 "dados": [
-                  "O aumento das temperaturas contribui para a ocorrência de afogamentos, uma vez que, em dias mais quentes, as pessoas tendem a buscar ambientes aquáticos — como rios, lagos, mar e piscinas — para amenizar o calor. As condições climáticas adversas também representam riscos para o trânsito, o transporte e a mobilidade, comprometendo a segurança de todos. No caso das vias públicas, deslizamentos de terra, danos ao pavimento e trechos alagados são comuns durante condições meteorológicas adversas. Após o recuo das águas, podem ser expostas camadas de rochas e o pavimento pode estar parcial ou totalmente danificado, dificultando ou até impedindo a circulação de veículos e pedestre. Fatores associados ao ambiente físico como piso escorregadio, tapetes soltos, objetos em áreas de circulação, ausência de barras de apoio e corrimãos, móveis instáveis e iluminação inadequada podem aumentar o risco de quedas."
+                  "As mudanças climáticas podem agravar os fatores que contribuem para as situações de violência. Evidências indicam que os efeitos das alterações climáticas, como as desigualdades socioeconômicas, o aumento de deslocamentos forçados, a interrupção de serviços essenciais e os impactos na saúde mental das populações, podem agravar vulnerabilidades já existentes, contribuindo para o aumento das diferentes formas de violência. A insegurança econômica pode favorecer o aliciamento de pessoas, principalmente mulheres e crianças, para o tráfico de seres humanos e exploração sexual. Esses impactos são ainda maiores em grupos populacionais em situação de maior vulnerabilidade, como pessoas negras, indígenas, LGBTQIA+ e pessoas com deficiências.  Os serviços de saúde públicos e privados devem notificar todo caso suspeito e confirmado de violência contra crianças, adolescentes, mulheres, pessoas idosas, pessoas com deficiência, indígenas e população LGBTQIA+, bem como homens vítimas de violência doméstica/intrafamiliar, sexual ou autoprovocada, e casos de tráfico de pessoas, trabalho escravo, trabalho infantil, tortura e intervenção legal."
                 ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "<b>Crianças e Adolescentes:</b>",
-                    "Crianças e adolescentes são especialmente vulneráveis aos impactos das mudanças climáticas devido ao seu estágio de desenvolvimento, que os tornam mais suscetíveis a estressores ambientais e sociais. Dependem diretamente de adultos para proteção, alimentação, moradia, educação e acesso a serviços."
-                  ]
-                }
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "<b>Meninas e Mulheres:</b>",
-                    "Meninas e mulheres também estão mais vulneráveis aos impactos das mudanças climáticas, uma vez que esses eventos tendem a reforçar desigualdades e interferir nas dinâmicas de poder, normas de gênero e padrões discriminatórios, contribuindo para o aumento da violência contra mulheres e meninas. Além disso, por assumirem majoritariamente responsabilidades de cuidado no ambiente doméstico, as mulheres enfrentam sobrecarga física e emocional, agravando sua vulnerabilidade social."
-                  ]
-                }
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "<b>Pessoas idosas:</b>",
-                    "Após eventos climáticos extremos, há um aumento significativo de vulnerabilidades que expõem as pessoas idosas a diversas formas de violência, especialmente a negligência, maior risco de abandono, exploração financeira e econômica, além da perda de acesso a redes de apoio fundamentais. Além disso, em pessoas idosas, fatores como mobilidade reduzida, doenças crônicas, deficiências, entre outros, aumentam a vulnerabilidade às consequências de acidentes, resultando em períodos mais prolongados de internação e reabilitação, além de um maior risco de dependência futura e mortalidade."
-                  ]
-                }
               }
             ],
             "alt": []
@@ -2351,14 +2420,53 @@
         {
           "tipo": "quadro",
           "dados": {
-            "titulo": "Violências",
-            "icone": "fas fa-sad-tear",
+            "titulo": "Populações em risco:",
+            "icone": "fas fa-users",
             "conteudo": [
               {
                 "tipo": "texto",
                 "dados": [
-                  "As mudanças climáticas podem agravar os fatores que contribuem para as situações de violência. Evidências indicam que os efeitos das alterações climáticas, como as desigualdades socioeconômicas, o aumento de deslocamentos forçados, a interrupção de serviços essenciais e os impactos na saúde mental das populações, podem agravar vulnerabilidades já existentes, contribuindo para o aumento das diferentes formas de violência. A insegurança econômica pode favorecer o aliciamento de pessoas, principalmente mulheres e crianças, para o tráfico de seres humanos e exploração sexual. Esses impactos são ainda maiores em grupos populacionais em situação de maior vulnerabilidade, como pessoas negras, indígenas, LGBTQIA+ e pessoas com deficiências.  Os serviços de saúde públicos e privados devem notificar todo caso suspeito e confirmado de violência contra crianças, adolescentes, mulheres, pessoas idosas, pessoas com deficiência, indígenas e população LGBTQIA+, bem como homens vítimas de violência doméstica/intrafamiliar, sexual ou autoprovocada, e casos de tráfico de pessoas, trabalho escravo, trabalho infantil, tortura e intervenção legal."
+                  "<b>Crianças e Adolescentes:</b>"
                 ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Crianças e adolescentes são especialmente vulneráveis aos impactos das mudanças climáticas devido ao seu estágio de desenvolvimento, que os tornam mais suscetíveis a estressores ambientais e sociais. Dependem diretamente de adultos para proteção, alimentação, moradia, educação e acesso a serviços."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Meninas e Mulheres:</b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Meninas e mulheres também estão mais vulneráveis aos impactos das mudanças climáticas, uma vez que esses eventos tendem a reforçar desigualdades e interferir nas dinâmicas de poder, normas de gênero e padrões discriminatórios, contribuindo para o aumento da violência contra mulheres e meninas. Além disso, por assumirem majoritariamente responsabilidades de cuidado no ambiente doméstico, as mulheres enfrentam sobrecarga física e emocional, agravando sua vulnerabilidade social."
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<b>Pessoas idosas:</b>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Após eventos climáticos extremos, há um aumento significativo de vulnerabilidades que expõem as pessoas idosas a diversas formas de violência, especialmente a negligência, maior risco de abandono, exploração financeira e econômica, além da perda de acesso a redes de apoio fundamentais. Além disso, em pessoas idosas, fatores como mobilidade reduzida, doenças crônicas, deficiências, entre outros, aumentam a vulnerabilidade às consequências de acidentes, resultando em períodos mais prolongados de internação e reabilitação, além de um maior risco de dependência futura e mortalidade."
+                  ]
+                }
               }
             ],
             "alt": []
@@ -2382,7 +2490,23 @@
         {
           "tipo": "quadro",
           "dados": {
-            "titulo": "Exposição ao calor excessivo:",
+            "titulo": "Interrupção da Cadeia de Frio",
+            "icone": "fas fa-truck",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Eventos climáticos extremos, como ondas de calor, tempestades e enchentes, podem causar interrupções no fornecimento de energia, afetando o funcionamento dos equipamentos de refrigeração e comprometendo a integridade das vacinas, sendo esta uma das principais causas de perdas de imunobiológicos no Brasil."
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Exposição ao calor excessivo",
             "icone": "fas fa-thermometer-full",
             "conteudo": [
               {
@@ -2398,29 +2522,13 @@
         {
           "tipo": "quadro",
           "dados": {
-            "titulo": "Exposição ao frio excessivo:",
+            "titulo": "Exposição ao frio excessivo",
             "icone": "fas fa-snowflake",
             "conteudo": [
               {
                 "tipo": "texto",
                 "dados": [
                   "Estudos de estabilidade dos imunobiológicos evidenciam que a exposição a temperaturas abaixo de +2°C e consequente congelamento, pode comprometer a eficácia de algumas vacinas."
-                ]
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Interrupção da Cadeia de Frio:",
-            "icone": "fas fa-truck",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "Eventos climáticos extremos, como ondas de calor, tempestades e enchentes, podem causar interrupções no fornecimento de energia, afetando o funcionamento dos equipamentos de refrigeração e comprometendo a integridade das vacinas, sendo esta uma das principais causas de perdas de imunobiológicos no Brasil."
                 ]
               }
             ],
@@ -2439,7 +2547,7 @@
         {
           "tipo": "texto",
           "dados": [
-            "Aqui elencou-se orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos dessas mudanças sobre a saúde."
+            "Orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos dessas mudanças sobre a saúde."
           ]
         },
         {
@@ -2448,12 +2556,6 @@
             "titulo": "Alimentação saudável e sustentável",
             "icone": "fas fa-utensils",
             "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "Aqui elencou-se orientações que podem ser adotadas tanto no nível individual quanto no coletivo. Algumas delas podem ser acessadas diretamente pela sociedade, mas é fundamental que os profissionais de saúde que atuam nos territórios as conheçam para orientar adequadamente a população local. Dessa forma, é essencial que esses profissionais estejam preparados para apoiar a construção de medidas efetivas de adaptação das comunidades aos fatores climáticos em transformação, bem como para contribuir com a redução dos impactos desses mudanças sobre a saúde:"
-                ]
-              },
               {
                 "tipo": "lista",
                 "dados": {
@@ -2582,197 +2684,200 @@
           }
         }
       ],
-      "secoes": [
+      "secoes": []
+    },
+    {
+      "id": "cap-13",
+      "slug": "populacao-em-geral",
+      "titulo": "População em geral",
+      "icone": "fas fa-user-friends",
+      "conteudo": [
         {
-          "id": "cap-12-1",
-          "slug": "populacao-em-geral",
-          "titulo": "População em geral",
-          "icone": "fas fa-user-friends",
-          "conteudo": [
-            {
-              "tipo": "quadro",
-              "dados": {
-                "titulo": "Orientações para a população de como enfrentar os impactos das mudanças climáticas na saúde",
-                "icone": "fas fa-comments",
-                "conteudo": [
-                  {
-                    "tipo": "lista",
-                    "dados": {
-                      "titulo": "",
-                      "itens": [
-                        "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
-                        "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
-                        "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária).",
-                        "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
-                        "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
-                        "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis.s, recicláveis ou compostáveis;",
-                        "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
-                        "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
-                        "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
-                        "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
-                        "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - Fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
-                        "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
-                      ]
-                    }
-                  }
-                ],
-                "alt": []
+          "tipo": "lista",
+          "dados": {
+            "titulo": "Orientações para a população de como enfrentar os impactos das mudanças climáticas na saúde",
+            "itens": [
+              "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
+              "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
+              "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária).",
+              "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
+              "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
+              "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis.s, recicláveis ou compostáveis;",
+              "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
+              "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
+              "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
+              "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
+              "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - Fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
+              "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
+            ]
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Orientações para a população de como enfrentar os impactos das mudanças climáticas na saúde",
+            "icone": "fas fa-comments",
+            "conteudo": [
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Preferir uma alimentação saudável, priorizando alimentos naturais, orgânicos e produzidos localmente (agricultura familiar), que evitam agrotóxicos e valorizam a biodiversidade;",
+                    "Diminuir o consumo de alimentos ultraprocessados (biscoitos recheados, macarrão instantâneos, refrigerantes, entre outros), embutidos (salsichas, salames, linguiças, entre outros) e valorizar os alimentos frescos (verduras e legumes produzidos em hortas comunitárias);",
+                    "Procurar utilizar transportes públicos, considerando as condições do território e a segurança e priorizar o uso de transporte ativo (bicicletas, caminhada, carona solidária).",
+                    "Buscar informações junto a gestão municipal sobre a coleta seletiva;",
+                    "Procurar fazer a separação dos resíduos secos e orgânicos para fortalecer a coleta seletiva;",
+                    "Evitar o uso de produtos descartáveis de uso único e priorizar itens duráveis.s, recicláveis ou compostáveis;",
+                    "Desligar luzes e aparelhos fora de uso, optar por lâmpadas de LED, ajustar termostatos e adquirir eletrodomésticos com selo de eficiência energética;",
+                    "Evitar desperdícios de água, consertando vazamentos e reaproveitando-a sempre que possível para uso externo;",
+                    "Priorizar o uso de documentos digitais e reduzir o uso de papel;",
+                    "Valorizar atividades ao ar livre como forma de promover o autocuidado;",
+                    "Evitar queima de lenha e outros combustíveis sólidos dentro de casa - Fogões a lenha, lareiras para aquecimento, para iluminação, o consumo de tabaco e sempre manter os ambientes ventilados, inclusive em dias frios;",
+                    "Ficar em casa em casos de alertas de poluição do ar em vigor, caso seja acompanhada de uma onda de calor, evitar a exposição a ambientes externos."
+                  ]
+                }
               }
-            },
-            {
-              "tipo": "quadro",
-              "dados": {
-                "titulo": "Calor Intenso",
-                "icone": "fas fa-sun",
-                "conteudo": [
-                  {
-                    "tipo": "texto",
-                    "dados": [
-                      "Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:"
-                    ]
-                  },
-                  {
-                    "tipo": "lista",
-                    "dados": {
-                      "titulo": "",
-                      "itens": [
-                        "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
-                        "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
-                        "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
-                        "Evitar roupas sintéticas;",
-                        "Procurar manter a pele sempre hidratada;",
-                        "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
-                        "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
-                        "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde). Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:",
-                        "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
-                        "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
-                        "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
-                        "Evitar roupas sintéticas;",
-                        "Procurar manter a pele sempre hidratada;",
-                        "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
-                        "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
-                        "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde). Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:",
-                        "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
-                        "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
-                        "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
-                        "Evitar roupas sintéticas;",
-                        "Procurar manter a pele sempre hidratada;",
-                        "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
-                        "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
-                        "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde)."
-                      ]
-                    }
-                  }
-                ],
-                "alt": []
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Calor Intenso",
+            "icone": "fas fa-sun",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Abrir as janelas sempre que possível no início da manhã e à noite para deixar o ar mais fresco circular, durante o dia manter cortinas e/ou persianas fechadas e evite deixar as janelas abertas se o ar estiver mais quente do lado de fora;",
+                    "Tomar líquidos com frequência mesmo sem sentir sede, dar preferência para água ou sucos naturais, evitar bebidas alcóolicas ou com muito açúcar (recomendação mínima de 2 litros);",
+                    "Usar roupas leves, largas e de cores claras e, sempre que possível de tecidos naturais como o algodão, pois ajudam o corpo a respirar melhor;",
+                    "Evitar roupas sintéticas;",
+                    "Procurar manter a pele sempre hidratada;",
+                    "Evitar esforço físico nos horários mais quentes do dia (10h às 16h), procurar não realizar atividades físicas intensas ou trabalhos pesados, e evitar aglomerações;",
+                    "Fazer pausas frequentes na sombra se trabalhar ao ar livre, beber bastante água e ficar atento a sinais de estresse térmico ou insolação (tonturas, náuseas, dor de cabeça, boca seca, fraqueza);",
+                    "Evitar ficar dentro de carros estacionados ao sol, especialmente se não estiverem climatizados (o calor interno pode aumentar rapidamente e causar riscos graves à saúde). Diante de extremos de temperatura como o calor intenso, seguir algumas orientações:"
+                  ]
+                }
               }
-            },
-            {
-              "tipo": "quadro",
-              "dados": {
-                "titulo": "Frio Intenso",
-                "icone": "fas fa-snowflake",
-                "conteudo": [
-                  {
-                    "tipo": "texto",
-                    "dados": [
-                      "Diante de extremos de temperatura como o frio intenso, seguir algumas orientações:"
-                    ]
-                  },
-                  {
-                    "tipo": "lista",
-                    "dados": {
-                      "titulo": "",
-                      "itens": [
-                        "Manter os ambientes internos protegidos do vento e do frio, vedando janelas e frestas se possível, mas garantindo ventilação adequada para evitar o acúmulo de gases ou poluentes;",
-                        "Usar roupas com tecidos quentes, protegendo especialmente as extremidades como mãos, pés e cabeça;",
-                        "Usar cobertores e roupas de cama adequadas durante o sono, especialmente para crianças, pessoas idosas e pessoas acamadas;",
-                        "Manter o ambiente seco em locais com alta umidade, evitando mofo e agravamento das doenças respiratórias;",
-                        "Evitar banhos com água muito fria e não ficar exposto por muito tempo a ambientes externos;",
-                        "Utilizar aquecedores com segurança, mantendo o ambiente ventilado e evitar o uso de carvão para o aquecimento, por aumentar o risco de intoxicação por monóxido de carbono;",
-                        "Manter a ingestão de água e líquidos, mesmo durante os dias frios;",
-                        "Observar sinais de hipotermia, tais como: tremores intensos, extremidades muito frias, confusão mental, lentidão nos movimentos, caso de suspeita, procurar atendimento na unidade de saúde mais próxima da sua casa."
-                      ]
-                    }
-                  }
-                ],
-                "alt": []
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Frio Intenso",
+            "icone": "fas fa-snowflake",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Diante de extremos de temperatura como o frio intenso, seguir algumas orientações:"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Manter os ambientes internos protegidos do vento e do frio, vedando janelas e frestas se possível, mas garantindo ventilação adequada para evitar o acúmulo de gases ou poluentes;",
+                    "Usar roupas com tecidos quentes, protegendo especialmente as extremidades como mãos, pés e cabeça;",
+                    "Usar cobertores e roupas de cama adequadas durante o sono, especialmente para crianças, pessoas idosas e pessoas acamadas;",
+                    "Manter o ambiente seco em locais com alta umidade, evitando mofo e agravamento das doenças respiratórias;",
+                    "Evitar banhos com água muito fria e não ficar exposto por muito tempo a ambientes externos;",
+                    "Utilizar aquecedores com segurança, mantendo o ambiente ventilado e evitar o uso de carvão para o aquecimento, por aumentar o risco de intoxicação por monóxido de carbono;",
+                    "Manter a ingestão de água e líquidos, mesmo durante os dias frios;",
+                    "Observar sinais de hipotermia, tais como: tremores intensos, extremidades muito frias, confusão mental, lentidão nos movimentos, caso de suspeita, procurar atendimento na unidade de saúde mais próxima da sua casa."
+                  ]
+                }
               }
-            },
-            {
-              "tipo": "quadro",
-              "dados": {
-                "titulo": "Enchentes e Inundações",
-                "icone": "fas fa-water",
-                "conteudo": [
-                  {
-                    "tipo": "texto",
-                    "dados": [
-                      "Diante de extremos de precipitação como enchentes e inundações, seguir algumas orientações:"
-                    ]
-                  },
-                  {
-                    "tipo": "lista",
-                    "dados": {
-                      "titulo": "",
-                      "itens": [
-                        "Observar se sua residência ou trabalho se encontra em área de risco, em caso positivo, recomenda-se sair do local preventivamente, mesmo diante de cenários de menor gravidade. Com a previsão de chuvas intensas, a evacuação deve ocorrer com antecedência;",
-                        "Procurar saber os locais onde estão localizados os abrigos e pontos de apoio disponíveis na sua área de residência;",
-                        "Manter os animais de estimação com as vacinas atualizadas e levá-los junto em caso de evacuação;",
-                        "Manter a caixa d’água sempre tampada;",
-                        "Proteger a casa contra a entrada de animais silvestres que podem ir em busca de abrigo durante as enchentes;",
-                        "Deixar separados números de telefones de pessoas próximas, documentos, receitas médicas de medicamentos de uso contínuo e demais itens essenciais de uso individual/família;",
-                        "Armazenar os alimentos duráveis e de fácil armazenamento;",
-                        "Deixar disponível lanternas, rádio a pilha ou bateria e pilhas extras;",
-                        "Ao menor sinal de aumento do nível da água, proteger seus pertences de valor, guardar os produtos de limpeza, medicamentos e alimentos em locais elevados;",
-                        "Desligar o fornecimento de gás, água e a chave geral de energia elétrica antes de deixar o imóvel;",
-                        "Em caso de uso de geradores, gás propanos ou churrasqueiras a carvão, deixá-los a pelo menos 6 metros de distância da residência;",
-                        "Evitar se locomover de carro durante enchentes e inundações, devido aos riscos de acidentes e consequentemente afogamentos;",
-                        "Não entrar e atravessar áreas alagadas, mesmo que seja para socorrer outras pessoas, melhor acionar o resgate profissional, ou jogar um objeto flutuante e aguardar a chegada dos socorristas;",
-                        "Ficar atento às orientações das autoridades locais em relação a liberação das vias para o tráfego seguro de veículos e pedestres;",
-                        "Não consumir e nem utilizar água proveniente de enchentes e inundações para higiene ou alimentação;",
-                        "Evitar o contato direto com a água de enchentes e inundações, utilizar botas, luvas e capas protetoras durante os deslocamentos;",
-                        "Ficar atento aos sinais de qualquer situação suspeita de violência e, caso identifique, informar imediatamente a algum profissional da rede de proteção ou utilizar os canais de denúncia: Disque 100 e/ou ligue 180;",
-                        "Ficar atento aos sinais e sintomas de doenças infecciosas de transmissão hídrica e, se necessário, buscar atendimento em unidades de saúde."
-                      ]
-                    }
-                  }
-                ],
-                "alt": []
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Enchentes e Inundações",
+            "icone": "fas fa-water",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Diante de extremos de precipitação como enchentes e inundações, seguir algumas orientações:"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Observar se sua residência ou trabalho se encontra em área de risco, em caso positivo, recomenda-se sair do local preventivamente, mesmo diante de cenários de menor gravidade. Com a previsão de chuvas intensas, a evacuação deve ocorrer com antecedência;",
+                    "Procurar saber os locais onde estão localizados os abrigos e pontos de apoio disponíveis na sua área de residência;",
+                    "Manter os animais de estimação com as vacinas atualizadas e levá-los junto em caso de evacuação;",
+                    "Manter a caixa d’água sempre tampada;",
+                    "Proteger a casa contra a entrada de animais silvestres que podem ir em busca de abrigo durante as enchentes;",
+                    "Deixar separados números de telefones de pessoas próximas, documentos, receitas médicas de medicamentos de uso contínuo e demais itens essenciais de uso individual/família;",
+                    "Armazenar os alimentos duráveis e de fácil armazenamento;",
+                    "Deixar disponível lanternas, rádio a pilha ou bateria e pilhas extras;",
+                    "Ao menor sinal de aumento do nível da água, proteger seus pertences de valor, guardar os produtos de limpeza, medicamentos e alimentos em locais elevados;",
+                    "Desligar o fornecimento de gás, água e a chave geral de energia elétrica antes de deixar o imóvel;",
+                    "Em caso de uso de geradores, gás propanos ou churrasqueiras a carvão, deixá-los a pelo menos 6 metros de distância da residência;",
+                    "Evitar se locomover de carro durante enchentes e inundações, devido aos riscos de acidentes e consequentemente afogamentos;",
+                    "Não entrar e atravessar áreas alagadas, mesmo que seja para socorrer outras pessoas, melhor acionar o resgate profissional, ou jogar um objeto flutuante e aguardar a chegada dos socorristas;",
+                    "Ficar atento às orientações das autoridades locais em relação a liberação das vias para o tráfego seguro de veículos e pedestres;",
+                    "Não consumir e nem utilizar água proveniente de enchentes e inundações para higiene ou alimentação;",
+                    "Evitar o contato direto com a água de enchentes e inundações, utilizar botas, luvas e capas protetoras durante os deslocamentos;",
+                    "Ficar atento aos sinais de qualquer situação suspeita de violência e, caso identifique, informar imediatamente a algum profissional da rede de proteção ou utilizar os canais de denúncia: Disque 100 e/ou ligue 180;",
+                    "Ficar atento aos sinais e sintomas de doenças infecciosas de transmissão hídrica e, se necessário, buscar atendimento em unidades de saúde."
+                  ]
+                }
               }
-            },
-            {
-              "tipo": "quadro",
-              "dados": {
-                "titulo": "Estiagem e Secas Prolongadas",
-                "icone": "fas fa-sun",
-                "conteudo": [
-                  {
-                    "tipo": "texto",
-                    "dados": [
-                      "Diante de extremos de precipitação como estiagem e secas prolongadas, seguir algumas orientações:"
-                    ]
-                  },
-                  {
-                    "tipo": "lista",
-                    "dados": {
-                      "titulo": "",
-                      "itens": [
-                        "Evitar o desperdício de água e proteger as fontes de abastecimento;",
-                        "Manter uma reserva de água potável devidamente armazenada;",
-                        "Coletar e armazenar água da chuva para uso não potável, como aguar as plantas e descarga sanitária;",
-                        "Realizar o tratamento de água utilizando o hipoclorito de sódio disponível na unidade de saúde, ou por fervura, para o consumo humano."
-                      ]
-                    }
-                  }
-                ],
-                "alt": []
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Estiagem e Secas Prolongadas",
+            "icone": "fas fa-sun",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Diante de extremos de precipitação como estiagem e secas prolongadas, seguir algumas orientações:"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Evitar o desperdício de água e proteger as fontes de abastecimento;",
+                    "Manter uma reserva de água potável devidamente armazenada;",
+                    "Coletar e armazenar água da chuva para uso não potável, como aguar as plantas e descarga sanitária;",
+                    "Realizar o tratamento de água utilizando o hipoclorito de sódio disponível na unidade de saúde, ou por fervura, para o consumo humano."
+                  ]
+                }
               }
-            }
-          ],
-          "pontos": []
+            ],
+            "alt": []
+          }
         }
-      ]
+      ],
+      "secoes": []
     }
   ]
 }
