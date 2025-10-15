@@ -655,7 +655,7 @@
         {
           "tipo": "texto",
           "dados": [
-            "Episódios de calor extremo estão mais intensos e frequentes, elevando o risco de direto à saúde além de agravar doenças cardiovasculares, respiratórias e renais. O calor extremo afeta especialmente crianças, idosos, gestantes e pessoas com condições crônicas. Este módulo apresenta os efeitos das altas temperaturas sobre o organismo e medidas práticas de prevenção e cuidado para profissionais e serviços de saúde."
+            "Episódios de calor extremo estão mais intensos e frequentes, elevando o risco direto à saúde, além de agravar doenças cardiovasculares, respiratórias e renais. O calor extremo afeta especialmente crianças, idosos, gestantes e pessoas com condições crônicas. Este módulo apresenta os efeitos das altas temperaturas sobre o organismo e medidas práticas de prevenção e cuidado para profissionais e serviços de saúde."
           ]
         }
       ],
@@ -1475,7 +1475,111 @@
         {
           "tipo": "texto",
           "dados": [
-            "A poluição atmosférica é um dos principais determinantes ambientais da saúde e tende a se agravar com o aumento das queimadas, do uso de combustíveis fósseis e das mudanças climáticas. A exposição a partículas e gases tóxicos afeta especialmente os sistemas respiratório e cardiovascular, agravando doenças como asma, DPOC, infarto e AVC. Este módulo apresenta os efeitos da poluição do ar sobre o organismo e orientações para reduzir a exposição e proteger grupos mais vulneráveis e vulnerabilizados."
+            "A poluição atmosférica é um dos principais determinantes ambientais da saúde e tende a se agravar com o aumento das queimadas, do uso de combustíveis fósseis e das mudanças climáticas. A exposição a partículas e gases tóxicos afeta especialmente os sistemas respiratório e cardiovascular, agravando doenças como asma, DPOC, infarto e AVC. Este módulo apresenta os efeitos da poluição do ar sobre o organismo e orientações para reduzir a exposição e proteger grupos mais vulneráveis e vulnerabilizados.",
+            "<h4>Proposta de ferramenta de triagem clínica para identificação de risco pela poluição do ar</h4>"
+          ]
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Poluição do ar doméstica",
+            "icone": "",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Na sua casa, queima-se combustíveis sólidos (por exemplo, lenha, carvão vegetal, esterco, resíduos agrícolas, querosene ou lixo) para cozinhar, aquecer, iluminar ou outros fins? <b>SIM ( ) ou NÃO ( )?</b>"
+                ]
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<h4>Se “sim”:</h4>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Qual o tipo de combustível você usa?",
+                    "Qual o tipo de fogão tem na sua casa?",
+                    "Com que frequência você queima combustíveis sólidos?",
+                    "Quanto tempo você passa em torno do fogo?",
+                    "Você queima combustíveis sólidos dentro de casa?",
+                    "Como você realiza a ventilação da fumaça na sua casa?"
+                  ]
+                }
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Poluição do ar ambiente (externa)",
+            "icone": "",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Você reside ou trabalha em um centro industrial urbano? <b>SIM ( ) ou NÃO ( )?</b>"
+                ]
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<h4>Se “sim”:</h4>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Você está ciente de alguma fonte de poluição perto de sua casa?",
+                    "Você realiza atividade/esforço físico em ambiente externo?"
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Você passa algum tempo próximo ao trânsito intenso (por exemplo, estradas, trabalhando no sinal de trânsito, reside na rua, motoristas)? <b>SIM ( ) ou NÃO ( )?</b>"
+                ]
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "<h4>Se “sim”:</h4>"
+                ]
+              },
+              {
+                "tipo": "lista",
+                "dados": {
+                  "titulo": "",
+                  "itens": [
+                    "Você se desloca no trânsito intenso?",
+                    "Você está exposto ao ar livre (janelas abertas) enquanto se desloca/dirige?",
+                    "Você reside próximo a uma via de tráfego intenso?"
+                  ]
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "Você está exposto a regiões de queimadas de florestas ou queimadas agrícolas? <b>SIM ( ) ou NÃO ( )?</b>"
+                ]
+              }
+            ],
+            "alt": []
+          }
+        },
+        {
+          "tipo": "texto",
+          "dados": [
+            "Uma resposta afirmativa para qualquer uma destas questões está associada a um aumento do risco cardiovascular da pessoa exposta."
           ]
         }
       ],
@@ -1979,9 +2083,19 @@
             {
               "tipo": "texto",
               "dados": [
-                "A exposição a enchentes e inundações está relacionada ao aumento do risco de baixo peso ao nascer e à redução do acesso aos serviços de saúde materno-infantil, cuja oferta pode ser interrompida ou dificultada durante eventos extremos. A interrupção no acompanhamento pré-natal, no parto assistido e no acesso a cuidados neonatais representa um risco adicional para a saúde da gestante e do recém-nascido. Tanto secas quanto enchentes (e ondas de calor) podem contribuir para o aumento da transmissão de doenças infecciosas, como malária e arboviroses, que afetam desproporcionalmente gestantes. A infecção placentária por esses agentes pode levar a complicações como parto prematuro, mortalidade perinatal e baixo peso ao nascer.",
-                "TituloLista: Recomendações para a saúde materno-infantil no contexto de eventos climáticos:"
+                "A exposição a enchentes e inundações está relacionada ao aumento do risco de baixo peso ao nascer e à redução do acesso aos serviços de saúde materno-infantil, cuja oferta pode ser interrompida ou dificultada durante eventos extremos. A interrupção no acompanhamento pré-natal, no parto assistido e no acesso a cuidados neonatais representa um risco adicional para a saúde da gestante e do recém-nascido. Tanto secas quanto enchentes (e ondas de calor) podem contribuir para o aumento da transmissão de doenças infecciosas, como malária e arboviroses, que afetam desproporcionalmente gestantes. A infecção placentária por esses agentes pode levar a complicações como parto prematuro, mortalidade perinatal e baixo peso ao nascer."
               ]
+            },
+            {
+              "tipo": "lista",
+              "dados": {
+                "titulo": "Recomendações para a saúde materno-infantil no contexto de eventos climáticos:",
+                "itens": [
+                  "Proteção à poluição do ar: em ambientes externos, usar máscaras N-95, PFF2 ou P100 e proteger o bebê; em ambientes internos, fechar janelas e portas, isolando o ar externo poluído; não fazer exercícios ao ar livre; se possível, afastar-se ao máximo das áreas sujeitas a queimadas e incêndios florestais; e preferir ambientes climatizados.",
+                  "Proteção às ondas de calor: buscar áreas arborizadas, à sombra ou climatizadas; manter uma boa hidratação; reforçar a livre demanda na amamentação exclusiva; oferecer água às crianças; usar roupas leves (mãe e bebê); evitar toda e qualquer atividade física durante as horas mais quentes do dia.",
+                  "Proteção às doenças infecciosas: manter a vacinação em dia (mãe e bebê); usar repelente (gestantes) e mosquiteiros; tampar caixas d'água; não deixar água parada; reforçar o acesso à água tratada para consumo humano; proteger as fontes de água; manter uma reserva de água purificada; utilizar preferencialmente água da chuva para irrigação."
+                ]
+              }
             }
           ],
           "pontos": []
@@ -2231,13 +2345,310 @@
             {
               "tipo": "quadro",
               "dados": {
-                "titulo": "O impacto dos micro e nanoplásticos",
+                "titulo": "Influenza (gripe)",
                 "icone": "",
                 "conteudo": [
                   {
                     "tipo": "texto",
                     "dados": [
-                      "Os derivados do plástico representam um problema crescente tanto para a saúde humana quanto para as mudanças climáticas, uma vez que estão intrinsecamente ligados à cadeia de produção do petróleo e têm baixas taxas de reciclagem. No Brasil, apenas 23% dos plásticos são reciclados, contribuindo para o acúmulo de resíduos no meio ambiente (ABREMA, 2024). A presença disseminada de microplásticos já se configura como uma preocupação ambiental global, suscitando questionamentos sobre sua ocorrência no corpo humano e seus potenciais efeitos nocivos à saúde (Amato-Lourenço et al., 2024; Eberhard et al., 2024; Emenike et al., 2023; Li et al., 2024; Marfella et al., 2024). Esses pequenos fragmentos de plástico, com menos de 5 milímetros (microplásticos) e menores que 100 nanômetros (nanoplásticos), têm a capacidade de entrar no corpo humano de diversas formas e causar danos à saúde. Embora muitos desses riscos ainda estejam sendo investigados, a crescente evidência científica aponta para uma série de possíveis efeitos adversos. A toxicidade dos micro e nanoplásticos parece depender de fatores como o tamanho das partículas, a concentração, a forma, a carga superficial e os poluentes associados (Xu et al., 2022). Estudos indicam que os micro e nanoplásticos podem atravessar barreiras biológicas, como a placentária e a hematoencefálica, potencialmente causando toxicidade citotóxica, neurotóxica, reprodutiva e de desenvolvimento (Chakraborty et al., 2024). A inalação e a ingestão dos microplásticos e a sua identificação em diversos sistemas do corpo humano. Evidências científicas já mostraram a presença de microplásticos no sistema pulmonar (Amato-Lourenço et al., 2021), nervoso (Amato-Lourenço et al., 2024), cardiovascular (Marfella et al., 2024), digestório (Horvatits et al., 2022) e reprodutor (Halfar et al., 2023; Montano et al., 2023; Ragusa et al., 2021)). Além disso, partículas de microplásticos foram detectadas na placenta e no líquido amniótico, onde estudos recentes começam a esclarecer os mecanismos de translocação e os possíveis impactos biológicos associados. Entre as consequências já observadas destacam-se processos inflamatórios e a contribuição para a formação de ateromas e placas arteriais, agravando os riscos cardiovasculares (Marfella et al., 2024)."
+                      "<h4>Via de Transmissão:</h4>",
+                      "Respiratória (gotículas/aerossóis)"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Alterações de temperatura e umidade afetam a sazonalidade e a propagação do vírus."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Idosos, crianças, imunocomprometidos"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "COVID-19",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Respiratória e contato"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Mudanças climáticas favorecem desequilíbrios ecológicos e sociais, aumentando risco de zoonoses e pandemias."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Idosos, pessoas com comorbidades, populações vulnerabilizadas"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Hepatite A",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Fecal-oral"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Inundações e escassez de água potável comprometem a higiene e aumentam o risco de surtos."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Crianças, comunidades sem acesso a saneamento básico"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Diarreias virais (rotavírus, norovírus)",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Fecal-oral"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Associadas a falhas no saneamento em períodos de chuva intensa ou seca prolongada."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Crianças pequenas, populações em áreas precárias"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Tuberculose",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Respiratória"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Agravada por migração, pobreza, insegurança alimentar e colapso dos serviços de saúde em desastres."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Populações em situação de rua, privadas de liberdade"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "HIV/AIDS",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Sexual, sanguínea, vertical"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Vulnerabilidade social ampliada por eventos climáticos pode dificultar acesso ao diagnóstico e tratamento."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Populações LGBTQIA+, gestantes, usuários de drogas"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Sífilis congênita",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Vertical (gestante–feto)"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Falhas no pré-natal e nas redes de cuidado durante emergências climáticas agravam o risco de transmissão vertical."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Gestantes em contextos de desigualdade"
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Coqueluche/Difteria",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Respiratória, por meio de gotículas de secreção da orofaringe"
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Aglomeração em ambientes fechados e sem ventilação natural (domicílios, escolas, abrigos, alojamentos, creches etc.), por conta das baixas temperaturas favorecem a transmissão de vírus e bactérias por via respiratória."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Pessoas não vacinadas ou com esquema incompleto apresentam maior vulnerabilidade para adoecer.",
+                      "Lactentes de mães não vacinadas, crianças, pessoas maiores de 60 anos, pessoas com doenças ou condições imunossupressoras ou com doenças pulmonares apresentam maior vulnerabilidade para complicações ou óbito."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Sarampo",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Respiratória, por meio de gotículas de secreção da orofaringe. Também tem sido descrito o contágio por dispersão de aerossóis com partículas virais no ar, em ambientes fechados."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Aglomeração em ambientes fechados por conta das baixas temperaturas favorecem a transmissão de vírus e bactérias por via respiratória."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Pessoas não vacinadas ou com esquema incompleto apresentam maior vulnerabilidade para adoecer.",
+                      "Lactentes de mães não vacinadas, crianças menores de 5 anos, crianças desnutridas, gestantes e pessoas com doenças ou condições imunossupressoras apresentam maior vulnerabilidade para complicações ou óbito."
+                    ]
+                  }
+                ],
+                "alt": []
+              }
+            },
+            {
+              "tipo": "quadro",
+              "dados": {
+                "titulo": "Meningite",
+                "icone": "",
+                "conteudo": [
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Via de Transmissão:</h4>",
+                      "Respiratória, por meio de gotículas de secreção da orofaringe.",
+                      "Em menor proporção de casos, também ocorre a transmissão fecal-oral, através da ingestão de água e alimentos contaminados e contato com fezes."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Como o clima influencia:</h4>",
+                      "Aglomeração em ambientes fechados por conta das baixas temperaturas favorecem a transmissão de vírus e bactérias por via respiratória."
+                    ]
+                  },
+                  {
+                    "tipo": "texto",
+                    "dados": [
+                      "<h4>Populações vulneráveis:</h4>",
+                      "Crianças menores de 5 anos, principalmente as menores de 1 ano, pessoas maiores de 60 anos, pessoas com doenças ou condições imunossupressoras."
                     ]
                   }
                 ],

@@ -614,6 +614,12 @@ p {
   height: 100%;
 }
 
+.quadro-body {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.25rem;
+}
+
 .card-info-text-block {
   display: flex;
   flex-direction: column;
