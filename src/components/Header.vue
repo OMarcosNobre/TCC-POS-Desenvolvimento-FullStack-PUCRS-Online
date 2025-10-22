@@ -113,7 +113,7 @@
                   <div class="col-md-12">
                     <nav class="br-breadcrumb">
                       <ol class="crumb-list pl-0 ml-0" role="list">
-                        <li class="crumb home">
+                        <li class="crumb home p-1">
                           <router-link class="br-button circle" to="/">
                             <span class="sr-only">Página inicial</span>
                             <i class="fas fa-home"></i>
