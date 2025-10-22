@@ -1,25 +1,25 @@
 {
   "site": {
-    "Nome": "Guia de Mudanças Climáticas e Saúde",
-    "Descricao": "Guia para profissionais de saúde sobre impactos das mudanças climáticas na saúde",
+    "Nome": "Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde,",
+    "Descricao": "Guia de Animais Peçonhetos descinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil.,",
     "Url": "https://guiadoclima.saude.gov.br/"
   },
   "branding": {
-    "Logo": "/images/logo-msd.svg",
-    "LogoContraste": "/images/logo-msd-contraste.svg",
-    "Favicon": "/images/favicon.png",
+    "Logo": "/images/logo-msd.svg,",
+    "LogoContraste": "/images/logo-msd-contraste.svg,",
+    "Favicon": "/images/favicon.png,",
     "OgImage": "/images/og-image-app.jpg"
   },
   "seo": {
-    "Titulo": "Guia de Mudanças Climáticas e Saúde - Ministério da Saúde",
-    "Descricao": "Guia completo sobre os impactos das mudanças climáticas na saúde humana e orientações para profissionais",
-    "AnalyticsId": "G-ZJ7087GYBE",
-    "GoogleTagManager": "GT-KT9K9BLT",
-    "Ogimage": "/images/og-image-app.jpg",
-    "Ogtype": "website",
-    "Twittercard": "summary_large_image",
-    "Twittersite": "@minsaude",
-    "Keywords": "mudanças climáticas, saúde, meio ambiente, sustentabilidade, SUS"
+    "Titulo": "Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde,",
+    "Descricao": "Guia de Animais Peçonhetos descinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil.,",
+    "AnalyticsId": "G-ZJ7087GYBE,",
+    "GoogleTagManager": "GT-KT9K9BLT,",
+    "Ogimage": "/images/og-image-app.jpg,",
+    "Ogtype": "website,",
+    "Twittercard": "summary_large_image,",
+    "Twittersite": "@minsaude,",
+    "Keywords": "animais peconhentos, prevenção, cuidado, SUS"
   },
   "capa": {
     "titulo": "Guia de Mudanças Climáticas e Saúde",

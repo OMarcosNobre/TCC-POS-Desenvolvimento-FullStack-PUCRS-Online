@@ -5,7 +5,7 @@
         <div class="header-top">
             <div class="header-logo">
             <router-link to="/" class="logo-link">
-              <img :src="branding.Logo" :alt="`Logo ${site.Nome}`" />
+              <img :src="getCurrentLogo()" :alt="`Logo ${site.Nome}`" />
               <span class="br-divider vertical" :aria-label="`Marca do ${site.Nome}`"></span>
             </router-link>
             <div class="header-sign">Ministério da Saúde</div>
@@ -365,6 +365,16 @@ const handleScroll = () => {
       placeholder.style.height = '0';
     }
   }
+};
+
+// Função para obter a logo atual baseada no tema
+const getCurrentLogo = () => {
+  // Se estiver em alto contraste, usar a logo de contraste se disponível
+  if (isHighContrast.value) {
+    return branding.value.LogoContraste || branding.value.Logo;
+  }
+  // Caso contrário, usar a logo padrão
+  return branding.value.Logo;
 };
 
 // Versão throttled do handleScroll
