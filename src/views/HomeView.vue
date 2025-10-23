@@ -62,7 +62,8 @@
               titulo: capitulo.titulo,
               descricao: '',
               icon: capitulo.icone,
-              link: `/${capitulo.slug}`
+              link: `/${capitulo.slug}`,
+              hiperlink: capitulo.hiperlink
             }" />
           </div>
         </div>

@@ -47,8 +47,8 @@ a:focus,
 input:focus,
 select:focus,
 textarea:focus {
-  outline: 2px solid var(--focus);
-  outline-offset: 2px;
+  outline: 6px solid var(--focus);
+  outline-offset: -6px;
 }
 
 /* Melhorar contraste para botões */
@@ -112,7 +112,8 @@ a:focus {
   --interactive-dark: var(--color-sus-dark);
 
   /* Focus */
-  --focus: rgba(255, 122, 0, 0.2);
+  /* --focus: rgba(255, 122, 0, 0.2); */
+  --focus: rgba(255, 123, 0, 0.479);
 
   /* Cores de fundo */
   --bg-pure-white: #ffffff;
