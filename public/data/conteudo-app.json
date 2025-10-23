@@ -22,22 +22,97 @@
     "Keywords": "animais peconhentos, prevenção, cuidado, SUS"
   },
   "capa": {
-    "titulo": "Guia de Mudanças Climáticas e Saúde",
-    "conteudo": [
-      {
-        "tipo": "texto",
-        "dados": [
-          "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. E para você cidadão(ã), o aplicativo apresenta orientações de como enfrentar os impactos dessas mudanças. Vamos fortalecer o cuidado com a sua saúde e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
-        ]
-      },
-      {
-        "tipo": "imagem",
-        "dados": {
-          "src": "/images/logo-app.svg",
-          "alt": ""
+    "bannerCapa": {
+      "conteudo": [
+        {
+          "tipo": "texto",
+          "dados": [
+            "Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. E para você cidadão(ã), o aplicativo apresenta orientações de como enfrentar os impactos dessas mudanças. Vamos fortalecer o cuidado com a sua saúde e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!"
+          ]
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/logo-app.svg",
+            "alt": "Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde"
+          }
         }
-      }
-    ]
+      ],
+      "titulo": "Guia de Mudanças Climáticas e Saúde"
+    },
+    "box": {
+      "conteudo": [
+        {
+          "tipo": "texto",
+          "dados": [
+            "<h4>Você sabe o que é um animal peçonhento?</h4>",
+            "São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros."
+          ]
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Frame1000000960.png",
+            "alt": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Frame1000000960.png",
+            "alt": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Frame1000000960.png",
+            "alt": "Imagem ilustrativa do box"
+          }
+        },
+        {
+          "tipo": "texto",
+          "dados": [
+            "Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.",
+            "Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros."
+          ]
+        },
+        {
+          "tipo": "texto",
+          "dados": [
+            "<h4>Você sabe o que é um animal peçonhento?</h4>",
+            "São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros.",
+            "Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.",
+            "Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros."
+          ]
+        },
+        {
+          "tipo": "quadro",
+          "dados": {
+            "titulo": "Você sabe o que é um animal peçonhento?",
+            "icone": "fas fa-book-open",
+            "conteudo": [
+              {
+                "tipo": "texto",
+                "dados": [
+                  "São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros.",
+                  "Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.",
+                  "Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros."
+                ]
+              },
+              {
+                "tipo": "imagem",
+                "dados": {
+                  "src": "/images/Frame1000000960.png",
+                  "alt": "São duas sua fotografias a primeira tem uma cobre mostrando as presas e a segunda o telson, ferrão, de um escorpião"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "conteudo": []
   },
   "capitulos": [
     {
@@ -1414,6 +1489,7 @@
             {
               "tipo": "texto",
               "dados": [
+                "O estresse térmico causado por frio intenso - que é um fenômeno esperado dentro das mudanças climáticas - pode afetar a saúde mental. Pesquisas mostram que a exposição a temperaturas muito baixas pode aumentar o risco de crises entre pessoas com diagnóstico de esquizofrenia. Parece haver um padrão sazonal na incidência dessas condições, com aumento de casos nos meses de inverno e início da primavera, períodos que costumam apresentar níveis elevados de poluição atmosférica. Essa combinação pode ter um impacto sinérgico na saúde mental, aumentando a vulnerabilidade de populações já expostas a múltiplos fatores de risco.",
                 "<b>Populações em risco:</b>",
                 "Pessoas idosas, pessoas com deficiência intelectual, autismo e outras condições em saúde mental, como esquizofrenia e bipolaridade, estão em maior risco de crises e hospitalizações devido ao calor. Populações indígenas são particularmente vulneráveis devido à sua dependência dos recursos naturais para subsistência e à sua conexão cultural e espiritual com a terra, de maneira que o calor pode intensificar as condições socioeconômicas adversas, aumentando o estresse psicológico e os problemas de saúde mental. Além disso, pessoas com abuso de substâncias apresentam maior vulnerabilidade, pessoas de baixa renda, que trabalham/vivem em áreas rurais, pessoas em situação de rua, também podem estar mais suscetíveis."
               ]
@@ -1675,6 +1751,8 @@
             {
               "tipo": "texto",
               "dados": [
+                "A poluição do ar tem um impacto significativo no sistema neurológico, afetando tanto, o desenvolvimento neurocognitivo em crianças, quanto a progressão de doenças neurodegenerativas em adultos. Além de estar envolvido no aumento do risco de AVC, podendo desencadear a doença mesmo após exposição a curto prazo ou ainda, aumentar o risco de eventos futuros. Poluentes atmosféricos, como material particulado fino (MP), em especial MP 2,5, óxidos de nitrogênio (NOx) e ozônio (O3) são os principais envolvidos nestes riscos. A exposição ao material particulado fino transportado pelo ar é responsável por desencadear neuroinflamação, estresse oxidativo, ativação microglial, disfunção cerebrovascular e ruptura da barreira hematoencefálica.",
+                "<b>Populações em risco:</b>",
                 "Os idosos e pacientes com doenças cardiovasculares, por ter aumento no risco de demência; residentes urbanos, especialmente em proximidade a complexos industriais ou rodovias de tráfego intenso, por estarem expostas a níveis mais altos de poluição do ar; pessoas em situação de rua. Fatores socioeconômicos como renda, acesso a recursos de saúde, e disponibilidade de espaços verdes e instalações esportivas podem modular os impactos da poluição do ar na saúde neurológica."
               ]
             }

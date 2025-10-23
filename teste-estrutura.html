@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Nova Estrutura - Capa Hierárquica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .section {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .banner-capa {
+            background: linear-gradient(135deg, #1351b4, #1e88e5);
+            color: white;
+            text-align: center;
+        }
+        .box-capa {
+            background: #e3f2fd;
+            border-left: 4px solid #1351b4;
+        }
+        .quadro {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        h1, h2, h3 {
+            color: #1351b4;
+        }
+        .banner-capa h1, .banner-capa h2 {
+            color: white;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste da Nova Estrutura Hierárquica da Capa</h1>
+    
+    <!-- BannerCapa -->
+    <section class="section banner-capa">
+        <h2>Seja bem-vindo(a) ao <strong>Guia de Mudanças Climáticas e Saúde</strong>!</h2>
+        <div class="content">
+            <p>Este aplicativo foi elaborado para apoiar você, profissional da saúde, na importante missão de compreender o impacto da mudança do clima na saúde. Ele integra os esforços do Ministério da Saúde para preparar as equipes e contribuir para que todas as pessoas enfrentem, de forma qualificada, os desafios que a mudança do clima traz para o nosso trabalho cotidiano. E para você cidadão(ã), o aplicativo apresenta orientações de como enfrentar os impactos dessas mudanças. Vamos fortalecer o cuidado com a sua saúde e tornar nosso trabalho ainda mais preparado e adaptado a essa nova realidade!</p>
+            <img src="/images/logo-app.svg" alt="marca do Guia de Mudanças Climáticas e Saúde e Saúde">
+        </div>
+    </section>
+
+    <!-- Box -->
+    <section class="section box-capa">
+        <h3>Conteúdo Adicional do Box</h3>
+        <p>Este é um box que pode conter conteúdo adicional abaixo do banner</p>
+        <img src="/images/Frame1000000960.png" alt="Imagem ilustrativa do box">
+        
+        <!-- Quadro dentro do Box -->
+        <div class="quadro">
+            <h4>Você sabe o que é um animal peçonhento?</h4>
+            <p>São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros.</p>
+            <p>Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.</p>
+            <p>Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros.</p>
+            <img src="/images/Frame1000000960.png" alt="São duas sua fotografias a primeira tem uma cobre mostrando as presas e a segunda o telson, ferrão, de um escorpião">
+        </div>
+    </section>
+
+    <!-- Capítulos -->
+    <section class="section">
+        <h3>Capítulos Disponíveis</h3>
+        <div class="capitulo">
+            <h4>Equidade em Saúde em Gênero e mudanças climáticas</h4>
+            <p>A equidade, é um dos princípios do SUS que, está profundamente relacionado às mudanças climáticas e contribui para superação das desigualdades geradas por injustiças e pelo racismo ambiental. As populações mais impactadas são as que, em geral, menos contribuem para a degradação ambiental.</p>
+            <p>No entanto, devido a processos históricos de opressão e exclusão, vivem e trabalham em condições que as expõem de forma desproporcional aos impactos das mudanças climáticas, como em territórios com infraestrutura urbana e habitacional precária, baixa qualidade do ar, maior exposição ao calor extremo, e vulnerabilidade a doenças transmissíveis, dentre outras.</p>
+        </div>
+    </section>
+
+    <script>
+        console.log("Estrutura da Capa Hierárquica:");
+        console.log("- BannerCapa: Banner principal com título e conteúdo");
+        console.log("- Box: Conteúdo adicional com quadros e imagens");
+        console.log("- Capítulos: Navegação para conteúdo principal");
+        console.log("✅ Nova estrutura implementada com sucesso!");
+    </script>
+</body>
+</html>

@@ -8,7 +8,7 @@
       <template v-for="(item, index) in conteudo" :key="index">
 
         <!-- Texto -->
-        <div v-if="item.tipo === 'texto'" class="content-item text-content sus-card-info my-1">
+        <div v-if="item.tipo === 'texto'" class="content-item text-content sus-card-info my-1 meneleu">
           <div v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="card-info-text-block mb-1">
             <p class="mx-0 my-0 px-0 py-0" v-html="paragrafo"></p>
           </div>
