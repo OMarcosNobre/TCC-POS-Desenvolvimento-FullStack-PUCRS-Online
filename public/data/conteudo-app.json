@@ -56,41 +56,6 @@
         {
           "tipo": "imagem",
           "dados": {
-            "src": "/images/Presa.png",
-            "alt": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Telson.png",
-            "alt": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Cerdas-urticantes.png",
-            "alt": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Ferrão.png",
-            "alt": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Queliíceras.png",
-            "alt": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
             "src": "/images/Esporão.png",
             "alt": "Seis imagens de partes de animais peçonnhentos em sequência, presa, Telson, Cerdas urticantes, Ferrão, Queliíceras e Esporão"
           }
@@ -108,51 +73,6 @@
                   "Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.",
                   "Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros."
                 ]
-              },
-              {
-                "tipo": "imagem",
-                "dados": {
-                  "src": "/images/Presa.png",
-                  "alt": "",
-                  "descricao": "",
-                  "fonte": ""
-                }
-              },
-              {
-                "tipo": "imagem",
-                "dados": {
-                  "src": "/images/Telson.png",
-                  "alt": "",
-                  "descricao": "",
-                  "fonte": ""
-                }
-              },
-              {
-                "tipo": "imagem",
-                "dados": {
-                  "src": "/images/Cerdas-urticantes.png",
-                  "alt": "",
-                  "descricao": "",
-                  "fonte": ""
-                }
-              },
-              {
-                "tipo": "imagem",
-                "dados": {
-                  "src": "/images/Ferrão.png",
-                  "alt": "",
-                  "descricao": "",
-                  "fonte": ""
-                }
-              },
-              {
-                "tipo": "imagem",
-                "dados": {
-                  "src": "/images/Queliíceras.png",
-                  "alt": "",
-                  "descricao": "",
-                  "fonte": ""
-                }
               },
               {
                 "tipo": "imagem",
@@ -228,58 +148,45 @@
           ]
         },
         {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Presa.png",
-            "alt": "Imagem das presas de uma cobra",
-            "descricao": "",
-            "fonte": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Telson.png",
-            "alt": "Imagem do Telson do escorpião",
-            "descricao": "",
-            "fonte": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Cerdas-urticantes.png",
-            "alt": "Imagem das Cerdas urticantes de uma lagarta",
-            "descricao": "",
-            "fonte": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Ferrão.png",
-            "alt": "Imagem de um Ferrão de abelha, Queliíceras e Esporão",
-            "descricao": "",
-            "fonte": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Queliíceras.png",
-            "alt": "Imagem das Queliíceras de uma aranha e Esporão",
-            "descricao": "",
-            "fonte": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Esporão.png",
-            "alt": "Imagem de um Esporão de uma arraia",
-            "descricao": "Seis imagens de partes de animais peçonnhentos em sequência",
-            "fonte": ""
-          }
+          "tipo": "galeria_imagens",
+          "dados": [
+            {
+              "src": "/images/Presa.png",
+              "alt": "Imagem das presas de uma cobra",
+              "descricao": "",
+              "fonte": ""
+            },
+            {
+              "src": "/images/Telson.png",
+              "alt": "Imagem do Telson do escorpião",
+              "descricao": "",
+              "fonte": ""
+            },
+            {
+              "src": "/images/Cerdas-urticantes.png",
+              "alt": "Imagem das Cerdas urticantes de uma lagarta",
+              "descricao": "",
+              "fonte": ""
+            },
+            {
+              "src": "/images/Ferrão.png",
+              "alt": "Imagem de um Ferrão de abelha, Queliíceras e Esporão",
+              "descricao": "",
+              "fonte": ""
+            },
+            {
+              "src": "/images/Queliíceras.png",
+              "alt": "Imagem das Queliíceras de uma aranha e Esporão",
+              "descricao": "",
+              "fonte": ""
+            },
+            {
+              "src": "/images/Esporão.png",
+              "alt": "Imagem de um Esporão de uma arraia",
+              "descricao": "Seis imagens de partes de animais peçonnhentos em sequência",
+              "fonte": ""
+            }
+          ]
         },
         {
           "tipo": "texto",

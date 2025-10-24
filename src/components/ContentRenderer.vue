@@ -26,6 +26,11 @@
           </div>
         </div>
 
+        <!-- Galeria de Imagens -->
+        <div v-else-if="item.tipo === 'galeria_imagens'" class="content-item gallery-content mb-4">
+          <ImageGallery :images="item.dados" />
+        </div>
+
         <!-- Lista -->
         <div v-else-if="item.tipo === 'lista' && item.dados.itens && item.dados.itens.length > 0"
           class="content-item list-content my-0 ">
@@ -79,7 +84,7 @@
         </div>
 
         <!-- Tipo desconhecido -->
-        <div v-else-if="!['texto', 'imagem', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)"
+        <div v-else-if="!['texto', 'imagem', 'galeria_imagens', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)"
           class="content-item unknown-content mb-1">
           <div class="alert alert-warning">
             <i class="fas fa-exclamation-triangle me-2"></i>
@@ -111,6 +116,11 @@
           <p v-if="item.dados.descricao" class="mb-1" v-html="item.dados.descricao"></p>
           <p v-if="item.dados.fonte" class="mb-0"><em>Fonte: {{ item.dados.fonte }}</em></p>
         </div>
+      </div>
+
+      <!-- Galeria de Imagens -->
+      <div v-else-if="item.tipo === 'galeria_imagens'" class="content-item gallery-content mb-4">
+        <ImageGallery :images="item.dados" />
       </div>
 
       <!-- Lista b -->
@@ -166,7 +176,7 @@
       </div>
 
       <!-- Tipo desconhecido -->
-      <div v-else-if="!['texto', 'imagem', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)"
+      <div v-else-if="!['texto', 'imagem', 'galeria_imagens', 'lista', 'link', 'aspas', 'quadro'].includes(item.tipo)"
         class="content-item unknown-content mb-1">
         <div class="alert alert-warning">
           <i class="fas fa-exclamation-triangle me-2"></i>
@@ -180,6 +190,7 @@
 
 <script setup>
 import ContentHeader from './ContentHeader.vue';
+import ImageGallery from './ImageGallery.vue';
 
 defineProps({
   conteudo: {
