@@ -1,7 +1,7 @@
 {
   "site": {
     "Nome": "Meu SUS Digital",
-    "Descricao": "Guia de Animais Peçonhetos descinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil.",
+    "Descricao": "Guia de Animais Peçonhetos destinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil - Meu SUS Digital.",
     "Url": "https://guiadoclima.saude.gov.br/"
   },
   "branding": {
@@ -34,7 +34,9 @@
           "tipo": "imagem",
           "dados": {
             "src": "/images/logo-app.svg",
-            "alt": "Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde"
+            "alt": "Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde",
+            "descricao": "",
+            "fonte": ""
           }
         }
       ],
@@ -46,45 +48,52 @@
           "tipo": "texto",
           "dados": [
             "<h4>Você sabe o que é um animal peçonhento?</h4>",
-            "São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros."
-          ]
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Frame1000000960.png",
-            "alt": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Frame1000000960.png",
-            "alt": ""
-          }
-        },
-        {
-          "tipo": "imagem",
-          "dados": {
-            "src": "/images/Frame1000000960.png",
-            "alt": "Imagem ilustrativa do box"
-          }
-        },
-        {
-          "tipo": "texto",
-          "dados": [
-            "Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.",
-            "Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros."
-          ]
-        },
-        {
-          "tipo": "texto",
-          "dados": [
-            "<h4>Você sabe o que é um animal peçonhento?</h4>",
             "São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros.",
             "Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.",
             "Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros."
           ]
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Presa.png",
+            "alt": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Telson.png",
+            "alt": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Cerdas-urticantes.png",
+            "alt": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Ferrão.png",
+            "alt": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Queliíceras.png",
+            "alt": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Esporão.png",
+            "alt": "Seis imagens de partes de animais peçonnhentos em sequência, presa, Telson, Cerdas urticantes, Ferrão, Queliíceras e Esporão"
+          }
         },
         {
           "tipo": "quadro",
@@ -103,9 +112,62 @@
               {
                 "tipo": "imagem",
                 "dados": {
-                  "src": "/images/Frame1000000960.png",
-                  "alt": "São duas sua fotografias a primeira tem uma cobre mostrando as presas e a segunda o telson, ferrão, de um escorpião"
+                  "src": "/images/Presa.png",
+                  "alt": "",
+                  "descricao": "",
+                  "fonte": ""
                 }
+              },
+              {
+                "tipo": "imagem",
+                "dados": {
+                  "src": "/images/Telson.png",
+                  "alt": "",
+                  "descricao": "",
+                  "fonte": ""
+                }
+              },
+              {
+                "tipo": "imagem",
+                "dados": {
+                  "src": "/images/Cerdas-urticantes.png",
+                  "alt": "",
+                  "descricao": "",
+                  "fonte": ""
+                }
+              },
+              {
+                "tipo": "imagem",
+                "dados": {
+                  "src": "/images/Ferrão.png",
+                  "alt": "",
+                  "descricao": "",
+                  "fonte": ""
+                }
+              },
+              {
+                "tipo": "imagem",
+                "dados": {
+                  "src": "/images/Queliíceras.png",
+                  "alt": "",
+                  "descricao": "",
+                  "fonte": ""
+                }
+              },
+              {
+                "tipo": "imagem",
+                "dados": {
+                  "src": "/images/Esporão.png",
+                  "alt": "Seis imagens de partes de animais peçonnhentos em sequência, presa, Telson, Cerdas urticantes, Ferrão, Queliíceras e Esporão",
+                  "descricao": "",
+                  "fonte": ""
+                }
+              },
+              {
+                "tipo": "texto",
+                "dados": [
+                  "seja flexibilização zall"
+                ]
               }
             ]
           }
@@ -117,294 +179,36 @@
   "capitulos": [
     {
       "id": "cap-1",
-      "slug": "equidade-em-saude-em-genero-e-mudancas-climaticas",
-      "titulo": "Equidade em Saúde em Gênero e mudanças climáticas",
-      "icone": "fas fa-users",
+      "slug": "primeiros-socorros",
+      "titulo": "Primeiros Socorros",
+      "icone": "fas fa-briefcase-medical",
       "conteudo": [
         {
           "tipo": "texto",
           "dados": [
-            "A equidade, é um dos princípios do SUS que, está profundamente relacionado às mudanças climáticas e contribui para superação das desigualdades geradas por injustiças e pelo racismo ambiental. As populações mais impactadas são as que, em geral, menos contribuem para a degradação ambiental.",
-            "No entanto, devido a processos históricos de opressão e exclusão, vivem e trabalham em condições que as expõem de forma desproporcional aos impactos das mudanças climáticas, como em territórios com infraestrutura urbana e habitacional precária, baixa qualidade do ar, maior exposição ao calor extremo, e vulnerabilidade a doenças transmissíveis, dentre outras.",
-            "Essas populações são também as mais afetadas pelas consequências de desastres socioambientais, pela insegurança alimentar e nutricional, e pelas barreiras ao acesso a direitos sexuais e reprodutivos, entre outras dimensões da vulnerabilidade social. Diante desse cenário, é imperativo que a equidade seja adotada como eixo estruturante na formulação de políticas e ações voltadas para os impactos das mudanças climáticas sobre a saúde, contribuindo assim para a promoção da justiça climática.",
-            "<h4>Racismo ambiental</h4>",
-            "A expressão racismo ambiental foi criada na década de 1980 pelo Dr. Benjamin Franklin Chavis Jr., em meio a protestos contra depósitos de resíduos tóxicos no condado de Warren, no estado da Carolina do Norte (EUA), onde a maioria da população era negra.",
-            "Ainda hoje a estrutura racista da nossa sociedade, mantém pessoas negras, indígenas, moradoras de áreas periféricas, pessoas em situação de rua e em outras condições de vulnerabilidade vivendo, em sua maioria, em áreas de maior risco de enchentes, deslizamentos de terra, falta de acesso à água potável e ao saneamento básico etc. São essas também as populações mais afetadas pelos impactos das mudanças climáticas, embora não sejam as principais responsáveis pela sua intensificação (Invivo, 2022).",
-            "<h4>Gênero e mudanças climáticas</h4>",
-            "Normas sociais, papeis atribuídos e relações de gênero, influenciam de forma decisiva tanto a vulnerabilidade, quanto a capacidade adaptativa, frente aos impactos das mudanças climáticas na saúde. A crise climática, associada ao aprofundamento das desigualdades sociais, é resultado direto da ação humana e da persistência de estruturas históricas de opressão, como o racismo e o colonialismo (Weaver; Gad; Zota, 2023).",
-            "As mulheres representam cerca de 70% dos 1,3 bilhões de pessoas que vivem atualmente em situação de extrema pobreza, e estão desproporcionalmente expostas os efeitos adversos das mudanças climáticas.",
-            "As mudanças climáticas também amplificam riscos à saúde de pessoas pertencentes a minorias sexuais e de gênero devido à discriminação institucionalizada, ao estigma e à violência de gênero, sobretudo em contextos de deslocamento, emergência humanitária e insegurança alimentar (Kilpatrick et al., 2024; Simmonds et al., 2022).",
-            "<b>Vulnerabilidades intrínsecas</b>, associadas a características biológicas, fisiológicas, etárias ou individuais como crianças, gestantes, idosos e pessoas com doenças crônicas ou deficiência, que aumentam a suscetibilidade aos impactos climáticos.",
-            "<b>Vulnerabilidades socialmente produzidas</b>, que caracterizam grupos vulnerabilizados, aqueles submetidos a condições historicamente construídas de desigualdade, exclusão e opressão. Nesse caso, a vulnerabilidade não está no indivíduo, mas em seu contexto social, político e econômico."
+            "Em caso de acidente com animal peçonhento siga as instruções abaixo."
           ]
         },
         {
-          "tipo": "quadro",
+          "tipo": "lista",
           "dados": {
-            "titulo": "Populações e indivíduos de maior risco",
-            "icone": "fas fa-users",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Vulneráveis:</b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Crianças e pessoas idosas;",
-                    "Gestantes;",
-                    "Pessoas com doenças crônicas e comorbidades;",
-                    "Pessoas com transtorno mental, principalmente as formas graves;",
-                    "Pessoas com transtorno do desenvolvimento intelectual;",
-                    "Pessoas dependentes de drogas ilícitas ou álcool;",
-                    "Pessoas acamadas ou com mobilidade limitada e em cuidados paliativos;",
-                    "População indígena menor de 5 anos;",
-                    "População indígena isolada e/ou de recente contato."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Vulnerabilizados:</b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Mulheres;",
-                    "População LGBTQIA+;",
-                    "População negra;",
-                    "População indígena;",
-                    "Povos e Comunidades Tradicionais;",
-                    "Pessoas em maior risco de insegurança alimentar e nutricional e hídrica;",
-                    "Pessoas em situação de rua;",
-                    "Populações do campo, floresta e águas;",
-                    "Populações que vivem em localidades de difícil acesso geográfico;",
-                    "Pessoas em situação de vulnerabilidade socioeconômica;",
-                    "Pessoas que vivem em comunidades periféricas e/ou em ilhas urbanas de calor, com menor acesso a áreas verdes;",
-                    "Pessoas que vivem em áreas propensas a alagamentos e deslizamentos;",
-                    "Pessoas que vivem ou trabalham em áreas costeiras sob risco de fenômenos meteorológicos extremos;",
-                    "Pessoas que vivem ou trabalham próximas a locais com índices de qualidade do ar considerados prejudiciais à saúde humana;",
-                    "Trabalhadores expostos à poluição do ar em situações de queimadas (como bombeiros e brigadistas) e ao tráfego intenso (como motoristas);",
-                    "Pessoas sem acesso a ambientes climatizados;",
-                    "Trabalhadores ao ar livre e expostos ao sol;",
-                    "Trabalhadores do campo, das águas e das florestas."
-                  ]
-                }
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Impacto aos serviços de saúde",
-            "icone": "fas fa-clinic-medical",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Sobrecarga e demanda assistencial:</b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Aumento da demanda por atendimento, exigindo a readequação de recursos humanos, físicos, estruturais e de insumos;",
-                    "Mudança no perfil epidemiológico de doenças transmissíveis e acidentes por animais peçonhentos, exigindo adaptação dos protocolos assistenciais e intensificação da vigilância epidemiológica;",
-                    "Aumento da pressão sobre os trabalhadores da saúde, que também são afetados pela crise climática e enfrentam jornadas mais intensas, escassez de insumos, estresse físico e emocional, além de riscos relacionados a doenças transmissíveis e falta de infraestrutura adequada."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Barreiras de acesso e logística:</b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Dificuldades logísticas para transporte fluvial e aéreo em áreas indígenas, rurais e ribeirinhas devido à seca, estiagem, inundações ou incêndios florestais;",
-                    "Interrupção de comunicações por falhas no acesso à internet e telefonia durante eventos climáticos extremos;",
-                    "Falta de acesso à água potável nas unidades de saúde durante secas ou inundações;",
-                    "Interrupções no fornecimento de energia elétrica e outros serviços essenciais, comprometendo o funcionamento de equipamentos, conservação de medicamentos e atendimento emergencial."
-                  ]
-                }
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Comprometimento do abastecimento de medicamentos, insumos e equipamentos durante emergências climáticas;",
-                    "Falhas no sistema de ar-condicionado em períodos de calor extremo, prejudicando o conforto térmico e o armazenamento de medicamentos e insumos sensíveis;",
-                    "Alagamentos e danos estruturais em unidades de saúde não adaptadas para resistir a ventos fortes, enchentes ou calor extremo, evidenciando a falta de resiliência urbana."
-                  ]
-                }
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "A intensidade dos danos aos serviços de saúde é agravada por desigualdades socioeconômicas, condições demográficas e fatores geográficos específicos de cada território;",
-                    "Impactos climáticos sobre o território — como destruição de moradias, deslocamento populacional ou insegurança alimentar — afetam diretamente a capacidade de resposta e a pressão sobre os serviços de saúde locais."
-                  ]
-                }
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Recomendações para os serviços de saúde",
-            "icone": "fas fa-file-medical",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Fortalecimento institucional e da capacidade de adaptação: </b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Ampliar a capacidade do sistema de saúde para enfrentar os impactos das mudanças climáticas na saúde humana;",
-                    "Desenvolver planos de adaptação do setor saúde às mudanças climáticas em cada esfera de governança do sistema de saúde, considerando a regionalização e a organização em rede;",
-                    "Incluir nos planejamentos de gestão em saúde, ações de prevenção, preparação e resposta para emergências climáticas, considerando as ameaças, vulnerabilidades e os recursos financeiros, logísticos e humanos disponíveis nos territórios sanitários;",
-                    "Criar e fortalecer sistemas de alerta precoce e vigilância em saúde para doenças e agravos sensíveis ao clima;",
-                    "Elaborar painéis e indicadores para o monitoramento contínuo de eventos climáticos extremos e seus efeitos sobre a saúde pública."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Promoção de práticas clínicas sustentáveis e baseadas em evidência</b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Estimular a prática clínica baseada em evidências com uso racional de medicamentos, exames e recursos, priorizando tecnologias leves e sociais baseadas nos saberes tradicionais e práticas populares de cuidado dos territórios;",
-                    "Avaliar e considerar a descentralização de cuidados em saúde, com o uso, quando possível, de tecnologias como telessaúde e telemedicina, reduzindo deslocamentos desnecessários;",
-                    "Priorizar medicamentos eficazes que também tenham menor impacto ambiental, como a substituição de inaladores em spray (MDI) por inaladores de pó seco (DPI) sempre que possível, minimizando a emissão de gases de efeito estufa;",
-                    "Garantir que alternativas de menor carbono resultem em benefícios iguais ou superiores para o cuidado em saúde, sendo aceitas pela população usuária."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Educação, formação e comunicação em saúde: </b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Investir na formação técnica e permanente dos trabalhadores da saúde do SUS sobre os impactos das mudanças climáticas;",
-                    "Incluir os temas de mudanças climáticas nos currículos da graduação, materiais didáticos e programas de educação continuada;",
-                    "Identificar barreiras de conhecimento e resistências que dificultam a adoção de práticas sustentáveis pelos profissionais de saúde;",
-                    "Promover campanhas e ações educativas sobre saúde, mudanças climáticas, mitigação, adaptação e resiliência, com foco na Atenção Primária à Saúde;",
-                    "Reforçar estratégias de educação, comunicação e vigilância popular em saúde, valorizando os saberes locais e promovendo a participação comunitária."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Infraestrutura e sustentabilidade dos serviços: </b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Estimular ações que promovam a sustentabilidade nos serviços, como o uso de energia renovável, eficiência energética, transporte sustentável, descarte seguro de resíduos e uso responsável da água;",
-                    "Incentivar a transição agroecológica, a aquisição de alimentos locais, orgânicos e aqueles produzidos de forma sustentável nas compras públicas da saúde;",
-                    "Avaliar e promover a adequação das infraestruturas de unidades de saúde às novas realidades climáticas, especialmente em regiões vulneráveis;",
-                    "Melhorar o saneamento ambiental e o acesso à água potável nas unidades de saúde;",
-                    "Reduzir a pegada de carbono ao longo das cadeias de suprimentos da saúde, desde a produção até a entrega de insumos;",
-                    "Promover ações locais e comunitárias, como hortas, quintais produtivos e sistemas agroflorestais, que contribuam para a segurança alimentar e nutricional, incentivem o uso de Plantas Alimentícias Não Convencionais (PANCs) e plantas medicinais, e fortaleçam a sustentabilidade territorial dos serviços de saúde."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Pesquisa, financiamento e intersetorialidade: </b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Fomentar pesquisas sobre os efeitos das mudanças climáticas na saúde e sobre estratégias de mitigação e adaptação no setor saúde;",
-                    "Financiar ações intersetoriais de baixo carbono em saúde e em áreas correlatas (educação, agricultura, transporte, saneamento), com ênfase na promoção da equidade e da justiça climática;",
-                    "Desenvolver e apoiar programas como o Saúde na Escola e ações intersetoriais de educação ambiental voltadas à sustentabilidade e à resiliência comunitária."
-                  ]
-                }
-              },
-              {
-                "tipo": "texto",
-                "dados": [
-                  "<b>Organização e processo de trabalho: </b>"
-                ]
-              },
-              {
-                "tipo": "lista",
-                "dados": {
-                  "titulo": "",
-                  "itens": [
-                    "Construir planos de preparação para futuras Emergências em Saúde Pública (ESP), que contemplem ações de prevenção, promoção e cuidado à saúde mental dos trabalhadores dos serviços de saúde;",
-                    "Realizar formação, capacitação e treinamentos continuados para preparação dos trabalhadores da saúde para atuação em situações de ESP;",
-                    "Estabelecer diretrizes e protocolos objetivos, que organizem e ajustem as rotinas de trabalho para evitar a exposição dos trabalhadores a riscos psicossociais;",
-                    "Combater o estigma, a discriminação, o assédio e a violência física e/ou moral, garantindo um ambiente de trabalho acolhedor e seguro;",
-                    "Promover cuidado e apoio psicossocial aos trabalhadores respeitando as especificidades de cada território."
-                  ]
-                }
-              }
-            ],
-            "alt": []
-          }
-        },
-        {
-          "tipo": "quadro",
-          "dados": {
-            "titulo": "Mudanças climáticas e migrações",
-            "icone": "fas fa-hiking",
-            "conteudo": [
-              {
-                "tipo": "texto",
-                "dados": [
-                  "As mudanças climáticas intensificam os fatores ambientais que impactam a migração de pessoas. Mudanças nos padrões climáticos e eventos climáticos extremos, como ciclones, enchentes, secas prolongadas e incêndios florestais, podem forçar as pessoas a se deslocarem de seus territórios. E podem afetar a migração por meio de seus efeitos adversos nos fatores socioeconômicos, incluindo o comprometimento da produção, impactos negativos na saúde pública, além do surgimento ou intensificação de conflitos (IOM, 2025)."
-                ]
-              }
-            ],
-            "alt": []
+            "titulo": "",
+            "itens": [
+              "Procure atendimento médico imediatamente.",
+              "Se possível, fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.;",
+              "Se possível, e caso tal ação não atrase a ida do paciente ao atendimento médico, lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas). No caso de acidentes com lagartas, a água deve ser fria ou gelada;",
+              "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro;",
+              "Em caso de acidentes ofídicos, dê água potável para a vítima beber;",
+              "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios que possam levar à piora do quadro clínico, como anéis, pulseiras, fitas amarradas e calçados \"apertados\";",
+              "Em caso de acidentes por escorpiões, aranhas e peixes peçonhentos, compressas mornas podem ajudar a aliviar a dor;",
+              "Especificamente em casos de acidentes com águas-vivas e caravelas, primeiramente, para alívio da dor, use compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível). A remoção dos tentáculos aderidos à pele deve ser realizada de forma cuidadosa, preferencialmente com uso de pinça, lâmina ou cartão de banco. Aplique vinagre para desativar os tentáculos aderidos à pele;",
+              "A remoção do ferrão de abelhas pode ser feita apenas por raspagem com lâminas, e não com pinças. A remoção com pinças pode resultar na inoculação das toxinas ainda existentes no ferrão;",
+              "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (tipo de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato;",
+              "Não fazer curativo no local da picada, mordedura ou contato, pois pode favorecer a ocorrência de infecção;",
+              "Não dar bebidas alcoólicas ao acidentado ou outros líquidos como álcool, gasolina ou querosene, pois além de não terem efeito contra a peçonha, podem causar problemas gastrointestinais na vítima;",
+              "Não tentar \"chupar o veneno\". Essa ação apenas aumenta as chances de infecção no local;",
+              "Não utilizar urina, água-doce e gelo no local do acidente por caravelas ou águas-vivas."
+            ]
           }
         }
       ],
@@ -412,14 +216,76 @@
     },
     {
       "id": "cap-2",
-      "slug": "como-podemos-contribuir",
-      "titulo": "Como podemos contribuir",
-      "icone": "fas fa-hands-helping",
+      "slug": "animais-peconhentos",
+      "titulo": "Animais Peçonhentos",
+      "icone": "fas fa-spider",
       "conteudo": [
         {
           "tipo": "texto",
           "dados": [
-            "Capítulo dedicado às ações práticas que profissionais e população podem adotar para enfrentar os impactos das mudanças climáticas na saúde."
+            "<h4>Você sabe o que é um animal peçonhento?</h4>",
+            "São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros."
+          ]
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Presa.png",
+            "alt": "Imagem das presas de uma cobra",
+            "descricao": "",
+            "fonte": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Telson.png",
+            "alt": "Imagem do Telson do escorpião",
+            "descricao": "",
+            "fonte": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Cerdas-urticantes.png",
+            "alt": "Imagem das Cerdas urticantes de uma lagarta",
+            "descricao": "",
+            "fonte": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Ferrão.png",
+            "alt": "Imagem de um Ferrão de abelha, Queliíceras e Esporão",
+            "descricao": "",
+            "fonte": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Queliíceras.png",
+            "alt": "Imagem das Queliíceras de uma aranha e Esporão",
+            "descricao": "",
+            "fonte": ""
+          }
+        },
+        {
+          "tipo": "imagem",
+          "dados": {
+            "src": "/images/Esporão.png",
+            "alt": "Imagem de um Esporão de uma arraia",
+            "descricao": "Seis imagens de partes de animais peçonnhentos em sequência",
+            "fonte": ""
+          }
+        },
+        {
+          "tipo": "texto",
+          "dados": [
+            "Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.",
+            "Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros."
           ]
         }
       ],
@@ -723,9 +589,9 @@
     },
     {
       "id": "cap-3",
-      "slug": "calor",
-      "titulo": "Calor",
-      "icone": "fas fa-sun",
+      "slug": "guia-de-vigilancia",
+      "titulo": "Guia de Vigilância",
+      "icone": "fas fa-book-medical",
       "conteudo": [
         {
           "tipo": "texto",
@@ -3370,12 +3236,21 @@
     },
     {
       "id": "cap-14",
-      "slug": "equidade-em-saude-em-genero-e-mudancas-climaticas",
-      "titulo": "Equidade em Saúde em Gênero e mudanças climáticas",
-      "icone": "fas fa-users",
+      "slug": "rede-de-saude",
+      "titulo": "Rede de Saúde",
+      "icone": "fas fa-map-marked-alt",
       "conteudo": [],
       "secoes": [],
-      "hiperlink": "https://google.com"
+      "hiperlink": "https://meususdigital.saude.gov.br/publico/rede-saude"
+    },
+    {
+      "id": "cap-15",
+      "slug": "emergencia",
+      "titulo": "Emergência",
+      "icone": "fas fa-phone",
+      "conteudo": [],
+      "secoes": [],
+      "hiperlink": "tel:136"
     }
   ]
 }

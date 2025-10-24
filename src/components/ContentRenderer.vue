@@ -17,16 +17,12 @@
         <!-- Imagem -->
         <div v-else-if="item.tipo === 'imagem'" class="content-item image-content mb-4 text-center">
           <img :src="item.dados.src"
-            :alt="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')"
-            class="img-fluid rounded shadow"
-            :aria-label="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')" />
+            :alt="Array.isArray(item.dados.alt) ? item.dados.alt.join(' ') : (item.dados.alt || '')"
+            class="img-fluid rounded shadow" />
 
-          <div v-if="item.dados.alt && (Array.isArray(item.dados.alt) ? item.dados.alt.length > 0 : item.dados.alt)"
-            class="text-muted text-left mt-2 small">
-            <template v-if="Array.isArray(item.dados.alt)">
-              <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
-            </template>
-            <p v-else class="mb-0">{{ item.dados.alt }}</p>
+          <div v-if="item.dados.descricao || item.dados.fonte" class="image-caption text-muted text-left mt-2 small">
+            <p v-if="item.dados.descricao" class="mb-1" v-html="item.dados.descricao"></p>
+            <p v-if="item.dados.fonte" class="mb-0"><em>Fonte: {{ item.dados.fonte }}</em></p>
           </div>
         </div>
 
@@ -108,16 +104,12 @@
       <!-- Imagem -->
       <div v-else-if="item.tipo === 'imagem'" class="content-item image-content mb-4 text-center">
         <img :src="item.dados.src"
-          :alt="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')"
-          class="img-fluid rounded shadow"
-          :aria-label="Array.isArray(item.dados.alt) ? item.dados.alt[0] : (item.dados.alt || 'Imagem ilustrativa')" />
+          :alt="Array.isArray(item.dados.alt) ? item.dados.alt.join(' ') : (item.dados.alt || '')"
+          class="img-fluid rounded shadow" />
 
-        <div v-if="item.dados.alt && (Array.isArray(item.dados.alt) ? item.dados.alt.length > 0 : item.dados.alt)"
-          class="text-muted text-left mt-2 small">
-          <template v-if="Array.isArray(item.dados.alt)">
-            <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
-          </template>
-          <p v-else class="mb-0">{{ item.dados.alt }}</p>
+        <div v-if="item.dados.descricao || item.dados.fonte" class="image-caption text-muted text-left mt-2 small">
+          <p v-if="item.dados.descricao" class="mb-1" v-html="item.dados.descricao"></p>
+          <p v-if="item.dados.fonte" class="mb-0"><em>Fonte: {{ item.dados.fonte }}</em></p>
         </div>
       </div>
 

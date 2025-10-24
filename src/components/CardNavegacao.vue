@@ -15,7 +15,7 @@
       </span>
       <div class="text-weight-semi-bold text-up-02">{{ card.titulo }}</div>
     </div>
-    <div class="card-content py-2 px-0 d-flex justify-content-end">
+    <div v-if="card.descricao" class="card-content py-2 px-0 d-flex justify-content-end">
       <p class="m-0">{{ card.descricao }}</p>
     </div>
     <span class="line-separator my-2"></span>
@@ -46,7 +46,7 @@
       </span>
       <div class="text-weight-semi-bold text-up-02">{{ card.titulo }}</div>
     </div>
-    <div class="card-content py-2 px-0 d-flex justify-content-end">
+    <div v-if="card.descricao" class="card-content py-2 px-0 d-flex justify-content-end">
       <p class="m-0">{{ card.descricao }}</p>
     </div>
     <span class="line-separator my-2"></span>

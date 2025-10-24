@@ -19,7 +19,7 @@
         <div class="sus-card-info border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4">
 
           <!-- 1. Imagens primeiro -->
-          <div v-for="(item, index) in bannerImages" :key="index" class="content-item image-content mb-4 text-center images-banner-home">
+          <div v-for="(item, index) in bannerImages" :key="index" class="content-item image-content mb-0 text-center images-banner-home">
             <img :src="item.dados.src" :alt="item.dados.alt" class="img-fluid rounded shadow banner-image-responsive"
               :aria-label="item.dados.alt">
           </div>
