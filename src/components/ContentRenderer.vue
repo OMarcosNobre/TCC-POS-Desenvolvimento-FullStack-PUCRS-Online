@@ -27,7 +27,7 @@
         </div>
 
         <!-- Galeria de Imagens -->
-        <div v-else-if="item.tipo === 'galeria_imagens'" class="content-item gallery-content mb-4">
+        <div v-else-if="item.tipo === 'galeria_imagens'" class="content-item gallery-content mb-0">
           <ImageGallery :images="item.dados" />
         </div>
 

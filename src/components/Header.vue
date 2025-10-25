@@ -198,7 +198,7 @@ const updatePageData = async () => {
     if (route.path === '/') {
       // Usar o título da capa quando estiver na página inicial
       const capaData = getCapaData();
-      capaTitle.value = capaData?.titulo || 'Guia de Mudanças Climáticas';
+      capaTitle.value = capaData?.bannerCapa?.titulo || 'Guia de Mudanças Climáticas';
       currentPage.value = 'Início';
       breadcrumbs.value = [{ title: 'Início', to: '/' }];
     } else if (route.path === '/busca') {
