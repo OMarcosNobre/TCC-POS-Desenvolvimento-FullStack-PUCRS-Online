@@ -4,10 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "predev": "node script-txt-to-json/convert-txt-to-json.js",
     "dev": "vite",
-    "prebuild": "node script-txt-to-json/convert-txt-to-json.js",
-    "build": "vite build"
+    "build": "vite build",
+    "build:content": "node scripts/build-content.js",
+    "predev": "npm run build:content",
+    "prebuild": "npm run build:content"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.1.0",
