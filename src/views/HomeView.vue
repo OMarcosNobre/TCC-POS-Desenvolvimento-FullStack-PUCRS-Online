@@ -14,42 +14,27 @@
 
     <!-- Conteúdo principal quando carregado -->
     <div v-else>
-      <!-- BannerCapa - Banner principal -->
-      <section id="banner-capa" v-if="capaData?.bannerCapa?.conteudo?.length > 0">
-        <div class="sus-card-info border-acessivel text-center text-sm-left rounder-md py-4 px-3 mb-4">
-
+      <!-- Conteúdo da capa -->
+      <section id="conteudo-capa" v-if="capaData?.conteudo?.length > 0">
+        <div class="sus-card-info border-acessivel rounder-md py-4 px-3 mb-4">
           <!-- 1. Imagens primeiro -->
-          <div v-for="(item, index) in bannerImages" :key="index" class="content-item image-content mb-0 text-center images-banner-home">
-            <img :src="item.dados.src" :alt="item.dados.alt" class="img-fluid rounded shadow banner-image-responsive"
-              :aria-label="item.dados.alt">
+          <div v-for="(item, index) in capaImages" :key="index" class="content-item image-content mb-0 text-center">
+            <img :src="item.dados.src" :alt="Array.isArray(item.dados.alt) ? item.dados.alt.join(' ') : (item.dados.alt || '')" 
+                 class="img-fluid rounded shadow">
           </div>
 
-          <!-- 2. Título fixo + título do banner -->
+          <!-- 2. Título -->
           <h2 id="sus-titulo-home" class="py-0 m-0 align-content-center text-center">Seja bem-vindo(a) ao <strong>{{
-              capaData.bannerCapa.titulo || capaData.titulo }}</strong>!
+              capaData.titulo }}</strong>!
           </h2>
 
           <!-- 3. Textos por último -->
-          <div v-for="(item, index) in bannerTexts" :key="index" class="content-item text-content sus-card-info my-1">
+          <div v-for="(item, index) in capaTexts" :key="index" class="content-item text-content sus-card-info my-1 meneleu">
             <div class="card-info-text-block mb-1">
-              <p v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="mx-0 my-0 px-0 py-0">
-                {{ paragrafo }}
+              <p v-for="(paragrafo, pIndex) in item.dados" :key="pIndex" class="mx-0 my-0 px-0 py-0" v-html="paragrafo">
               </p>
             </div>
           </div>
-
-        </div>
-      </section>
-
-      <!-- Box - Conteúdo adicional abaixo do banner -->
-      <section id="box-capa" v-if="capaData?.box?.conteudo?.length > 0">
-        <ContentRenderer :conteudo="capaData.box.conteudo" :is-nested="false" />
-      </section>
-
-      <!-- Conteúdo direto da capa (para compatibilidade) -->
-      <section id="conteudo-capa" v-if="capaData?.conteudo?.length > 0">
-        <div class="sus-card-info border-acessivel rounder-md py-4 px-3 mb-4">
-          <ContentRenderer :conteudo="capaData.conteudo" :is-nested="false" />
         </div>
       </section>
 
@@ -83,16 +68,15 @@ import { getCapaData, getCapitulos, loading, error } from '../services/dataServi
 const capaData = computed(() => getCapaData())
 const capitulos = computed(() => getCapitulos())
 
-// Filtra imagens do BannerCapa
-const bannerImages = computed(() => {
-  return capaData.value?.bannerCapa?.conteudo?.filter(item => item.tipo === 'imagem') || []
+// Filtra imagens da capa
+const capaImages = computed(() => {
+  return capaData.value?.conteudo?.filter(item => item.tipo === 'imagem') || []
 })
 
-// Filtra textos do BannerCapa
-const bannerTexts = computed(() => {
-  return capaData.value?.bannerCapa?.conteudo?.filter(item => item.tipo === 'texto') || []
+// Filtra textos da capa
+const capaTexts = computed(() => {
+  return capaData.value?.conteudo?.filter(item => item.tipo === 'texto') || []
 })
-
 
 // A view usa os estados de loading e error diretamente do serviço global.
 </script>
