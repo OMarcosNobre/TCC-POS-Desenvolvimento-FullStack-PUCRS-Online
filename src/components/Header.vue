@@ -155,7 +155,7 @@ const route = useRoute();
 const router = useRouter();
 const currentPage = ref('Início');
 const breadcrumbs = ref([]);
-const capaTitle = ref('Guia de Mudanças Climáticas');
+const capaTitle = ref('Nome do MiniApp');
 const isHighContrast = ref(false);
 const searchTerm = ref('');
 const isSearchVisible = ref(false);
@@ -198,18 +198,18 @@ const updatePageData = async () => {
     if (route.path === '/') {
       // Usar o título da capa quando estiver na página inicial
       const capaData = getCapaData();
-      capaTitle.value = capaData?.bannerCapa?.titulo || 'Guia de Mudanças Climáticas';
+      capaTitle.value = capaData?.titulo || 'Nome do MiniApp';
       currentPage.value = 'Início';
       breadcrumbs.value = [{ title: 'Início', to: '/' }];
     } else if (route.path === '/busca') {
-      capaTitle.value = 'Guia de Mudanças Climáticas';
+      capaTitle.value = 'Nome do MiniApp';
       currentPage.value = 'Resultados da Busca';
       breadcrumbs.value = [
         { title: 'Início', to: '/' },
         { title: 'Busca', to: '/busca' }
       ];
     } else {
-      capaTitle.value = 'Guia de Mudanças Climáticas';
+      capaTitle.value = 'Nome do MiniApp';
       breadcrumbs.value = generateBreadcrumbs(capituloSlug, secaoSlug, pontoSlug);
       if (breadcrumbs.value.length > 0) {
         currentPage.value = breadcrumbs.value[breadcrumbs.value.length - 1].title;
@@ -220,7 +220,7 @@ const updatePageData = async () => {
     
   } catch (error) {
     console.error('Erro ao carregar dados da página:', error);
-    capaTitle.value = 'Guia de Mudanças Climáticas';
+    capaTitle.value = 'Nome do MiniApp';
     currentPage.value = 'Página';
     breadcrumbs.value = [];
   }
