@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { TxtToNewJsonConverter } from '../src/services/convert-txt-to-json.js';
+import { TxtValidator } from './validate-txt.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -38,22 +39,50 @@ async function buildContent() {
     console.log(`\n🔄 Processando: ${txtFile} → ${jsonFileName}`);
     
     try {
-      const converter = new TxtToNewJsonConverter();
+      // 1. VALIDAÇÃO
+      console.log('🔍 Validando estrutura TXT...');
+      const validator = new TxtValidator();
       const txtContent = fs.readFileSync(txtPath, 'utf8');
+      const validationResult = validator.validateStructure(txtContent);
+      
+      if (!validationResult.isValid) {
+        console.error('❌ Erros de validação encontrados:');
+        validationResult.errors.forEach(error => console.error(`   - ${error}`));
+        console.error('\n💡 Corrija os erros antes de prosseguir com o build.');
+        process.exit(1);
+      }
+      
+      // 2. CONVERSÃO (após validação bem-sucedida)
+      console.log('🔄 Convertendo TXT para JSON...');
+      const converter = new TxtToNewJsonConverter();
       const jsonData = converter.parseTxtContent(txtContent);
       
-      // Salvar JSON
+      // 3. SALVAR JSON
       fs.writeFileSync(jsonPath, JSON.stringify(jsonData, null, 2));
       console.log(`✅ JSON gerado: ${jsonPath}`);
       
-      // Estatísticas
-      console.log('📊 Estatísticas:');
-      console.log(`   - Capítulos: ${jsonData.capitulos.length}`);
-      console.log(`   - Seções: ${jsonData.capitulos.reduce((acc, cap) => acc + (cap.secoes?.length || 0), 0)}`);
-      console.log(`   - Pontos: ${jsonData.capitulos.reduce((acc, cap) => acc + (cap.secoes?.reduce((secAcc, sec) => secAcc + (sec.pontos?.length || 0), 0) || 0), 0)}`);
+      // 4. ESTATÍSTICAS DETALHADAS
+      console.log('📊 Estatísticas de validação:');
+      console.log(`   - Capítulos: ${validationResult.stats.chapters}`);
+      console.log(`   - Seções: ${validationResult.stats.sections}`);
+      console.log(`   - Pontos: ${validationResult.stats.points}`);
+      console.log(`   - Detalhes: ${validationResult.stats.details}`);
+      console.log(`   - Imagens: ${validationResult.stats.images}`);
+      console.log(`   - Listas: ${validationResult.stats.lists}`);
+      console.log(`   - Galerias: ${validationResult.stats.galleries}`);
+      console.log(`   - Citações: ${validationResult.stats.quotes}`);
+      console.log(`   - Links: ${validationResult.stats.links}`);
+      console.log(`   - Quadros: ${validationResult.stats.boxes}`);
+      
+      // Avisos (se houver)
+      if (validationResult.warnings.length > 0) {
+        console.log('\n⚠️  Avisos:');
+        validationResult.warnings.forEach(warning => console.log(`   - ${warning}`));
+      }
       
     } catch (error) {
       console.error(`❌ Erro ao processar ${txtFile}:`, error.message);
+      process.exit(1);
     }
   }
   

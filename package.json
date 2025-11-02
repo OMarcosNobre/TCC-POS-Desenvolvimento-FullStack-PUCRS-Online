@@ -7,8 +7,12 @@
     "dev": "vite",
     "build": "vite build",
     "build:content": "node scripts/build-content.js",
-    "predev": "npm run build:content",
-    "prebuild": "npm run build:content"
+    "predev": "npm run validate && npm run build:content",
+    "prebuild": "npm run validate && npm run build:content",
+    "validate": "node scripts/validate-txt.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "test:coverage": "node --experimental-vmmodules node_modules/jest/bin/jest.js --coverage"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.1.0",
@@ -19,6 +23,14 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.1",
     "vite": "^7.1.2",
-    "vite-plugin-pwa": "^1.1.0"
+    "vite-plugin-pwa": "^1.1.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "babel-jest": "^29.7.0",
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@vue/test-utils": "^2.4.4",
+    "@testing-library/vue": "^8.1.0",
+    "@testing-library/jest-dom": "^6.4.2"
   }
 }

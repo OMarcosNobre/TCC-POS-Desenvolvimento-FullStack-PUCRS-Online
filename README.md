@@ -230,7 +230,36 @@ npm run build
 
 Os arquivos estáticos serão gerados na pasta `/dist`, prontos para serem hospedados em qualquer servidor web.
 
----
+### 🧪 Testes e Validação de Conteúdo
+
+O sistema de testes deste projeto é focado em garantir a robustez e a integridade da nossa pipeline de dados, que é o processo de validação e conversão do arquivo de texto (`.txt`) para o formato JSON que a aplicação consome.
+
+Isso garante que modificações no conteúdo ou nas regras de validação sejam verificadas automaticamente, prevenindo a introdução de erros que poderiam quebrar a aplicação em produção.
+
+#### Tecnologias Utilizadas
+
+*   **[Jest](https://jestjs.io/):** Framework de testes para JavaScript.
+*   **[Babel](https://babeljs.io/):** Utilizado através do `babel-jest` para permitir o uso de sintaxe moderna de JavaScript (ES Modules) nos testes.
+
+#### Como Executar os Testes
+
+Use os seguintes scripts do `npm` para rodar os testes:
+
+*   **Rodar todos os testes uma vez:**
+    ```bash
+npm test
+    ```
+
+*   **Rodar os testes em modo "watch" (executa novamente a cada alteração):**
+    ```bash
+npm run test:watch
+    ```
+
+*   **Rodar os testes e gerar um relatório de cobertura:**
+    ```bash
+npm run test:coverage
+    ```
+    Isso criará uma pasta `coverage/` com um relatório detalhado em HTML, mostrando quais partes do código estão cobertas pelos testes.
 
 ## 🛠️ Ferramentas e Componentes Internos
 
@@ -305,6 +334,26 @@ Os arquivos estáticos serão gerados na pasta `/dist`, prontos para serem hospe
 ├── package.json          # Dependências e scripts do projeto.
 └── README.md             # Esta documentação.
 ```
+
+#### Estrutura dos Testes
+
+Os arquivos de teste estão localizados na pasta `/tests` e são divididos em duas categorias:
+
+1. **Testes Unitários (`/tests/unit`)**
+    - **Propósito:** Testam as menores unidades de lógica do sistema de forma isolada.
+    - `txt-validator.test.js`: Testa a classe `TxtValidator`. Garante que ela é capaz de identificar corretamente arquivos `.txt` válidos e inválidos de acordo com as regras de negócio (blocos obrigatórios, hierarquia, etc.).
+    - `txt-converter.test.js`: Testa a lógica de conversão de `.txt` para JSON. Atualmente, utiliza um "mock" (uma simulação) para verificar os conceitos fundamentais da transformação dos dados.
+
+2. **Testes de Integração (`/tests/integration`)**
+    - **Propósito:** Testam como as diferentes unidades do sistema funcionam em conjunto.
+    - `pipeline.test.js`: **Este é o teste mais importante do projeto.** Ele simula o pipeline de dados de ponta a ponta: cria arquivos `.txt` (válidos e inválidos), executa o validador real sobre eles e confere se os erros e estatísticas gerados são exatamente os esperados. Ele garante que o processo como um todo é coeso e funcional.
+
+#### Escrevendo Novos Testes
+
+Ao realizar manutenções ou adicionar funcionalidades, siga estas diretrizes:
+
+- **Nova regra de validação?** Se você adicionar uma nova regra em `scripts/validate-txt.js` (por exemplo, um novo campo obrigatório), adicione um novo teste em `tests/unit/txt-validator.test.js` para validar essa regra especificamente. Atualize também os dados de teste em `tests/integration/pipeline.test.js` para refletir a mudança.
+- **Mudança na estrutura do JSON?** Se a forma como o JSON é gerado mudar, os testes em `tests/unit/txt-converter.test.js` devem ser atualizados.
 
 ---
 
