@@ -2,7 +2,7 @@
   "site": {
     "Nome": "Meu SUS Digital",
     "Descricao": "Guia de Animais Peçonhetos destinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil - Meu SUS Digital.",
-    "Url": "https://guiadoclima.saude.gov.br/"
+    "Url": "https://www.meususdigital.saude.gov.br/animaispeconhentos/"
   },
   "branding": {
     "Logo": "/images/logo-msd.svg",
@@ -32,9 +32,7 @@
       {
         "tipo": "texto",
         "dados": [
-          "O aplicativo Animais Peçonhentos Brasil é uma iniciativa da Coordenação-Geral de Vigilância de Zoonoses e Doenças de Transmissão Vetorial do Ministério da Saúde (CGZV/DEDT/SVSA/MS) em parceria com a Secretaria de Informação e Saúde Digital (SEIDIGI) que oferece uma plataforma completa para ajudar você a se proteger dos acidentes por animais peçonhentos. Descubra tudo sobre os principais animais peçonhentos de importância em saúde, incluindo características e distribuição geográfica. Receba orientações detalhadas sobre prevenção de acidentes e procedimentos de primeiros socorros em caso de emergência. Além disso, encontre facilmente os pontos de atendimento soroterápico mais próximos e trace rotas até esses locais.",
-          "<h4> Titulo turuloaosdfasndioas </h4>",
-          "O aplicativo Animais Peçonhentos Brasil é uma iniciativa da Coordenação-Geral de Vigilância de Zoonoses e Doenças de Transmissão Vetorial do Ministério da Saúde (CGZV/DEDT/SVSA/MS) em parceria com a Secretaria de Informação e Saúde Digital (SEIDIGI) que oferece uma plataforma completa para ajudar você a se proteger dos acidentes por animais peçonhentos. Descubra tudo sobre os principais animais peçonhentos de importância em saúde, incluindo características e distribuição geográfica. Receba orientações detalhadas sobre prevenção de acidentes e procedimentos de primeiros socorros em caso de emergência. Além disso, encontre facilmente os pontos de atendimento soroterápico mais próximos e trace rotas até esses locais."
+          "O aplicativo <b>Animais Peçonhentos Brasil</b> é uma iniciativa da Coordenação-Geral de Vigilância de Zoonoses e Doenças de Transmissão Vetorial do Ministério da Saúde (CGZV/DEDT/SVSA/MS) em parceria com a Secretaria de Informação e Saúde Digital (SEIDIGI) que oferece uma plataforma completa para ajudar você a se proteger dos acidentes por animais peçonhentos. Descubra tudo sobre os principais animais peçonhentos de importância em saúde, incluindo características e distribuição geográfica. Receba orientações detalhadas sobre prevenção de acidentes e procedimentos de primeiros socorros em caso de emergência. Além disso, encontre facilmente os pontos de atendimento soroterápico mais próximos e trace rotas até esses locais."
         ]
       },
       {
@@ -63,25 +61,210 @@
           ]
         },
         {
-          "tipo": "lista",
+          "tipo": "galeria_imagens",
           "dados": {
-            "titulo": "",
-            "itens": [
-              "Procure atendimento médico imediatamente.",
-              "Se possível, fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.;",
-              "Se possível, e caso tal ação não atrase a ida do paciente ao atendimento médico, lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas). No caso de acidentes com lagartas, a água deve ser fria ou gelada;",
-              "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro;",
-              "Em caso de acidentes ofídicos, dê água potável para a vítima beber;",
-              "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios que possam levar à piora do quadro clínico, como anéis, pulseiras, fitas amarradas e calçados \"apertados\";",
-              "Em caso de acidentes por escorpiões, aranhas e peixes peçonhentos, compressas mornas podem ajudar a aliviar a dor;",
-              "Especificamente em casos de acidentes com águas-vivas e caravelas, primeiramente, para alívio da dor, use compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível). A remoção dos tentáculos aderidos à pele deve ser realizada de forma cuidadosa, preferencialmente com uso de pinça, lâmina ou cartão de banco. Aplique vinagre para desativar os tentáculos aderidos à pele;",
-              "A remoção do ferrão de abelhas pode ser feita apenas por raspagem com lâminas, e não com pinças. A remoção com pinças pode resultar na inoculação das toxinas ainda existentes no ferrão;",
-              "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (tipo de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato;",
-              "Não fazer curativo no local da picada, mordedura ou contato, pois pode favorecer a ocorrência de infecção;",
-              "Não dar bebidas alcoólicas ao acidentado ou outros líquidos como álcool, gasolina ou querosene, pois além de não terem efeito contra a peçonha, podem causar problemas gastrointestinais na vítima;",
-              "Não tentar \"chupar o veneno\". Essa ação apenas aumenta as chances de infecção no local;",
-              "Não utilizar urina, água-doce e gelo no local do acidente por caravelas ou águas-vivas."
-            ]
+            "images": [
+              {
+                "src": "/images/primeiros-socorros-01.png",
+                "alt": "Em caso de acidente, procure atendimento médico imediatamente.",
+                "descricao": "Em caso de acidente, procure atendimento médico imediatamente.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-02.png",
+                "alt": "Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                "descricao": "Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-03.png",
+                "alt": "Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).",
+                "descricao": "Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-04.png",
+                "alt": "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.",
+                "descricao": "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-05.png",
+                "alt": "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.",
+                "descricao": "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-06.png",
+                "alt": "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.",
+                "descricao": "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-07.png",
+                "alt": "Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                "descricao": "Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-08.png",
+                "alt": "Não tentar “chupar o veneno”.",
+                "descricao": "Não tentar “chupar o veneno”.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-09.png",
+                "alt": "Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.",
+                "descricao": "Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-10.png",
+                "alt": "Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.",
+                "descricao": "Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-11.png",
+                "alt": "Aplique vinagre para desativar os tentáculos aderidos à pele.",
+                "descricao": "Aplique vinagre para desativar os tentáculos aderidos à pele.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-12.png",
+                "alt": "Compressas mornas podem ajudar a aliviar a dor.",
+                "descricao": "Compressas mornas podem ajudar a aliviar a dor.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-13.png",
+                "alt": "compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).",
+                "descricao": "compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-14.png",
+                "alt": "Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.",
+                "descricao": "Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-15.png",
+                "alt": "Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.",
+                "descricao": "Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-16.png",
+                "alt": "Manter a grama aparada.",
+                "descricao": "Manter a grama aparada.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-17.png",
+                "alt": "Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.",
+                "descricao": "Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-18.png",
+                "alt": "Sacudir e examinar roupas e sapatos antes de usá-los.",
+                "descricao": "Sacudir e examinar roupas e sapatos antes de usá-los.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-19.png",
+                "alt": "Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.",
+                "descricao": "Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-20.png",
+                "alt": "Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.",
+                "descricao": "Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-21.png",
+                "alt": "Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.",
+                "descricao": "Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-22.png",
+                "alt": "Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.",
+                "descricao": "Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-23.png",
+                "alt": "Afastar as camas e os berços das paredes.",
+                "descricao": "Afastar as camas e os berços das paredes.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-24.png",
+                "alt": "A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.",
+                "descricao": "A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-25.png",
+                "alt": "Evitar que roupas de cama e mosquiteiros encostem no chão.",
+                "descricao": "Evitar que roupas de cama e mosquiteiros encostem no chão.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-26.png",
+                "alt": "Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.",
+                "descricao": "Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-27.png",
+                "alt": "Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.",
+                "descricao": "Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-28.png",
+                "alt": "Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.",
+                "descricao": "Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-29.png",
+                "alt": "Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.",
+                "descricao": "Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-30.png",
+                "alt": "Não pendurar roupas nas paredes.",
+                "descricao": "Não pendurar roupas nas paredes.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-31.png",
+                "alt": "Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.",
+                "descricao": "Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-32.png",
+                "alt": "Não mexer em colmeias e vespeiros.",
+                "descricao": "Não mexer em colmeias e vespeiros.",
+                "fonte": ""
+              },
+              {
+                "src": "/images/primeiros-socorros-33.png",
+                "alt": "",
+                "descricao": "Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.",
+                "fonte": ""
+              }
+            ],
+            "descricaoGaleria": "",
+            "fonteGaleria": ""
           }
         }
       ],

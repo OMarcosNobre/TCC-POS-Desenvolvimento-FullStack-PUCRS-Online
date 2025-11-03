@@ -195,21 +195,20 @@ const updatePageData = async () => {
     
     const { capituloSlug, secaoSlug, pontoSlug } = route.params;
 
+    // Sempre usar o título da capa, independente da página
+    const capaData = getCapaData();
+    capaTitle.value = capaData?.titulo || 'Nome do MiniApp';
+
     if (route.path === '/') {
-      // Usar o título da capa quando estiver na página inicial
-      const capaData = getCapaData();
-      capaTitle.value = capaData?.titulo || 'Nome do MiniApp';
       currentPage.value = 'Início';
       breadcrumbs.value = [{ title: 'Início', to: '/' }];
     } else if (route.path === '/busca') {
-      capaTitle.value = 'Nome do MiniApp';
       currentPage.value = 'Resultados da Busca';
       breadcrumbs.value = [
         { title: 'Início', to: '/' },
         { title: 'Busca', to: '/busca' }
       ];
     } else {
-      capaTitle.value = 'Nome do MiniApp';
       breadcrumbs.value = generateBreadcrumbs(capituloSlug, secaoSlug, pontoSlug);
       if (breadcrumbs.value.length > 0) {
         currentPage.value = breadcrumbs.value[breadcrumbs.value.length - 1].title;
