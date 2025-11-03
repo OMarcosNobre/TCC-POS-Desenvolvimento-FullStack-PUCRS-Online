@@ -210,54 +210,54 @@ Siga os passos abaixo para configurar e executar o projeto localmente.
 
 - **Desenvolvimento Local**
 
-Para iniciar o servidor de desenvolvimento com hot-reload, execute:
+    Para iniciar o servidor de desenvolvimento com hot-reload, execute:
 
-```bash
-npm run dev
-```
+    ```
+    npm run dev
+    ```
 
-Este comando fará duas coisas:
-1.  Executará o script `build:content` para converter o arquivo `.txt` mais recente da pasta `/datatxt` em `/public/data/conteudo-app.json`.
-2.  Iniciará o servidor do Vite, geralmente na porta `http://localhost:5173`.
+    Este comando fará duas coisas:
+    1.  Executará o script `build:content` para converter o arquivo `.txt` mais recente da pasta `/datatxt` em `/public/data/conteudo-app.json`.
+    2.  Iniciará o servidor do Vite, geralmente na porta `http://localhost:5173`.
 
 - **Build para Produção**
 
-Para gerar a versão final e otimizada do site para publicação, execute:
+    Para gerar a versão final e otimizada do site para publicação, execute:
 
-```bash
-npm run build
-```
+    ```
+    npm run build
+    ```
 
-Os arquivos estáticos serão gerados na pasta `/dist`, prontos para serem hospedados em qualquer servidor web.
+    Os arquivos estáticos serão gerados na pasta `/dist`, prontos para serem hospedados em qualquer servidor web.
 
 ### 🧪 Testes e Validação de Conteúdo
 
-O sistema de testes deste projeto é focado em garantir a robustez e a integridade da nossa pipeline de dados, que é o processo de validação e conversão do arquivo de texto (`.txt`) para o formato JSON que a aplicação consome.
+    O sistema de testes deste projeto é focado em garantir a robustez e a integridade da nossa pipeline de dados, que é o processo de validação e conversão do arquivo de texto (`.txt`) para o formato JSON que a aplicação consome.
 
-Isso garante que modificações no conteúdo ou nas regras de validação sejam verificadas automaticamente, prevenindo a introdução de erros que poderiam quebrar a aplicação em produção.
+    Isso garante que modificações no conteúdo ou nas regras de validação sejam verificadas automaticamente, prevenindo a introdução de erros que poderiam quebrar a aplicação em produção.
 
 #### Tecnologias Utilizadas
 
-*   **[Jest](https://jestjs.io/):** Framework de testes para JavaScript.
-*   **[Babel](https://babeljs.io/):** Utilizado através do `babel-jest` para permitir o uso de sintaxe moderna de JavaScript (ES Modules) nos testes.
+    *   **[Jest](https://jestjs.io/):** Framework de testes para JavaScript.
+    *   **[Babel](https://babeljs.io/):** Utilizado através do `babel-jest` para permitir o uso de sintaxe moderna de JavaScript (ES Modules) nos testes.
 
 #### Como Executar os Testes
 
-Use os seguintes scripts do `npm` para rodar os testes:
+    Use os seguintes scripts do `npm` para rodar os testes:
 
-*   **Rodar todos os testes uma vez:**
-    ```bash
-npm test
+*  **Rodar todos os testes uma vez:**
+    ```
+    npm test
     ```
 
-*   **Rodar os testes em modo "watch" (executa novamente a cada alteração):**
-    ```bash
-npm run test:watch
+*  **Rodar os testes em modo "watch" (executa novamente a cada alteração):**
+    ```
+    npm run test:watch
     ```
 
-*   **Rodar os testes e gerar um relatório de cobertura:**
-    ```bash
-npm run test:coverage
+*  **Rodar os testes e gerar um relatório de cobertura:**
+    ```
+    npm run test:coverage
     ```
     Isso criará uma pasta `coverage/` com um relatório detalhado em HTML, mostrando quais partes do código estão cobertas pelos testes.
 
@@ -267,11 +267,11 @@ npm run test:coverage
 
 **Navegação e Layout:**
 
-- `Header` - Cabeçalho com logo e navegação
-- `Footer` - Rodapé institucional
-- `Sidebar` - Menu lateral de navegação
-- `Breadcrumb` - Navegação hierárquica
-- `CardNavegacao` - Cards de acesso rápido
+    - `Header` - Cabeçalho com logo e navegação
+    - `Footer` - Rodapé institucional
+    - `Sidebar` - Menu lateral de navegação
+    - `Breadcrumb` - Navegação hierárquica
+    - `CardNavegacao` - Cards de acesso rápido
 
 **Conteúdo e Mídia:**
 
