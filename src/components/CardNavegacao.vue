@@ -5,7 +5,6 @@
     :href="card.hiperlink"
     id="sus-card"
     class="sus-card h-fixed border-acessivel text-center text-sm-left rounder-md col-12 col-sm-6 col-md-4 col-lg-3 p-3"
-    type="button"
   >
     <div class="card-header d-flex align-items-center pt-0 pb-2 px-0">
       <span class="sus-avatar mr-2">
@@ -20,13 +19,9 @@
     </div>
     <span class="line-separator my-2"></span>
     <div class="card-footer pt-2 pb-0 px-0 d-flex justify-content-end align-items-center">
-      <a 
-        :href="card.hiperlink"
-        class="br-button"
-        type="button"
-      >
+      <span class="br-button">
         Mais Detalhes
-      </a>
+      </span>
     </div>
   </a>
 
@@ -36,7 +31,6 @@
     :to="card.link"
     id="sus-card"
     class="sus-card h-fixed border-acessivel text-center text-sm-left rounder-md col-12 col-sm-6 col-md-4 col-lg-3 p-3"
-    type="button"
   >
     <div class="card-header d-flex align-items-center pt-0 pb-2 px-0">
       <span class="sus-avatar mr-2">
@@ -51,13 +45,9 @@
     </div>
     <span class="line-separator my-2"></span>
     <div class="card-footer pt-2 pb-0 px-0 d-flex justify-content-end align-items-center">
-      <router-link 
-        :to="card.link"
-        class="br-button"
-        type="button"
-      >
+      <span class="br-button">
         Mais Detalhes
-      </router-link>
+      </span>
     </div>
   </router-link>
 </template>
@@ -80,6 +70,41 @@ defineProps({
 </script>
 
 <style scoped>
+.sus-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.sus-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sus-card:hover .br-button {
+  background-color: var(--color-sus-dark);
+  color: white;
+}
+
+/* Quando o mouse está sobre o botão, mantém a mesma cor */
+.sus-card:hover .br-button:hover {
+  background-color: var(--color-sus-dark);
+  color: white;
+}
+
+.card-header,
+.card-content,
+.card-footer {
+  pointer-events: none;
+}
+
+.br-button {
+  pointer-events: auto;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
 
 .main-content a{
   text-decoration: none;
@@ -94,6 +119,4 @@ a:not(:disabled):active {
 a:not(:disabled):hover {
   background-image: none;
 }
-
-/* Remove o efeito de hover que escurece o card */
 </style>
