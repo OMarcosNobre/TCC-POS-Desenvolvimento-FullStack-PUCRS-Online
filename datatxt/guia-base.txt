@@ -180,28 +180,21 @@ Texto:
 - <h4>Você sabe o que é um animal peçonhento?</h4>
 - São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros.
 
-
 [Galeria]
 Imagem: /images/Presa.png
 Alt: Imagem das presas de uma cobra
-DescricaoImagem: Seis imagens de partes de animais peçonnhentos em sequência
 Imagem: /images/Telson.png
 Alt: Imagem do Telson do escorpião
-DescricaoImagem: Seis imagens de partes de animais peçonnhentos em sequência
 Imagem: /images/Cerdas-urticantes.png
 Alt: Imagem das Cerdas urticantes de uma lagarta
-DescricaoImagem: Seis imagens de partes de animais peçonnhentos em sequência
 Imagem: /images/Ferrão.png
 Alt: Imagem de um Ferrão de abelha
-DescricaoImagem: Seis imagens de partes de animais peçonnhentos em sequência
 Imagem: /images/Queliíceras.png
 Alt: Imagem das Queliíceras de uma aranha
-DescricaoImagem: Seis imagens de partes de animais peçonnhentos em sequência
 Imagem: /images/Esporão.png
 Alt: Imagem de um Esporão de uma arraia
-DescricaoImagem: Seis imagens de partes de animais peçonnhentos em sequência
 DescricaoGaleria: Seis imagens de partes de animais peçonnhentos em sequência
-FonteGaleria: Seis imagens de partes de animais peçonnhentos em sequência
+FonteGaleria:
 
 Texto:
 - Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.
