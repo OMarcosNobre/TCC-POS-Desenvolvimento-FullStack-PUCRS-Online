@@ -84,14 +84,14 @@ defineProps({
 }
 
 .sus-card:hover .br-button {
-  background-color: var(--color-sus-dark);
-  color: white;
+  background-color: var(--color-sus-default);
+  color: var(--color-sus-bg)
 }
 
 /* Quando o mouse está sobre o botão, mantém a mesma cor */
 .sus-card:hover .br-button:hover {
-  background-color: var(--color-sus-dark);
-  color: white;
+  background-color: var(--color-sus-default);
+    color: var(--color-sus-bg)
 }
 
 .card-header,

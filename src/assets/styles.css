@@ -992,3 +992,7 @@ a.br-item:not(:disabled):hover {
 .text-down-01 a{
   color: var(--color-sus-bg);
 }
+
+.text-up-02 {
+  color: var(--color-sus-text);
+}
