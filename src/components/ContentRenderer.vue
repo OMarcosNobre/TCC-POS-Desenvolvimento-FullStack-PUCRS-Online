@@ -59,7 +59,7 @@
         </div>
 
         <!-- Quadro (Nova Implementação) -->
-        <div v-else-if="item.tipo === 'quadro'" class="content-item quadro-content mb-4">
+        <div v-else-if="item.tipo === 'quadro'" class="content-item quadro-content mb-0">
           <div class="quadro-container border rounded p-3 bg-light">
             <!-- Cabeçalho do Quadro com Ícone -->
             <div v-if="item.dados.titulo" class="quadro-header border-bottom pb-2 mb-3 d-flex align-items-center">
@@ -79,14 +79,24 @@
               <ContentRenderer :conteudo="item.dados.conteudo" :is-nested="true" />
             </div>
 
-            <!-- Rodapé do Quadro (Fonte/Autor) -->
-            <div v-if="item.dados.alt && item.dados.alt.length > 0"
-              class="quadro-alt border-top pt-2 mt-3 text-muted small">
-              <template v-if="Array.isArray(item.dados.alt)">
-                <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
-              </template>
-              <p v-else class="mb-0">{{ item.dados.alt }}</p>
-            </div>
+          <!-- Rodapé do Quadro (Fonte/Autor) -->
+          <div v-if="item.dados.alt && item.dados.alt.length > 0"
+            class="quadro-alt border-top pt-2 mt-3 text-muted small">
+            <template v-if="Array.isArray(item.dados.alt)">
+              <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
+            </template>
+            <p v-else class="mb-0">{{ item.dados.alt }}</p>
+          </div>
+
+          <!-- Fonte do Quadro (Novo) - Após o Alt -->
+          <div v-if="item.dados.fonte && item.dados.fonte.length > 0" 
+               class="quadro-fonte border-top pt-2 mt-3 text-muted small">
+            <template v-if="Array.isArray(item.dados.fonte)">
+              <div v-for="(line, lineIndex) in item.dados.fonte" :key="lineIndex" 
+                   class="mb-1" v-html="line"></div>
+            </template>
+            <div v-else v-html="item.dados.fonte"></div>
+          </div>
           </div>
         </div>
 
@@ -185,6 +195,16 @@
               <p v-for="(line, lineIndex) in item.dados.alt" :key="lineIndex" class="mb-0">{{ line }}</p>
             </template>
             <p v-else class="mb-0">{{ item.dados.alt }}</p>
+          </div>
+
+          <!-- Fonte do Quadro (Novo) - Após o Alt -->
+          <div v-if="item.dados.fonte && item.dados.fonte.length > 0" 
+               class="quadro-fonte border-top pt-2 mt-3 text-muted small">
+            <template v-if="Array.isArray(item.dados.fonte)">
+              <div v-for="(line, lineIndex) in item.dados.fonte" :key="lineIndex" 
+                   class="mb-1" v-html="line"></div>
+            </template>
+            <div v-else v-html="item.dados.fonte"></div>
           </div>
         </div>
       </div>
@@ -324,5 +344,20 @@ defineProps({
   justify-content: center;
   border-radius: 8px;
   margin-right: 8px;
+}
+
+/* Estilos para a fonte do quadro */
+.quadro-fonte {
+  font-style: italic;
+  color: var(--color-text-secondary, #6c757d);
+  font-size: 0.875rem;
+  border-top: 1px solid var(--border-separador);
+}
+
+.quadro-fonte h9 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-sus-text);
+  margin-bottom: 0.25rem;
 }
 </style>

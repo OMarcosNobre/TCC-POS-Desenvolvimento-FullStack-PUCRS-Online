@@ -78,6 +78,11 @@ a:focus {
   color: var(--color-sus-text);
 }
 
+.h9 {
+  font-size: 0.6rem;
+  line-height: 1rem;
+}
+
 /* Melhorar contraste para modo de alto contraste */
 [data-theme="high-contrast"] *:focus {
   outline: 3px solid var(--color-sus-default);

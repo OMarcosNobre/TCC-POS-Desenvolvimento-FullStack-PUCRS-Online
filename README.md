@@ -562,6 +562,7 @@ Um card colorido para destacar informações importantes.
 - `TextoQuadro:`: (Opcional) Um texto dentro do quadro.
 - `ListaQuadro:`: (Opcional) Uma lista dentro do quadro.
 - `AltQuadro:`: (Opcional) Texto acessível para descrever o quadro.
+- `FonteQuadro:`: (Opcional) Adição de fonte ao quadro.
 
 **Exemplo:**
 ```
@@ -569,6 +570,9 @@ TituloQuadro: Cuidado com as crianças!
 IconeQuadro: fas fa-exclamation-triangle
 TextoQuadro: Mantenha as crianças longe de áreas de risco.
 ListaQuadro:
+- Verifique sapatos antes de calçar.
+- Mantenha quintais limpos.
+FonteQuadro:
 - Verifique sapatos antes de calçar.
 - Mantenha quintais limpos.
 ```

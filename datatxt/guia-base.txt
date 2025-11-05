@@ -658,14 +658,12 @@ TextoQuadro:
 - <b>Alterações:</b>
 -Aumento da área cardíaca e sinais de edema pulmonar agudo 
 
-
 TituloQuadro:Exame: Ecocardiografia 
 TextoQuadro:
 - <b>Alterações:</b>
 ListaQuadro:
 - Hipocinesia do septo interventricular e de parede, às vezes associada a regurgitação mitral 
 - Creatinofosfoquinase (CPK) e sua fração MB elevadas, hiperglicemia, hiperamilasemia, hipopotassemia e hiponatremia 
-
 
 Texto: 
 <h4>Diagnóstico diferencial</h4>
@@ -694,12 +692,13 @@ TextoQuadro:
 - 4 a 6
 
 FonteQuadro:
+-Fonte:
 -Adaptado do Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos (2001). 
--aSAEsc = Soro antiescorpiônico. 
+-aSAEsc = Soro antiescorpiônico.
 -bSAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus). 
--cTempo de observação das crianças picadas: 6 a 12 horas. 
+-cTempo de observação das crianças picadas: 6 a 12 horas.
 
-Texto: 
+Texto:
 -No escorpionismo, o tempo entre o acidente e o início de manifestações sistêmicas graves é relativamente mais curto do que nos acidentes ofídicos. Desse modo, em especial quanto às crianças, o diagnóstico e o tratamento oportunos são cruciais na reversão do quadro de envenenamento, sendo o suporte às condições vitais do acidentado indispensáveis para o sucesso do tratamento. 
 -Devido à natureza heteróloga, a administração dos antivenenos pode causar reações adversas precoces ou tardias. No entanto, testes de sensibilidade cutânea não são recomendados, pois, além de terem baixo valor preditivo, retardam o início da soroterapia. 
 -Para mais informações, consultar o Manual de Vigilância Epidemiológica de Eventos Adversos Pós-vacinação (2021). 

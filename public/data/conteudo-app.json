@@ -1420,7 +1420,8 @@
                         ]
                       }
                     ],
-                    "alt": []
+                    "alt": [],
+                    "fonte": []
                   }
                 },
                 {
@@ -1437,7 +1438,8 @@
                         ]
                       }
                     ],
-                    "alt": []
+                    "alt": [],
+                    "fonte": []
                   }
                 },
                 {
@@ -1463,7 +1465,8 @@
                         }
                       }
                     ],
-                    "alt": []
+                    "alt": [],
+                    "fonte": []
                   }
                 },
                 {
@@ -1501,7 +1504,14 @@
                         ]
                       }
                     ],
-                    "alt": []
+                    "alt": [],
+                    "fonte": [
+                      "Fonte:",
+                      "Adaptado do Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos (2001).",
+                      "aSAEsc = Soro antiescorpiônico.",
+                      "bSAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus).",
+                      "cTempo de observação das crianças picadas: 6 a 12 horas."
+                    ]
                   }
                 },
                 {

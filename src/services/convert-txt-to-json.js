@@ -606,7 +606,7 @@ class TxtToNewJsonConverter {
 
   processQuadroBlock(lines, startIndex, element) {
       const titulo = lines[startIndex].replace('TituloQuadro:', '').trim();
-      const quadro = { titulo, icone: '', conteudo: [], alt: [] };
+      const quadro = { titulo, icone: '', conteudo: [], alt: [], fonte: [] };
       let i = startIndex + 1;
 
       while (i < lines.length) {
@@ -679,6 +679,22 @@ class TxtToNewJsonConverter {
                   i = j;
               }
               quadro.alt = altLines;
+          } else if (line.startsWith('FonteQuadro:')) {
+              const fonteLines = [];
+              const firstLine = line.replace('FonteQuadro:', '').trim();
+              if (firstLine.startsWith('-')) fonteLines.push(firstLine.substring(1).trim());
+              else if (firstLine) fonteLines.push(firstLine);
+
+              for (let j = i + 1; j < lines.length; j++) {
+                  const subLine = lines[j].trim();
+                  if (subLine.startsWith('[') || /^[a-zA-Z_]+:/.test(subLine) || subLine.startsWith('>>')) { 
+                    i = j - 1; 
+                    break; 
+                  }
+                  if (subLine.startsWith('-')) fonteLines.push(subLine.substring(1).trim());
+                  i = j;
+              }
+              quadro.fonte = fonteLines;
           }
           
           i++;
