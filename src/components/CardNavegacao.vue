@@ -9,7 +9,14 @@
     <div class="card-header d-flex align-items-center pt-0 pb-2 px-0">
       <span class="sus-avatar mr-2">
         <span class="sus-icone">
-          <i :class="card.icon" aria-hidden="true"></i>
+          <!-- SVG Icon -->
+          <span v-if="isSvgIcon(card.icon)" class="svg-icon-container">
+            <img :src="card.icon" 
+                 :alt="card.titulo"
+                 class="svg-icon">
+          </span>
+          <!-- Font Awesome Icon -->
+          <i v-else :class="card.icon" aria-hidden="true"></i>
         </span>
       </span>
       <div class="text-weight-semi-bold text-up-02">{{ card.titulo }}</div>
@@ -35,7 +42,14 @@
     <div class="card-header d-flex align-items-center pt-0 pb-2 px-0">
       <span class="sus-avatar mr-2">
         <span class="sus-icone">
-          <i :class="card.icon" aria-hidden="true"></i>
+          <!-- SVG Icon -->
+          <span v-if="isSvgIcon(card.icon)" class="svg-icon-container">
+            <img :src="card.icon" 
+                 :alt="card.titulo"
+                 class="svg-icon">
+          </span>
+          <!-- Font Awesome Icon -->
+          <i v-else :class="card.icon" aria-hidden="true"></i>
         </span>
       </span>
       <div class="text-weight-semi-bold text-up-02">{{ card.titulo }}</div>
@@ -53,6 +67,15 @@
 </template>
 
 <script setup>
+// Função auxiliar para detectar tipo de ícone
+const isSvgIcon = (icon) => {
+  return icon && (icon.endsWith('.svg') || icon.startsWith('/images/'));
+};
+
+const isFontAwesome = (icon) => {
+  return icon && icon.startsWith('fas fa-');
+};
+
 defineProps({
   card: {
     type: Object,

@@ -341,7 +341,7 @@
           "id": "cap-2-1",
           "slug": "atencao-a-saude",
           "titulo": "Atenção à Saúde",
-          "icone": "fas fa-hand-holding-heart",
+          "icone": "/images/icones_abelha.svg",
           "conteudo": [
             {
               "tipo": "lista",

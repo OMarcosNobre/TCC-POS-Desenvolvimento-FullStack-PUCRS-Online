@@ -3,21 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teste Ícones SVG - Solução Definitiva</title>
+    <title>Teste Ícones SVG</title>
+    <link rel="stylesheet" href="src/assets/styles.css">
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 1200px;
+        .test-container {
+            max-width: 800px;
             margin: 0 auto;
             padding: 20px;
-            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
         }
         .test-section {
-            background: white;
-            border-radius: 8px;
+            margin: 30px 0;
             padding: 20px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border: 1px solid #ddd;
+            border-radius: 8px;
         }
         .icon-grid {
             display: grid;
@@ -29,139 +28,78 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            padding: 20px;
-            border: 1px solid #ddd;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
             border-radius: 8px;
-            background: #f9f9f9;
+            text-align: center;
         }
-        
-        /* Estilo para ícones SVG - SOLUÇÃO DEFINITIVA */
-        .svg-icon {
-            width: 40px;
-            height: 40px;
-            object-fit: contain;
-            border-radius: 8px;
-            background-color: #265bd8;
-            padding: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            /* Forçar cor branca para SVGs que usam currentColor */
-            color: white !important;
-        }
-
-        /* Estilo específico para ícones em quadros */
-        .quadro-icon .svg-icon {
-            background-color: #265bd8;
-            color: white !important;
-        }
-
-        /* Estilo específico para ícones em cards de navegação */
-        .card-icon .svg-icon {
-            background-color: #265bd8;
-            color: white !important;
-        }
-
         .icon-label {
             margin-top: 10px;
             font-size: 14px;
-            text-align: center;
-            color: #333;
-        }
-        
-        .status {
-            padding: 10px;
-            border-radius: 4px;
-            margin: 10px 0;
-            font-weight: bold;
-        }
-        .success {
-            background: #d4edda;
-            color: #155724;
-            border: 1px solid #c3e6cb;
-        }
-        .info {
-            background: #d1ecf1;
-            color: #0c5460;
-            border: 1px solid #bee5eb;
+            color: #666;
         }
     </style>
 </head>
 <body>
-    <h1>Teste da Solução Definitiva para Ícones SVG</h1>
-    
-    <div class="test-section">
-        <h2>Status da Solução</h2>
-        <div class="status success">
-            ✅ Solução implementada: Uso de <code>currentColor</code> + CSS <code>color: white !important</code>
-        </div>
-        <div class="status info">
-            ℹ️ Os SVGs já estão preparados com <code>fill="currentColor"</code> e agora herdam a cor branca automaticamente
-        </div>
-    </div>
-
-    <div class="test-section">
-        <h2>Teste de Ícones SVG</h2>
-        <p>Os ícones abaixo devem aparecer em branco sobre fundo azul:</p>
+    <div class="test-container">
+        <h1>Teste de Ícones SVG</h1>
         
-        <div class="icon-grid">
-            <!-- Ícone da Abelha -->
-            <div class="icon-item">
-                <img src="/images/icones_abelha.svg" alt="Ícone Abelha" class="svg-icon">
-                <div class="icon-label">Ícone Abelha (SVG)</div>
-            </div>
+        <div class="test-section">
+            <h2>Ícones SVG vs Font Awesome</h2>
+            <p>Teste visual para verificar se os ícones SVG seguem o mesmo padrão visual dos ícones Font Awesome.</p>
             
-            <!-- Logo do App -->
-            <div class="icon-item">
-                <img src="/images/logo-app.svg" alt="Logo App" class="svg-icon">
-                <div class="icon-label">Logo App (SVG)</div>
-            </div>
-            
-            <!-- Logo MSD -->
-            <div class="icon-item">
-                <img src="/images/logo-msd.svg" alt="Logo MSD" class="svg-icon">
-                <div class="icon-label">Logo MSD (SVG)</div>
-            </div>
-            
-            <!-- Logo MSD Contraste -->
-            <div class="icon-item">
-                <img src="/images/logo-msd-contraste.svg" alt="Logo MSD Contraste" class="svg-icon">
-                <div class="icon-label">Logo MSD Contraste (SVG)</div>
+            <div class="icon-grid">
+                <!-- SVG Icon -->
+                <div class="icon-item">
+                    <img src="/images/guia-mudanca-clima-logo.svg" alt="Logo SVG" class="svg-icon">
+                    <div class="icon-label">SVG Icon</div>
+                </div>
+                
+                <!-- Font Awesome Icon (simulado) -->
+                <div class="icon-item">
+                    <div style="width: 40px; height: 40px; background-color: #265bd8; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                        <i>FA</i>
+                    </div>
+                    <div class="icon-label">Font Awesome (simulado)</div>
+                </div>
             </div>
         </div>
-    </div>
 
-    <div class="test-section">
-        <h2>Como Funciona a Solução</h2>
-        <ul>
-            <li><strong>SVGs preparados:</strong> Todos os SVGs usam <code>fill="currentColor"</code></li>
-            <li><strong>CSS forçando cor:</strong> Classe <code>.svg-icon</code> define <code>color: white !important</code></li>
-            <li><strong>Fundo consistente:</strong> Background azul padrão do SUS</li>
-            <li><strong>Herança automática:</strong> Os SVGs herdam a cor do elemento pai</li>
-        </ul>
-    </div>
-
-    <script>
-        console.log("✅ Teste de ícones SVG carregado");
-        console.log("📋 Solução implementada:");
-        console.log("- SVGs com fill='currentColor'");
-        console.log("- CSS com color: white !important");
-        console.log("- Background azul padrão SUS");
-        
-        // Verificar se os SVGs estão carregando
-        document.addEventListener('DOMContentLoaded', function() {
-            const svgIcons = document.querySelectorAll('.svg-icon');
-            console.log(`🎯 ${svgIcons.length} ícones SVG encontrados`);
+        <div class="test-section">
+            <h2>Exemplo de Uso em Cards</h2>
+            <p>Simulação de como os ícones apareceriam nos componentes reais.</p>
             
-            svgIcons.forEach((icon, index) => {
-                icon.onload = function() {
-                    console.log(`✅ Ícone ${index + 1} carregado: ${icon.alt}`);
-                };
-                icon.onerror = function() {
-                    console.log(`❌ Erro ao carregar ícone ${index + 1}: ${icon.alt}`);
-                };
-            });
-        });
-    </script>
+            <div class="icon-grid">
+                <!-- Card com SVG -->
+                <div class="icon-item" style="background-color: #f8f9fa;">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <img src="/images/guia-mudanca-clima-logo.svg" alt="Card SVG" class="svg-icon">
+                        <span style="font-weight: bold;">Card com SVG</span>
+                    </div>
+                </div>
+                
+                <!-- Card com Font Awesome -->
+                <div class="icon-item" style="background-color: #f8f9fa;">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 40px; background-color: #265bd8; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                            <i>FA</i>
+                        </div>
+                        <span style="font-weight: bold;">Card com Font Awesome</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>Instruções para Teste</h2>
+            <ul>
+                <li>Ambos os tipos de ícone devem aparecer com <strong>fundo azul (#265bd8)</strong></li>
+                <li>Ambos devem ter <strong>cor branca</strong> no ícone</li>
+                <li>Ambos devem ter <strong>40x40px</strong> com borda arredondada de 8px</li>
+                <li>Os SVGs usam filtro CSS para converter cores para branco</li>
+                <li><strong>CORREÇÃO APLICADA</strong>: Filtro agora só afeta o SVG, não o fundo</li>
+            </ul>
+        </div>
+    </div>
 </body>
 </html>

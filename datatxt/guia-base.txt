@@ -203,7 +203,7 @@ Texto:
 [Secao]
 Id: cap-2-1
 Titulo: Atenção à Saúde
-Icone: fas fa-hand-holding-heart
+Icone: /images/icones_abelha.svg
 TituloLista: Atenção à Saúde 
 Lista:
 - Identificar e prestar atendimento qualificado e em rede aos agravos à saúde atribuíveis às mudanças climáticas; 

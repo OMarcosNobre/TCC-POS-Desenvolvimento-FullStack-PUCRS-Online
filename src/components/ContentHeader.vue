@@ -1,11 +1,23 @@
 <template>
   <div v-if="title" class="custom-header border-bottom pb-2 mb-0 d-flex align-items-center">
-    <i v-if="icon" :class="[icon, 'me-2']"></i>
+    <!-- SVG Icon -->
+    <span v-if="icon && isSvgIcon(icon)" class="svg-icon-container me-2 mr-2">
+      <img :src="icon" 
+           :alt="title"
+           class="svg-icon">
+    </span>
+    <!-- Font Awesome Icon -->
+    <i v-else-if="icon" :class="[icon, 'me-2']"></i>
     <h4 class="custom-title mb-0 fw-bold">{{ title }}</h4>
   </div>
 </template>
 
 <script setup>
+// Função auxiliar para detectar tipo de ícone
+const isSvgIcon = (icon) => {
+  return icon && (icon.endsWith('.svg') || icon.startsWith('/images/'));
+};
+
 defineProps({
   title: {
     type: String,

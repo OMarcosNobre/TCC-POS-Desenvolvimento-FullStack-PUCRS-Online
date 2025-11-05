@@ -997,3 +997,46 @@ a.br-item:not(:disabled):hover {
 .text-up-02 {
   color: var(--color-sus-text);
 }
+
+/* ==========================================================================
+   ÍCONES SVG
+   ========================================================================== */
+/* Container para ícones SVG */
+.svg-icon-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background-color: var(--color-sus-default);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilo para a imagem SVG dentro do container */
+.svg-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(0) invert(1); /* Converte qualquer cor para branco */
+}
+
+/* Estilo específico para ícones em quadros */
+.quadro-icon .svg-icon-container {
+  background-color: var(--color-sus-default);
+}
+
+/* Estilo específico para ícones em cards de navegação */
+.card-icon .svg-icon-container {
+  background-color: var(--color-sus-default);
+}
+
+/* Compatibilidade com tema de alto contraste */
+[data-theme="high-contrast"] .svg-icon-container {
+  background-color: var(--color-sus-default);
+}
+
+[data-theme="high-contrast"] .svg-icon {
+  /* filter: brightness(0) invert(1); Mantém branco no alto contraste */
+  filter: none;    /* Mantém branco no alto contraste */
+}

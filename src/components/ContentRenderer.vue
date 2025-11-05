@@ -63,7 +63,14 @@
           <div class="quadro-container border rounded p-3 bg-light">
             <!-- Cabeçalho do Quadro com Ícone -->
             <div v-if="item.dados.titulo" class="quadro-header border-bottom pb-2 mb-3 d-flex align-items-center">
-              <i v-if="item.dados.icone" :class="[item.dados.icone, 'me-2', 'text-primary']"></i>
+              <!-- SVG Icon -->
+              <span v-if="item.dados.icone && isSvgIcon(item.dados.icone)" class="svg-icon-container me-2 mr-2">
+                <img :src="item.dados.icone" 
+                     :alt="item.dados.titulo"
+                     class="svg-icon">
+              </span>
+              <!-- Font Awesome Icon -->
+              <i v-else-if="item.dados.icone" :class="[item.dados.icone, 'me-2', 'text-primary']"></i>
               <h4 class="quadro-title mb-0 fw-bold">{{ item.dados.titulo }}</h4>
             </div>
 
@@ -155,7 +162,14 @@
         <div class="quadro-container border rounded p-3 bg-light">
           <!-- Cabeçalho do Quadro com Ícone -->
           <div v-if="item.dados.titulo" class="quadro-header border-bottom pb-2 mb-3 d-flex align-items-center">
-            <i v-if="item.dados.icone" :class="[item.dados.icone, 'me-2', 'text-primary']"></i>
+            <!-- SVG Icon -->
+            <span v-if="item.dados.icone && isSvgIcon(item.dados.icone)" class="svg-icon-container me-2 mr-2">
+              <img :src="item.dados.icone" 
+                   :alt="item.dados.titulo"
+                   class="svg-icon">
+            </span>
+            <!-- Font Awesome Icon -->
+            <i v-else-if="item.dados.icone" :class="[item.dados.icone, 'me-2', 'text-primary']"></i>
             <h4 class="quadro-title mb-0 fw-bold">{{ item.dados.titulo }}</h4>
           </div>
 
@@ -191,6 +205,11 @@
 <script setup>
 import ContentHeader from './ContentHeader.vue';
 import ImageGallery from './ImageGallery.vue';
+
+// Função auxiliar para detectar tipo de ícone
+const isSvgIcon = (icon) => {
+  return icon && (icon.endsWith('.svg') || icon.startsWith('/images/'));
+};
 
 defineProps({
   conteudo: {
