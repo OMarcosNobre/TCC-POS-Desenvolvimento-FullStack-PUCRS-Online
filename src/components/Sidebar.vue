@@ -360,6 +360,8 @@ onUnmounted(() => {
   max-height: calc(100vh - var(--header-height) - var(--footer-visible-height, 0px) - 32px);
   overflow-y: auto;
   background-color: var(--bg-pure-white);
+  /* Largura fixa para telas maiores - corrige problema de largura inconsistente */
+  width: 100%;
 }
 
 /* Previne que o sidebar suba quando o conteúdo é curto */
@@ -518,6 +520,16 @@ onUnmounted(() => {
   .agnostic-sidebar.show {
     transform: translateX(0);
     transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+  }
+}
+
+@media (min-width: 1280px) {
+  .agnostic-sidebar {
+    /* Largura fixa para telas maiores - corrige problema de largura inconsistente */
+    width: 300px;
+    min-width: 300px;
+    max-width: 300px;
+    flex: 0 0 300px;
   }
 }
 

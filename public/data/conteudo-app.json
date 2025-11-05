@@ -1487,15 +1487,15 @@
                         "tipo": "texto",
                         "dados": [
                           "<h4>Classificação clínica:</h4>",
-                          "<b>Leve </b>:dor e parestesia locais c",
+                          "<b>Leve </b>: Dor e parestesia locais c",
                           "<h4>Nº de ampolas:</h4>",
                           "-",
                           "<h4>Classificação clínica:</h4>",
-                          "<b>Moderado</b>: dor local intensa associada a uma ou mais manifestações (náuseas, vômitos, sudorese, sialorreia, agitação, taquipneia e taquicardia)",
+                          "<b>Moderado</b>: Dor local intensa associada a uma ou mais manifestações (náuseas, vômitos, sudorese, sialorreia, agitação, taquipneia e taquicardia)",
                           "<h4>Nº de ampolas:</h4>",
                           "2 a 3",
                           "<h4>Classificação clínica:</h4>",
-                          "<b>Grave</b>: além das manifestações clínicas citadas na forma moderada, há presença de uma ou mais das seguintes manifestações: vômitos profusos e incoercíveis, sudorese profusa, sialorreia intensa, prostração, convulsão, coma, bradicardia, insuficiência cardíaca, edema pulmonar agudo e choque",
+                          "<b>Grave</b>: Além das manifestações clínicas citadas na forma moderada, há presença de uma ou mais das seguintes manifestações: vômitos profusos e incoercíveis, sudorese profusa, sialorreia intensa, prostração, convulsão, coma, bradicardia, insuficiência cardíaca, edema pulmonar agudo e choque",
                           "<h4>Nº de ampolas:</h4>",
                           "4 a 6"
                         ]
