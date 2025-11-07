@@ -7,14 +7,14 @@ Url: https://www.meususdigital.saude.gov.br/animaispeconhentos/
 Logo: /images/logo-msd.svg
 LogoContraste: /images/logo-msd-contraste.svg
 Favicon: /images/favicon.png
-OgImage: /images/og-image-app.jpg
+OgImage: /images/og-image-app.png
 
 [SEO]
 Titulo: Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde
 Descricao: Guia de Animais Peçonhetos descinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil.
-AnalyticsId: G-ZJ7087GYBE
-GoogleTagManager: GT-KT9K9BLT
-Ogimage: /images/og-image-app.jpg
+AnalyticsId: G-xxxxxxxxx
+GoogleTagManager: GT-xxxxxxxxx
+Ogimage: /images/og-image-app.png
 Ogtype: website
 Twittercard: summary_large_image
 Twittersite: @minsaude
@@ -36,135 +36,135 @@ Texto:
 -Em caso de acidente com animal peçonhento siga as instruções abaixo.
 
 [Galeria]
-Imagem: /images/primeiros-socorros-01.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-01.png
 Alt: Em caso de acidente, procure atendimento médico imediatamente.
 DescricaoImagem: Em caso de acidente, procure atendimento médico imediatamente.
 
-Imagem: /images/primeiros-socorros-02.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-02.png
 Alt: Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
 DescricaoImagem: Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
 
-Imagem: /images/primeiros-socorros-03.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-03.png
 Alt: Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).
 DescricaoImagem: Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).
 
-Imagem: /images/primeiros-socorros-04.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-04.png
 Alt: Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.
 DescricaoImagem: Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.
 
-Imagem: /images/primeiros-socorros-05.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-05.png
 Alt: Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
 DescricaoImagem: Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
 
-Imagem: /images/primeiros-socorros-06.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-06.png
 Alt: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
 DescricaoImagem: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
 
-Imagem: /images/primeiros-socorros-07.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-07.png
 Alt: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
 DescricaoImagem: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
 
-Imagem: /images/primeiros-socorros-08.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-08.png
 Alt: Não tentar “chupar o veneno”.
 DescricaoImagem: Não tentar “chupar o veneno”.
 
-Imagem: /images/primeiros-socorros-09.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-09.png
 Alt: Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.
 DescricaoImagem:Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.
 
-Imagem: /images/primeiros-socorros-10.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-10.png
 Alt: Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.
 DescricaoImagem: Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.
 
-Imagem: /images/primeiros-socorros-11.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-11.png
 Alt: Aplique vinagre para desativar os tentáculos aderidos à pele.
 DescricaoImagem: Aplique vinagre para desativar os tentáculos aderidos à pele.
 
-Imagem: /images/primeiros-socorros-12.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-12.png
 Alt: Compressas mornas podem ajudar a aliviar a dor.
 DescricaoImagem: Compressas mornas podem ajudar a aliviar a dor.
 
-Imagem: /images/primeiros-socorros-13.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-13.png
 Alt: compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
 DescricaoImagem: compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
 
-Imagem: /images/primeiros-socorros-14.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-14.png
 Alt: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
 DescricaoImagem: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
 
-Imagem: /images/primeiros-socorros-15.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-15.png
 Alt: Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
 DescricaoImagem: Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
 
-Imagem: /images/primeiros-socorros-16.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-16.png
 Alt: Manter a grama aparada.
 DescricaoImagem: Manter a grama aparada.
 
-Imagem: /images/primeiros-socorros-17.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-17.png
 Alt: Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.
 DescricaoImagem: Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.
 
-Imagem: /images/primeiros-socorros-18.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-18.png
 Alt: Sacudir e examinar roupas e sapatos antes de usá-los.
 DescricaoImagem: Sacudir e examinar roupas e sapatos antes de usá-los.
 
-Imagem: /images/primeiros-socorros-19.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-19.png
 Alt: Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.
 DescricaoImagem: Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.
 
-Imagem: /images/primeiros-socorros-20.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-20.png
 Alt: Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.
 DescricaoImagem: Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.
 
-Imagem: /images/primeiros-socorros-21.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-21.png
 Alt: Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.
 DescricaoImagem: Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.
 
-Imagem: /images/primeiros-socorros-22.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-22.png
 Alt: Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.
 DescricaoImagem: Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.
 
-Imagem: /images/primeiros-socorros-23.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-23.png
 Alt: Afastar as camas e os berços das paredes.
 DescricaoImagem: Afastar as camas e os berços das paredes.
 
-Imagem: /images/primeiros-socorros-24.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-24.png
 Alt: A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.
 DescricaoImagem: A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.
 
-Imagem: /images/primeiros-socorros-25.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-25.png
 Alt: Evitar que roupas de cama e mosquiteiros encostem no chão.
 DescricaoImagem: Evitar que roupas de cama e mosquiteiros encostem no chão.
 
-Imagem: /images/primeiros-socorros-26.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-26.png
 Alt: Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.
 DescricaoImagem: Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.
 
-Imagem: /images/primeiros-socorros-27.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-27.png
 Alt: Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.
 DescricaoImagem:  Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.
 
-Imagem: /images/primeiros-socorros-28.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-28.png
 Alt: Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.
 DescricaoImagem: Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.
 
-Imagem: /images/primeiros-socorros-29.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-29.png
 Alt: Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
 DescricaoImagem: Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
 
-Imagem: /images/primeiros-socorros-30.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-30.png
 Alt: Não pendurar roupas nas paredes.
 DescricaoImagem: Não pendurar roupas nas paredes.
 
-Imagem: /images/primeiros-socorros-31.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-31.png
 Alt: Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
 DescricaoImagem: Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
 
-Imagem: /images/primeiros-socorros-32.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-32.png
 Alt: Não mexer em colmeias e vespeiros.
 DescricaoImagem: Não mexer em colmeias e vespeiros.
 
-Imagem: /images/primeiros-socorros-33.png
+Imagem: /images/primeiros-socorros/primeiros-socorros-33.png
 Alt: Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
 DescricaoImagem: Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
 
@@ -181,17 +181,17 @@ Texto:
 - São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros.
 
 [Galeria]
-Imagem: /images/Presa.png
+Imagem: /images/partes-animais/Presa.png
 Alt: Imagem das presas de uma cobra
-Imagem: /images/Telson.png
+Imagem: /images/partes-animais/Telson.png
 Alt: Imagem do Telson do escorpião
-Imagem: /images/Cerdas-urticantes.png
+Imagem: /images/partes-animais/Cerdas-urticantes.png
 Alt: Imagem das Cerdas urticantes de uma lagarta
-Imagem: /images/Ferrão.png
+Imagem: /images/partes-animais/Ferrão.png
 Alt: Imagem de um Ferrão de abelha
-Imagem: /images/Queliíceras.png
+Imagem: /images/partes-animais/Queliíceras.png
 Alt: Imagem das Queliíceras de uma aranha
-Imagem: /images/Esporão.png
+Imagem: /images/partes-animais/Esporão.png
 Alt: Imagem de um Esporão de uma arraia
 DescricaoGaleria: Seis imagens de partes de animais peçonnhentos em sequência
 FonteGaleria:
@@ -1557,25 +1557,56 @@ Texto:
 
 [Secao]
 Id: cap-4-1
-Titulo: Rede de Saúde - No site do Ministério da Saúde ↗
+Titulo: Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗
 Icone: fas fa-map-marked-alt
 Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox
 
 [Secao]
 Id: cap-4-2
-Titulo: Rede de Saúde - No Meus SUS Digital ↗
+Titulo: Consultar Hospitais de Referência para Atendimento site do Ministério da Saúde ↗
+Icone: fas fa-map-marked-alt
+Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia
+
+[Secao]
+Id: cap-4-3
+Titulo: Consultar Centro de Informação e Assistência Toxicológica no Meus SUS Digital ↗
 Icone: fas fa-map-marked-alt
 Hiperlink: https://meususdigital.saude.gov.br/publico/rede-saude
 
 [Secao]
-Id: cap-4-3
-Titulo: Rede de Saúde - No Google Maps ↗
+Id: cap-4-4
+Titulo: Consultar Estabelecimento com soro antiveneno Google Maps ↗ 
 Icone: fas fa-map-marked-alt
 Hiperlink: https://www.google.com/maps/search/Estabelecimentos+de+sa%C3%BAde+com+soro+antiofidico/@-15.2001503,-60.093404,5z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D
+
+>>[Capitulo]
+>>Id: cap-5
+>>Titulo: Emergência
+>>Icone: fas fa-phone
+>>Hiperlink: tel:192
+>>Hiperlink: https://wa.me/5511999999999
 
 [Capitulo]
 Id: cap-5
 Titulo: Emergência
 Icone: fas fa-phone
-Hiperlink: tel:136
->>Hiperlink: https://wa.me/5511999999999
+Texto:
+- Em caso de emergência, <b>contate imediatamente o Serviço de Atendimento Móvel de Urgência (SAMU 192) ou o Corpo de Bombeiros (193)</b>. Ligue também para o Centro de Informação e Assistência Toxicológica que atende a sua região.
+
+[Secao]
+Id: cap-5-1
+Titulo: Clique e Ligue para o SAMU 192 ↗
+Icone: fas fa-map-marked-alt
+Hiperlink: tel:192
+
+[Secao]
+Id: cap-5-2
+Titulo: Clique e ligue para os Corpo de Bombeiros 193 ↗
+Icone: fas fa-map-marked-alt
+Hiperlink: tel:193
+
+[Secao]
+Id: cap-5-3
+Titulo: Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗
+Icone: fas fa-map-marked-alt
+Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox
