@@ -25,7 +25,17 @@
 
             <li v-for="capitulo in navigationStructure" :key="capitulo.id" role="none">
               <!-- Botão Desktop (≥1280px) - comportamento atual -->
-              <a v-if="!isMobile"
+              <!-- Capítulo com hiperlink: renderizar link nativo -->
+              <a v-if="!isMobile && capitulo.hiperlink"
+                :href="capitulo.hiperlink"
+                class="agnostic-menu-item"
+                role="menuitem" @click="onMenuItemClick">
+                <span class="content">{{ capitulo.titulo }}</span>
+                <i v-if="capitulo.children && capitulo.children.length > 0"
+                  :class="['fas', capitulo.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
+              </a>
+              <!-- Capítulo sem hiperlink: comportamento original -->
+              <a v-else-if="!isMobile"
                 href="#"
                 :class="['agnostic-menu-item', { 'is-open': capitulo.isOpen }, { 'active': !route.params.secaoSlug && route.params.capituloSlug === capitulo.slug }]"
                 role="menuitem" @click.prevent="handleMenuClick(capitulo, `/${capitulo.slug}`)">
@@ -36,8 +46,17 @@
 
               <!-- Botões Mobile (<1280px) -->
               <div v-else class="mobile-buttons-container">
-                <!-- Botão único: Mostrar conteúdo interno -->
-                <a v-if="capitulo.children && capitulo.children.length > 0"
+                <!-- Capítulo com hiperlink: renderizar link nativo -->
+                <a v-if="capitulo.hiperlink"
+                  :href="capitulo.hiperlink"
+                  class="agnostic-menu-item"
+                  role="menuitem" @click="onMenuItemClick">
+                  <span class="content">{{ capitulo.titulo }}</span>
+                  <i v-if="capitulo.children && capitulo.children.length > 0"
+                    :class="['fas', capitulo.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
+                </a>
+                <!-- Botão único: Mostrar conteúdo interno (sem hiperlink) -->
+                <a v-else-if="capitulo.children && capitulo.children.length > 0"
                   href="#"
                   :class="['agnostic-menu-item', { 'is-open': capitulo.isOpen }]"
                   role="menuitem" @click.prevent="toggleContent(capitulo)">
