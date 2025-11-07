@@ -23,6 +23,8 @@
 
       <Footer />
       <CookieConsent /> <!-- Adiciona o componente de cookies aqui -->
+      <PwaInstallButton /> <!-- Adiciona o componente de instalação PWA -->
+      <OfflineIndicator /> <!-- Adiciona indicador de conectividade -->
     </div>
   </ErrorBoundary>
 </template>
@@ -34,6 +36,8 @@ import Header from './components/Header.vue'
 import Sidebar from './components/Sidebar.vue'
 import Footer from './components/Footer.vue'
 import CookieConsent from './components/CookieConsent.vue' // Importa o componente de cookies
+import PwaInstallButton from './components/PwaInstallButton.vue' // Importa o componente de instalação PWA
+import OfflineIndicator from './components/OfflineIndicator.vue' // Importa indicador de conectividade
 import ErrorBoundary from './components/ErrorBoundary.vue'
 import AppLoader from './components/AppLoader.vue'
 import SkipLink from './components/SkipLink.vue'
