@@ -1045,3 +1045,7 @@ a.br-item:not(:disabled):hover {
   /* filter: brightness(0) invert(1); Mantém branco no alto contraste */
   filter: none;    /* Mantém branco no alto contraste */
 }
+
+.hr {
+  border-bottom: var(--border-width) var(--border-style) var(--border-color) !important;
+}

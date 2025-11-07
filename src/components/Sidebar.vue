@@ -459,6 +459,7 @@ onUnmounted(() => {
   padding-left: 2.5rem;
   /*background-color: var(--color-sus-submenu);*/
   /*color: var(--color-sus-default);*/
+  gap: 4px;
 }
 
 .agnostic-submenu .agnostic-menu-item.active.is-open {

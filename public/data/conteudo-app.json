@@ -1391,8 +1391,8 @@
                   "dados": {
                     "titulo": "Manifestações Clínicas",
                     "itens": [
-                      "Manifestações locais: a dor (instalação imediata em praticamente todos os casos) é o principal sintoma, podendo se irradiar para o membro e ser acompanhada de parestesia, eritema e sudorese local. Em geral, o quadro mais intenso de dor ocorre nas primeiras horas após o acidente;",
-                      "Manifestações sistêmicas: após intervalo de minutos até poucas horas (duas a três), podem surgir, principalmente em crianças, os seguintes sintomas: sudorese profusa, agitação psicomotora, tremores, náuseas, vômitos, sialorréia, hipertensão ou hipotensão arterial, arritmia cardíaca, insuficiência cardíaca congestiva, edema pulmonar agudo e choque. A presença dessas manifestações indica a suspeita do diagnóstico de escorpionismo, mesmo na ausência de história de picada ou de identificação do animal."
+                      "<b>Manifestações locais</b>: a dor (instalação imediata em praticamente todos os casos) é o principal sintoma, podendo se irradiar para o membro e ser acompanhada de parestesia, eritema e sudorese local. Em geral, o quadro mais intenso de dor ocorre nas primeiras horas após o acidente;",
+                      "<b>Manifestações sistêmicas</b>:s: após intervalo de minutos até poucas horas (duas a três), podem surgir, principalmente em crianças, os seguintes sintomas: sudorese profusa, agitação psicomotora, tremores, náuseas, vômitos, sialorréia, hipertensão ou hipotensão arterial, arritmia cardíaca, insuficiência cardíaca congestiva, edema pulmonar agudo e choque. A presença dessas manifestações indica a suspeita do diagnóstico de escorpionismo, mesmo na ausência de história de picada ou de identificação do animal."
                     ]
                   }
                 },
@@ -1402,55 +1402,27 @@
                     "Apesar de a intensidade das manifestações clínicas depender da quantidade de peçonha inoculada, os adultos apresentam quadro local benigno, enquanto crianças constituem o grupo mais suscetível ao envenenamento sistêmico grave.",
                     "<h4>Diagnóstico</h4>",
                     "É eminentemente clínico-epidemiológico, não sendo empregado exame laboratorial de rotina para confirmação do tipo de veneno circulante.",
-                    "Alguns exames complementares são úteis para auxílio no diagnóstico e acompanhamento de pacientes com manifestações sistêmicas (Quadro 1).",
-                    "<h4>Quadro 1 – Exames complementares para o diagnóstico e acompanhamento de vítimas de escorpionismo com manifestações sistêmicas</h4>"
+                    "Alguns exames complementares são úteis para auxílio no diagnóstico e acompanhamento de pacientes com manifestações sistêmicas (Quadro 1)."
                   ]
                 },
                 {
                   "tipo": "quadro",
                   "dados": {
-                    "titulo": "Exame:Eletrocardiograma",
+                    "titulo": "Quadro 1 – Exames complementares para o diagnóstico e acompanhamento de vítimas de escorpionismo com manifestações sistêmicas.",
                     "icone": "",
                     "conteudo": [
                       {
                         "tipo": "texto",
                         "dados": [
+                          "<b>Exame:</b> Eletrocardiograma",
                           "<b>Alterações:</b>",
-                          "Taqui ou bradicardia sinusal, extrassístoles ventriculares, distúrbios na repolarização ventricular, presença de ondas U proeminentes, alterações semelhantes às observadas no infarto agudo do miocárdio e bloqueio na condução ventricular."
-                        ]
-                      }
-                    ],
-                    "alt": [],
-                    "fonte": []
-                  }
-                },
-                {
-                  "tipo": "quadro",
-                  "dados": {
-                    "titulo": "Exame:Radiografia de torax",
-                    "icone": "",
-                    "conteudo": [
-                      {
-                        "tipo": "texto",
-                        "dados": [
+                          "Taqui ou bradicardia sinusal, extrassístoles ventriculares, distúrbios na repolarização ventricular, presença de ondas U proeminentes, alterações semelhantes às observadas no infarto agudo do miocárdio e bloqueio na condução ventricular.",
+                          "<hr>",
+                          "<b>Exame:</b>Radiografia de torax",
                           "<b>Alterações:</b>",
-                          "Aumento da área cardíaca e sinais de edema pulmonar agudo"
-                        ]
-                      }
-                    ],
-                    "alt": [],
-                    "fonte": []
-                  }
-                },
-                {
-                  "tipo": "quadro",
-                  "dados": {
-                    "titulo": "Exame: Ecocardiografia",
-                    "icone": "",
-                    "conteudo": [
-                      {
-                        "tipo": "texto",
-                        "dados": [
+                          "Aumento da área cardíaca e sinais de edema pulmonar agudo",
+                          "<hr>",
+                          "<b>Exame:</b> Ecocardiografia",
                           "<b>Alterações:</b>"
                         ]
                       },
@@ -1474,43 +1446,41 @@
                   "dados": [
                     "<h4>Diagnóstico diferencial</h4>",
                     "Quando não há histórico de picada e/ou identificação do agente causal, o diagnóstico diferencial deve ser feito com acidente por aranha do gênero Phoneutria (aranha-armadeira), que provoca quadro local e sistêmico semelhante ao do escorpionismo.",
-                    "<h4>Tratamento</h4>",
+                    "<b>Tratamento</b>",
                     "Na maioria dos casos, onde há somente quadro local, o tratamento é sintomático e consiste no alívio da dor por infiltração de anestésico sem vasoconstritor, como lidocaína 2%, ou analgésico sistêmico, como dipirona 10 mg/kg.",
-                    "O tratamento específico consiste na administração do soro antiescorpiônico (SAEsc) ou soro antiaracnídico (Loxosceles, Phoneutria, Tityus) (SAAr) aos pacientes clinicamente classificados como moderados ou graves (Quadro 2). Em acidentes escorpiônicos, deve-se utilizar prioritariamente o SAEsc. O SAAr é indicado em casos de impossibilidade de diferenciação entre os acidentes com aranhas do gênero Phoneutria e escorpiões do gênero Tityus, ou em situação de falta do SAEsc.",
-                    "<h4>Quadro 2 – Número de ampolas de soro antiescorpiônico ou antiaracnídico (Loxosceles, Pheneutria, Tityus) específico de acordo com a gravidade do acidente.</h4>"
+                    "O tratamento específico consiste na administração do soro antiescorpiônico (SAEsc) ou soro antiaracnídico (Loxosceles, Phoneutria, Tityus) (SAAr) aos pacientes clinicamente classificados como moderados ou graves (Quadro 2). Em acidentes escorpiônicos, deve-se utilizar prioritariamente o SAEsc. O SAAr é indicado em casos de impossibilidade de diferenciação entre os acidentes com aranhas do gênero Phoneutria e escorpiões do gênero Tityus, ou em situação de falta do SAEsc."
                   ]
                 },
                 {
                   "tipo": "quadro",
                   "dados": {
-                    "titulo": "Antiveneno: -SAEsca, SAArb",
+                    "titulo": "Quadro 2 – Número de ampolas de soro antiescorpiônico ou antiaracnídico (Loxosceles, Pheneutria, Tityus) específico de acordo com a gravidade do acidente.",
                     "icone": "",
                     "conteudo": [
                       {
                         "tipo": "texto",
                         "dados": [
-                          "<h4>Classificação clínica:</h4>",
-                          "<b>Leve </b>: Dor e parestesia locais c",
-                          "<h4>Nº de ampolas:</h4>",
-                          "-",
-                          "<h4>Classificação clínica:</h4>",
-                          "<b>Moderado</b>: Dor local intensa associada a uma ou mais manifestações (náuseas, vômitos, sudorese, sialorreia, agitação, taquipneia e taquicardia)",
-                          "<h4>Nº de ampolas:</h4>",
-                          "2 a 3",
-                          "<h4>Classificação clínica:</h4>",
-                          "<b>Grave</b>: Além das manifestações clínicas citadas na forma moderada, há presença de uma ou mais das seguintes manifestações: vômitos profusos e incoercíveis, sudorese profusa, sialorreia intensa, prostração, convulsão, coma, bradicardia, insuficiência cardíaca, edema pulmonar agudo e choque",
-                          "<h4>Nº de ampolas:</h4>",
-                          "4 a 6"
+                          "<b>Antiveneno:</b> -SAEsca, SAArb",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> Dor e parestesia locais c",
+                          "<b>Nº de ampolas:</b> -",
+                          "<hr>",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> Dor local intensa associada a uma ou mais manifestações (náuseas, vômitos, sudorese, sialorreia, agitação, taquipneia e taquicardia)",
+                          "<b>Nº de ampolas:</b> 2 a 3",
+                          "<hr>",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> Além das manifestações clínicas citadas na forma moderada, há presença de uma ou mais das seguintes manifestações: vômitos profusos e incoercíveis, sudorese profusa, sialorreia intensa, prostração, convulsão, coma, bradicardia, insuficiência cardíaca, edema pulmonar agudo e choque",
+                          "<b>Nº de ampolas:</b> 4 a 6"
                         ]
                       }
                     ],
                     "alt": [],
                     "fonte": [
-                      "Fonte:",
-                      "Adaptado do Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos (2001).",
-                      "aSAEsc = Soro antiescorpiônico.",
-                      "bSAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus).",
-                      "cTempo de observação das crianças picadas: 6 a 12 horas."
+                      "Fonte: Adaptado do Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos (2001).",
+                      "a - SAEsc = Soro antiescorpiônico.",
+                      "b - SAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus).",
+                      "c - Tempo de observação das crianças picadas: 6 a 12 horas."
                     ]
                   }
                 },
@@ -1529,32 +1499,508 @@
               "id": "cap-3-1-2",
               "slug": "guia-de-acidentes-ofidicos",
               "titulo": "Guia de Acidentes Ofídicos",
-              "icone": "fas fa-book-medical",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_serpente.svg",
+              "conteudo": [
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Acidentes Ofídicos</h4>",
+                    "CID 10: T63.0 e X20",
+                    "<b>Caracteristicas Gerais</b>",
+                    "<b>Descrição</b>",
+                    "Acidente causado pela mordedura de serpente peçonhenta, com ou sem envenenamento, utilizando as presas inoculadoras de peçonha, podendo determinar alterações locais (na região da picada) e sistêmicas.",
+                    "<h4>Agentes causais</h4>",
+                    "Os acidentes por serpentes de importância médica no Brasil são divididos em quatro tipos:"
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "",
+                    "itens": [
+                      "Botrópico – causado por serpentes dos gêneros <i>Bothrops</i> e <i>Bothrocophias</i> (jararaca, jararacuçu, urutu, cruzeira, caissaca). É o de maior importância e distribuição dentre os acidentes ofídicos no Brasil;",
+                      "Crotálico – ocasionado por serpentes do gênero <i>Crotalus</i> (cascavel). No país é representado apenas pela espécie Crotalus <i>durissus</i>;",
+                      "Laquético – provocado por serpentes do gênero <i>Lachesis</i> (surucucu-pico-de-jaca, surucucu-de-fogo, surucutinga). No país é causado somente pela espécie <i>Lachesis muta</i>;",
+                      "Elapídico – causado por serpentes dos gêneros <i>Micrurus</i> e <i>Leptomicrurus</i>. O gênero <i>Micrurus</i> (coral-verdadeira) é o principal representante de importância médica da família Elapidae no Brasil."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "Diversos outros gêneros de serpentes de menor importância em saúde (que causam acidentes de menor gravidade) são encontrados no Brasil, sendo também causas comuns de acidentes: Phylodrias (cobra-verde, cobra-cipó), Clelia (muçurana, cobra-preta), Oxyrhopus (falsa-coral), Waglerophis (boipeva) e Helicops (cobra-d’água). Acidentes causados por serpentes da família Boidae, como a sucuri e a jiboia, não causam envenenamento.",
+                    "<h4>Manifestações Clínicas</h4>",
+                    "TítuloLista: Acidente botrópico"
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "",
+                    "itens": [
+                      "<b>Manifestações locais</b>: dor, edema e equimose na região da picada (pode progredir ao longo do membro acometido). As marcas de picada e sangramento nem sempre são visíveis nos pontos de introdução das presas. Bolhas com conteúdo seroso ou sero-hemorrágico podem surgir e originar áreas de necrose, que, juntamente com infecção secundária, constituem as principais complicações locais e podem levar à amputação e/ou déficit funcional do membro.",
+                      "<b>Manifestações sistêmicas</b>: sangramentos em pele e mucosas são comuns (gengivorragia, equimoses a distância do local da picada); hematúria, hematêmese e hemorragia em outras cavidades. Hipotensão pode ser decorrente de sequestro de líquido no membro picado ou hipovolemia consequente a sangramentos, que podem contribuir para o desenvolvimento de insuficiência renal aguda."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Acidente Laquético</h4>",
+                    "As manifestações locais e sistêmicas são indistinguíveis do quadro botrópico. A diferenciação clínica se faz quando, nos acidentes laquéticos, estão presentes alterações vagais (náuseas, vômitos, cólicas abdominais, diarreia, hipotensão, choque)."
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Acidente Crotálico",
+                    "itens": [
+                      "<b>Manifestações locais</b>: não se evidenciam alterações significativas. Dor e edema são usualmente discretos e restritos ao redor da picada. Eritema e parestesia são comuns.",
+                      "<b>Manifestações sistêmicas</b>: manifestações neuroparalíticas com progressão crânio-caudal, iniciando-se por ptose palpebral, turvação visual e oftalmoplegia. Distúrbios de olfato e paladar, ptose mandibular e sialorreia podem ocorrer com o passar das horas. Raramente, a musculatura da caixa torácica é acometida, a qual ocasiona insuficiência respiratória aguda. Essas manifestações neurotóxicas regridem lentamente, porém são reversíveis. Também raramente pode haver gengivorragia e outros sangramentos discretos. Progressivamente, surgem mialgia generalizada e escurecimento da cor da urina (cor de Coca-Cola ou de chá preto). A injúria renal aguda é a principal complicação e causa de óbito."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "",
+                    "itens": [
+                      "<b>Manifestações locais</b>: dor e parestesia na região da picada são discretos, não havendo lesões evidentes.",
+                      "<b>Manifestações sistêmicas</b>: fácies miastênica ou neurotóxica (comum ao acidente crotálico). As possíveis complicações são decorrentes da progressão da paralisia da face para músculos respiratórios."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "",
+                    "itens": [
+                      "A maioria das picadas causa apenas traumatismo local. Nos acidentes por Phylodrias e Clelia pode haver manifestações não graves na região da picada (edema, dor e equimose)."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Diagnóstico</h4>",
+                    "É eminentemente clínico-epidemiológico, não sendo empregado, na rotina clínica, exame laboratorial para confirmação do tipo de peçonha circulante.",
+                    "Nos acidentes botrópicos, laquéticos e crotálicos, exames de coagulação devem ser realizados para confirmação diagnóstica e avaliação da eficácia da soroterapia.",
+                    "<h4>Diagnóstico Diferencial</h4>",
+                    "Para as áreas onde há superposição na distribuição geográfica de serpentes do grupo Bothrops e do gênero Lachesis, o diagnóstico diferencial somente é possível com a identificação do animal ou, no caso de acidente laquético, pela possibilidade de desenvolvimento de manifestações vagais.",
+                    "<h4>Tratamento</h4>",
+                    "O tratamento é feito com a aplicação do antiveneno (soro) específico para cada tipo de acidente, de acordo com a gravidade do envenenamento (Quadro 1).",
+                    "A administração de antivenenos deve seguir as orientações descritas no tópico 6.3 da Parte III e nos Quadros 4, 5 e 6 da Parte V do Manual de Normas e Procedimentos para Vacinação (2014)."
+                  ]
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Quadro 1 – Número de ampolas de soro antiofídico (botrópico, laquético, crotálico e elapídico) conforme a gravidade do",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<h4>Soro Botrópico</h4>",
+                          "<b>Antiveneno:</b> SABrB, SABL, SABCi, SABCd",
+                          "<b>Leve:</b> Quadro local discreto, sangramento discreto em pele ou mucosas; pode haver aumento discreto no tempo de coagulação.",
+                          "<b>Número de ampolas:</b> 2 a 4",
+                          "<b>Moderado:</b> Edema e sangramento evidentes, comprometimento do estado geral; pode haver distúrbio na coagulação.",
+                          "<b>Número de ampolas:</b> 4 a 8",
+                          "<b>Grave:</b> Alterações locais intensas, hemorragia grave, hipotensão/choque, insuficiência renal; pode haver distúrbio na coagulação.",
+                          "<b>Número de ampolas:</b> 12",
+                          "<hr>",
+                          "<h4>Soro Laquético</h4>",
+                          "<b>Antiveneno:</b> SABL",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> Quadro local presente; pode haver sangramentos sem manifestações vagais.",
+                          "<b>Número de ampolas:</b> 10",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave</b>: Quadro local intenso, hemorragia intensa, manifestações vagais.",
+                          "<b>Número de ampolas:</b> 20",
+                          "<hr>",
+                          "<h4>Soro Crotálico</h4>",
+                          "<b>Antiveneno:</b> SACrB, SABC",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> Alterações neuromusculares discretas, sem mialgia, escurecimento da urina ou oligúria.",
+                          "<b>Número de ampolas:</b> 5",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> Alterações neuromusculares, mioglobina urinária escura discretas.",
+                          "<b>Número de ampolas:</b> 10",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> Alterações neuromusculares marcantes, mioglobinúria intensa, oligúria.",
+                          "<b>Número de ampolas:</b> 20",
+                          "<hr>",
+                          "<h4>Soro Elapídico</h4>",
+                          "<b>Antiveneno:</b> SAElaF",
+                          "<b>Classificação clínica:</b>",
+                          "Considerar todos os casos potencialmente graves pelo risco de insuficiência respiratória.",
+                          "<b>Número de ampolas:</b> 20"
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": [
+                      "Fonte: Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024.",
+                      "a - Devido à potencial gravidade do acidente laquético (Caixa de texto: acidente causado por surucucus, serpente do gênero Lachesis), são considerados clinicamente moderados ou graves, não havendo casos leves.",
+                      "b - SABr = Soro antibotrópico (pentavalente);",
+                      "c - SABL = Soro antibotrópico (pentavalente) e antilaquético;",
+                      "d - SABC = Soro antibotrópico (pentavalente) e anticrotálico;",
+                      "e - SACr = Soro anticrotálico;",
+                      "f - SAEla = Soro antielapídico (bivalente)."
+                    ]
+                  }
+                }
+              ],
               "detalhes": []
             },
             {
               "id": "cap-3-1-3",
               "slug": "guia-de-acidentes-por-aranhas",
               "titulo": "Guia de Acidentes por Aranhas",
-              "icone": "fas fa-book-medical",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_aranha.svg",
+              "conteudo": [
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Acidentes por Aranhas</h4>",
+                    "CID 10: T63.3 e X21",
+                    "<b>Caracteristicas Gerais</b>",
+                    "<b>Descrição</b>",
+                    "Acidente causado pela inoculação de toxinas, por intermédio do aparelho inoculador (quelíceras) de aranhas, podendo determinar alterações locais e sistêmicas.",
+                    "<h4>Agentes causais</h4>"
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "As aranhas de interesse médico no Brasil são representadas pelos gêneros:",
+                    "itens": [
+                      "Loxosceles (aranha-marrom): podem atingir 1 cm de corpo e até 4 cm de envergadura de pernas. Constroem teias irregulares em fendas de barrancos, sob cascas de árvores, telhas e tijolos, atrás de quadros e móveis e em vestimentas, geralmente ao abrigo da luz. Não são agressivas e picam, em especial, quando comprimidas contra o corpo. As principais causadoras de acidentes são: L. intermedia, L. laeta e L. gaucho;",
+                      "Phoneutria (aranha-armadeira, aranha-macaca, aranha-da-banana): atingem 3 a 4 cm de corpo e até 15 cm de envergadura de pernas. Não constroem teia geométrica e são de hábito predominantemente noturno. Os acidentes ocorrem, frequentemente, dentro das residências, ao se calçar sapatos e botas ou manusear materiais de construção, entulho ou lenha. No Brasil, ocorrem as espécies: P. nigriventer, P. bahiensis, P. keyserlingi, P. fera, P. reidyi, P. boliviensis, P. pertyi e P. eickstedtae;",
+                      "Latrodectus (viúva-negra): constroem teias irregulares entre vegetações arbustivas e gramíneas, podendo apresentar hábitos domiciliares e peridomiciliares. Somente as fêmeas, que apresentam corpo de 1 cm de comprimento e até 3 cm de envergadura de pernas, são causadoras de acidentes, que ocorrem normalmente quando são comprimidas contra o corpo. No Brasil, até o momento são conhecidas duas espécies: L. geometricus e L. curacaviensis (ou L. gr. mactans)."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "Outras aranhas comuns no peridomicílio, como as representantes da família Lycosidae (aranha-de-grama, aranha-de-jardim) e as caranguejeiras, não representam um problema de saúde pública. Eventualmente podem ocasionar acidente com picada dolorosa, porém sem potencial de repercussão sistêmica de importância.",
+                    "<h4>Manifestações Clínicas<h4>"
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Loxoscelismo",
+                    "itens": [
+                      "<b>Manifestações locais</b>: picada, usualmente pouco dolorosa, que pode não ser percebida. Após algumas horas: dor, eritema e edema na região da picada; equimose central e áreas de palidez (placa marmórea). Eventualmente, bolhas com conteúdo sero-hemorrágico; área endurecida à palpação. A lesão cutânea pode evoluir para necrose seca e úlcera;",
+                      "<b>Manifestações sistêmicas</b>: queixas inespecíficas (mal-estar, cefaleia, febre, exantema). A presença de hemólise intravascular caracteriza a chamada forma cutâneo-hemolítica (cutâneo-visceral) do loxoscelismo, observada na minoria dos casos, em geral nas primeiras 72 horas após a picada. Os casos graves podem evoluir para insuficiência renal aguda."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Foneutrismo",
+                    "itens": [
+                      "<b>Manifestações locais</b>: dor irradiada e de início imediato (sintoma mais característico), que pode ser bastante intensa nas primeiras 3 a 4 horas após a picada; o quadro pode ser acompanhado por edema e sudorese no local e parestesia ao longo do membro. As marcas dos pontos de inoculação podem ou não serem visualizadas;",
+                      "<b>Manifestações sistêmicas</b>: associados ao quadro local, os pacientes podem apresentar taquicardia, hipertensão arterial, agitação psicomotora e vômitos. Crianças podem apresentar manifestações graves, como sudorese profusa, sialorreia, priapismo, hipotensão, choque e edema pulmonar agudo, que ocasionalmente podem evoluir para óbito."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Latrodectismo",
+                    "itens": [
+                      "<b>Manifestações locais</b>: dor local de pequena intensidade, que evolui com sensação de queimação; pápula eritematosa e sudorese localizada;",
+                      "<b>Manifestações sistêmicas</b>:são frequentemente alterações motoras (dor irradiada; contrações espasmódicas dos membros inferiores; contraturas musculares intermitentes; tremores; dor com rigidez abdominal, que pode simular abdome agudo) e fácies latrodectísmica (contratura facial e trismo dos masseteres). Manifestações menos frequentes: opressão precordial, taquicardia e hipertensão arterial, náuseas, vômitos, sialorreia e priapismo."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Diagnóstico</h4>",
+                    "É eminentemente clínico-epidemiológico, não sendo empregado na rotina hospitalar exame laboratorial para confirmação do tipo de veneno circulante.",
+                    "Na forma cutâneo-hemolítica do loxoscelismo, as alterações laboratoriais podem ser subclínicas, com anemia aguda e hiperbilirrubinemia indireta. Elevação dos níveis séricos de ureia e creatinina é observada somente quando há insuficiência renal aguda.",
+                    "No latrodectismo, as alterações laboratoriais são inespecíficas. São descritos distúrbios hematológicos (leucocitose, linfopenia), bioquímicos (hiperglicemia, hiperfosfatemia), do sedimento urinário (albuminúria, hematúria, leucocitúria) e eletrocardiográficos (fibrilação atrial, bloqueios, diminuição de amplitude do QRS e da onda T, inversão da onda T, alterações do segmento ST e prolongamento do intervalo QT).",
+                    "As alterações laboratoriais do foneutrismo são semelhantes às do escorpionismo, notadamente aquelas decorrentes de comprometimento cardiovascular.",
+                    "<h4>Diagnóstico diferencial</h4>",
+                    "Os quadros de dor local observados nos acidentes por aranha Phoneutria e escorpiônicos são indistinguíveis. Nesses casos, mesmo que o agente não seja identificado, é realizado o tratamento sintomático e, se houver indicação de soroterapia, deve ser utilizado o SAAr.",
+                    "<h4>Tratamento</h4>",
+                    "<b>Loxoscelismo</b>",
+                    "O tratamento soroterápico é indicado em pacientes classificados clinicamente como moderados ou graves (Quadro 1).",
+                    "A administração dos antivenenos deve ser feita por via intravenosa, conforme descrito para os soros antiofídicos, devendo ser tomado cuidados perante a possibilidade de ocorrência de reações adversas.",
+                    "<b>Foneutrismo</b>",
+                    "Tratamento sintomático: compressa morna no local da picada e analgésico sistêmico; infiltração anestésica local ou troncular sem vasoconstritor, como lidocaína 2%. Havendo recorrência da dor, pode ser necessária nova infiltração, em geral, em intervalos de 60 minutos. Caso não haja resposta satisfatória ao anestésico, recomenda-se o uso de meperidina 50-100 mg para adultos ou 1 mg/kg para crianças, por via intramuscular.",
+                    "A soroterapia tem indicação restrita, conforme a gravidade do acidente, sendo utilizado o SAAr (Quadro 1).",
+                    "<h4>Latrodectismo</h4>"
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "Tratamento sintomático e de suporte:",
+                    "itens": [
+                      "Antissepsia local;",
+                      "Aplicação de gelo, inicialmente, ou compressa de água morna, posteriormente, no local da picada;",
+                      "Benzodiazepínicos do tipo Diazepan: 5 a 10 mg para adultos e 1 a 2 mg/dose para crianças, intravenoso, de 4 em 4 horas, se necessário;",
+                      "Gluconato de cálcio 10%: 10 a 20 mL para adultos e 1 mg/kg para crianças, intravenoso lentamente, de 4 em 4 horas, se necessário;",
+                      "Clorpromazina: 25 a 50 mg para adultos e 0,55 mg/kg/dose para crianças, intravenoso, de 8 em 8 horas, se necessário;",
+                      "Analgésicos, se necessário;",
+                      "Outros medicamentos: morfina, prostigmina, fenobarbital e fenitoína;",
+                      "Observação mínima de 24 horas."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Quadro 1 - Número de ampolas de soro antiaracnídico (Phoneutria, Loxosceles e Tityus) ou antiloxoscélico indicado para cada tipo e gravidade do acidente",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<h4>Fonêutrico</h4>",
+                          "<b>Antiveneno:</b> SAArA",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> Dor local, edema, eritema, sudorese, piloereção.",
+                          "<b>Número de ampolas:</b> 0",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado</b>: Dor local intensa, sudorese, vômitos ocasionais, agitação psicomotora, hipertensão arterial.",
+                          "<b>Número de ampolas:</b> 2 a 4",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave</b>: Sudorese profusa, sialorreia, vômitos profusos, priapismo, choque, edema pulmonar agudo.",
+                          "<b>Número de ampolas:</b> 5 a 10",
+                          "<hr>",
+                          "<h4>Loxoscélico</h4>",
+                          "<b>Antiveneno:</b> SALoxb, SAAr",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> Aranha identificada, lesão característica, ausência de comprometimento sistêmico.",
+                          "<b>Número de ampolas:</b> -",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> independentemente da identificação do agente, lesão sugestiva ou característica, manifestações sistêmicas inespecíficas (exantema, febre), ausência de hemólise.",
+                          "<b>Número de ampolas:</b> 5",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> lesão característica, manifestações clínicas e/ou evidências laboratoriais de hemólise intravascular.",
+                          "<b>Número de ampolas:</b> 10"
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": [
+                      "Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024.",
+                      "a - SAAr = Soro antiaracnídico (Phoneutria, Loxosceles e Tityus).",
+                      "b - SALox = Soro antiloxoscélico (trivalente).",
+                      "c - Recomenda-se a associação com prednisona: em adultos, 40 mg/dia; e em crianças, 1 mg/kg/dia, durante 5 dias."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "Em acidentes loxoscélicos, deve-se utilizar prioritariamente o soro antiloxoscélico (trivalente) (SALox). O SAAr é indicado em situação de falta do SALox.",
+                    "Devido à natureza heteróloga, a administração dos antivenenos pode causar reações adversas precoces ou tardias. No entanto, testes de sensibilidade cutânea não são recomendados, pois, além de terem baixo valor preditivo, retardam o início da soroterapia.",
+                    "Para mais informações, consultar o Manual de Vigilância Epidemiológica de Eventos Adversos Pós-vacinação (2021)."
+                  ]
+                }
+              ],
               "detalhes": []
             },
             {
               "id": "cap-3-1-4",
               "slug": "guia-de-acidentes-por-lonomia-e-outras-lagartas",
               "titulo": "Guia de Acidentes por Lonomia e outras lagartas",
-              "icone": "fas fa-book-medical",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_lagarta.svg",
+              "conteudo": [
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Guia de Acidentes por Lomia e outras lagartas</h4>",
+                    "CID 10: T63.4 e X25",
+                    "<b>Caracteristicas Gerais</b>",
+                    "<b>Descrição</b>",
+                    "Acidente causado pela penetração de cerdas de lagartas (larvas de lepidópteros) na pele, ocorrendo a inoculação de toxinas que podem determinar alterações locais e, nos envenenamentos pelo gênero Lonomia, manifestações sistêmicas.",
+                    "<h4>Agentes causais</h4>",
+                    "As principais famílias de lepidópteros causadoras de acidentes são a Megalopygidae e a Saturniidae. Os representantes da família Megalopygidae (megalopigídeos), conhecidos como “lagartas cabeludas”, apresentam cerdas pontiagudas, curtas e que contêm glândulas de veneno, entremeadas por outras longas, coloridas e inofensivas. Já as lagartas da família Saturniidae (saturnídeos), conhecidas como “lagartas espinhudas”, têm cerdas semelhantes a “espinhos”, ramificadas e pontiagudas, de aspecto arbóreo, com tonalidades, em especial, esverdeadas. Nessa família se inclui o gênero Lonomia.",
+                    "As lagartas do gênero Lonomia apresentam toxinas capazes de provocar envenenamentos moderados ou graves. Há duas espécies descritas para o Brasil: L. obliqua e L. achelous, esta última encontrada principalmente na região Norte. O gênero é o único, até o momento, responsável por manifestações sistêmicas caracterizadas por quadros hemorrágicos. São conhecidas por diversos nomes populares, entre eles taturana, oruga e ruga.",
+                    "Alimentam-se durante a noite, permanecendo nos troncos das árvores durante o dia. Os megalopigídeos são solitários, enquanto os saturnídeos têm hábitos gregários, fazendo com que acidentes ocorram com várias lagartas.",
+                    "<h4>Manifestações Clínicas</h4>"
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "",
+                    "itens": [
+                      "<b>Manifestações locais</b>: dor imediata (queimação), irradiada para o membro, com área de eritema e edema na região do contato. Podem-se evidenciar lesões puntiformes eritematosas nos pontos de inoculação das cerdas e adenomegalia regional dolorosa. Bolhas e necrose cutânea superficial são raras. Os sintomas normalmente regridem em 24 horas, sem maiores complicações.",
+                      "<b>Manifestações sistêmicas</b>: somente observadas nos acidentes por Lonomia. Instalam-se algumas horas após o acidente, mesmo depois da regressão do quadro local. Presença de queixas inespecíficas (cefaleia, mal-estar, náuseas e dor abdominal), que muitas vezes estão associadas ou antecedem manifestações hemorrágicas (gengivorragia, equimoses espontâneas ou traumáticas, epistaxe). Hematúria, hematêmese e hemoptise podem indicar maior gravidade. Insuficiência renal aguda e hemorragia intracraniana têm sido associadas a óbitos."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Diagnóstico</h4>",
+                    "É eminentemente clínico-epidemiológico, não sendo empregado na rotina hospitalar exame laboratorial para confirmação do tipo de veneno circulante.",
+                    "Na forma cutâneo-hemolítica do loxoscelismo, as alterações laboratoriais podem ser subclínicas, com anemia aguda e hiperbilirrubinemia indireta. Elevação dos níveis séricos de ureia e creatinina é observada somente quando há insuficiência renal aguda.",
+                    "No latrodectismo, as alterações laboratoriais são inespecíficas. São descritos distúrbios hematológicos (leucocitose, linfopenia), bioquímicos (hiperglicemia, hiperfosfatemia), do sedimento urinário (albuminúria, hematúria, leucocitúria) e eletrocardiográficos (fibrilação atrial, bloqueios, diminuição de amplitude do QRS e da onda T, inversão da onda T, alterações do segmento ST e prolongamento do intervalo QT).",
+                    "As alterações laboratoriais do foneutrismo são semelhantes às do escorpionismo, notadamente aquelas decorrentes de comprometimento cardiovascular.",
+                    "<h4>Diagnóstico Diferencial</h4>",
+                    "Se o agente causal não for identificado e houver somente manifestações locais, não é possível fazer o diagnóstico diferencial de acidente por Lonomia e outros lepidópteros.",
+                    "<h4>Diagnóstico Diferencial</h4>",
+                    "Se o agente causal não for identificado e houver somente manifestações locais, não é possível fazer o diagnóstico diferencial de acidente por Lonomia e outros lepidópteros.",
+                    "<h4>Tratamento</h4>",
+                    "O tratamento do quadro local é realizado com medidas sintomáticas: lavagem e compressas na região com água fria ou gelada, analgésicos e anti-histamínicos sistêmicos e infiltração local com anestésico do tipo lidocaína 2% sem vasoconstritor.",
+                    "Nos acidentes com manifestações hemorrágicas, o paciente deve ser mantido em repouso, evitando-se intervenções traumáticas, como injeções intramusculares, punções e manipulações cirúrgicas até a normalização da coagulopatia.",
+                    "O tratamento soroterápico é indicado em pacientes classificados clinicamente como moderados ou graves (Quadro 1)."
+                  ]
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Quadro 1 – Número de ampolas de soro antiaracnídico (Phoneutria, Loxosceles e Tityus) ou antiloxoscélico indicado para cada tipo e gravidade do acidente.",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<h4>Soro Fonêutico</h4>",
+                          "<b>Antiveneno:</b> SAAra",
+                          "<b>Leve:</b> Dor local, edema, eritema, sudorese, piloereção.",
+                          "<b>Número de ampolas:</b> -",
+                          "<b>Moderado:</b> Dor local intensa, sudorese, vômitos ocasionais, hipertensão arterial.",
+                          "<b>Número de ampolas:</b> 2 a 4",
+                          "<b>Grave:</b> Sudorese profusa, sialorreia, vômitos profusos, priapismo, choque, edema pulmonar agudo.",
+                          "<b>Número de ampolas:</b> 5 a 10",
+                          "<hr>",
+                          "<h4>Soro Loxoscélico</h4>",
+                          "<b>Antiveneno:</b> SALox, SAAr",
+                          "<b>Leve:</b> Aranha identificada, lesão incaracterística, ausência de comprometimento sistêmico.",
+                          "<b>Número de ampolas:</b> -",
+                          "<b>Moderado:</b> Lesão sugestiva ou característica, manifestações sistêmicas inespecíficas (exantema, febre), ausência de hemólise.",
+                          "<b>Número de ampolas:</b> 5",
+                          "<b>Grave:</b> Lesão característica, manifestações clínicas e laboratoriais de hemólise intravascular.",
+                          "<b>Número de ampolas:</b> 10 c"
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": [
+                      "Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024.",
+                      "a - SALox = Soro antiloxoscélico;",
+                      "b - SAAr = Soro antiaracnídico;",
+                      "c - Em casos graves de loxoscelismo, recomenda-se dose máxima de 10 ampolas."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "Se um paciente entrar em contato com lagarta, mas não apresentar sangramento ou alteração na coagulação, recomenda-se observação clínica e controle laboratorial durante as primeiras 24 horas após o acidente. Se nesse período surgir quadro hemorrágico e/ou alteração da coagulação, é indicada a soroterapia específica.",
+                    "Devido à natureza heteróloga, a administração dos antivenenos pode causar reações adversas precoces ou tardias. No entanto, testes de sensibilidade cutânea não são recomendados, pois, além de terem baixo valor preditivo, retardam o início da soroterapia.",
+                    "Para mais informações, consultar o Manual de Vigilância Epidemiológica de Eventos Adversos Pós-vacinação (2021)."
+                  ]
+                }
+              ],
               "detalhes": []
             },
             {
               "id": "cap-3-1-5",
               "slug": "guia-de-acidentes-por-himenopteros-abelhas-vespas-e-formigas",
               "titulo": "Guia de Acidentes por himenópteros (abelhas, vespas e formigas)",
-              "icone": "fas fa-book-medical",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_abelha.svg",
+              "conteudo": [
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Guia de Acidentes por himenópteros (abelhas, vespas e formigas)</h4>",
+                    "CID 10: T63.4 e  X23",
+                    "<b>Caracteristicas Gerais</b>",
+                    "<b>Descrição</b>",
+                    "Acidente causado pela inoculação de toxinas por meio de aparelho inoculador (ferrão) de insetos da ordem Hymenoptera (formigas, abelhas, vespas e marimbondos), podendo determinar reações locais e sistêmicas alérgicas e/ou tóxicas.",
+                    "<h4>Agentes causais</h4>",
+                    "A ordem Hymenoptera compreende os insetos detentores de aparelhos inoculadores de veneno localizados no ápice do abdômen das fêmeas. Os envenenamentos podem ocorrer porque muitos desses insetos são sociais, podendo formar colônias com muitos indivíduos, que atuam coordenadamente. A maioria deles pica apenas para defesa, embora algumas espécies também realizem proteção do seu território.",
+                    "Considerados de interesse em saúde, a ocorrência de acidentes por insetos peçonhentos pertencentes à ordem Hymenoptera, subordem Apocrita, envolve três famílias:"
+                  ]
+                },
+                {
+                  "tipo": "lista",
+                  "dados": {
+                    "titulo": "",
+                    "itens": [
+                      "<b>Apidae (abelhas e mamangavas)</b>: as abelhas estão distribuídas mundialmente, com numerosas subespécies. Em muitas espécies, observa-se a organização social, em que se distinguem as castas de machos, fêmeas e operárias. As principais espécies de abelhas envolvidas em acidentes no Brasil são híbridas das origens europeia e africana, e apresentam um elevado grau de agressividade quando comparadas às demais espécies presentes no País;",
+                      "<b>Vespidae (vespa amarela, vespão)</b>: também conhecidas como marimbondos ou cabas, as vespas estão amplamente distribuídas pelo mundo. No Brasil, já foram descritas mais de 400 espécies. Apesar de muitas espécies possuírem hábitos solitários, algumas apresentam a característica de defender suas colônias em enxames. São capazes de, após injetar o veneno, picar repetidamente, pois não deixam o ferrão no local da picada;",
+                      "<b>Formicidae (formigas)</b>: as formigas estão presentes em praticamente todos os ambientes. Muitas espécies possuem mecanismos de defesa diversificados, como a presença de aguilhão abdominal ligado a glândulas de veneno, mandíbulas desenvolvidas, e outras ainda podem se defender por meio da ejeção de uma secreção malcheirosa. No Brasil, embora já tenham sido descritas mais de mil espécies, os acidentes estão relacionados às subfamílias Dorylinae, Ponerinae e Myrmicinae."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "Os venenos contêm diversos componentes de baixo peso molecular, sendo as glicoproteínas as mais frequentes. Os vespídeos podem inocular pequenas quantidades de veneno em diversas picadas (2 mg a 17 mg), enquanto as abelhas sofrem autoamputação de parte do corpo quando picam e inoculam uma maior quantia de peçonha em uma picada única (50 mg a 140 mg).",
+                    "<h4>Manifestações Clínicas</h4>",
+                    "As manifestações clínicas decorrentes dos acidentes envolvendo himenópteros podem ser classificadas como tóxicas ou alérgicas, bem como locais ou sistêmicas. As manifestações tóxicas são atribuídas à ação dos componentes dos venenos, e as manifestações alérgicas envolvem mecanismos de hipersensibilidade, nas quais os alérgenos presentes no veneno interagem com anticorpos e/ou células específicas, induzindo uma resposta inflamatória de variada intensidade.",
+                    "<h4>Acidentes causados por abelhas e vespas</h4>",
+                    "Os efeitos locais e sistêmicos do veneno de abelhas e vespas são semelhantes, com menor intensidade nas vespas; entretanto há pouca reação imunológica e sensibilização cruzada entre esses venenos.",
+                    "<b>Manifestações Tóxicas</b>",
+                    "As reações tóxicas locais caracterizam-se pela presença de dor, eritema e edema no local da picada, com duração limitada a algumas horas, em baixa intensidade.",
+                    "As manifestações tóxicas sistêmicas não requerem prévia sensibilização e decorrem de múltiplas picadas. Quando causadas por abelhas, em geral, estão relacionadas a incidentes com mais de 100 picadas em indivíduos adultos e algumas dezenas de picadas em crianças, grupo de maior risco. O quadro clínico pode envolver uma sintomatologia histamínica e/ou adrenérgica. A primeira é caracterizada pelo surgimento de prurido, rubor e calor generalizados, podendo envolver pápulas e placas urticariformes pelo corpo; e a segunda caracteriza-se pela ocorrência de taquicardia, sudorese e hipertermia. Outros sinais clínicos relatados são hipotensão, taquicardia, cefaléia, náuseas, vômitos, cólicas abdominais e broncoespasmo. Devido ao amplo efeito citotóxico, um grande número de picadas pode causar dano tecidual, rabdomiólise e hemólise, levando a sérias complicações, incluindo injúria renal aguda, além de necrose hepática, trombocitopenia, lesão miocárdica, cardiopatias, convulsões e arritmias cardíacas. O edema massivo pode causar hipovolemia e choque devido ao deslocamento de fluidos. O óbito geralmente envolve injúria renal aguda e/ou insuficiência respiratória.",
+                    "<b>Manifestações Alérgicas</b>",
+                    "A maioria dos venenos de Hymenoptera não tem toxicidade elevada para humanos, entretanto proporcionam condições ideais para o desenvolvimento de respostas alérgicas mediadas por anticorpos IgE em indivíduos predispostos e, também, por outros mediadores celulares e moleculares.",
+                    "As reações alérgicas locais se limitam a um processo inflamatório acentuado nas áreas circunvizinhas à picada, com formação de edema e persistência máxima de alguns dias. Ocasionalmente, ocorre a formação de bolha com conteúdo seroso no local. As reações alérgicas com implicação sistêmica são classificadas em quatro graus, conforme intensidade sintomatológica, dos quais os graus III e IV podem cursar com risco de vida (Quadro 1)."
+                  ]
+                },
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Quadro 1 - Classificação da gravidade das reações alérgicas sistêmicas à picada de himenópteros.",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<h4><b>Acidente:</b> Hymenoptera</h4>",
+                          "<b>Grau:</b> I",
+                          "Sintomatologia: Urticária generalizada, prurido, mal-estar, ansiedade.",
+                          "<hr>",
+                          "<b>Grau:</b> II",
+                          "Sintomatologia: Um dos sintomas anteriores, mais dois ou mais dos seguintes: angioedema (define grau II isoladamente), broncoespasmo leve, náuseas, vômitos, diarreia, dor abdominal e tontura.",
+                          "<hr>",
+                          "<b>Grau:</b> III",
+                          "Sintomatologia: Um dos sintomas anteriores, mais dois ou mais dos seguintes: dispneia, sibilos, estridor (qualquer um desses três define grau III), disfagia, disartria, rouquidão, fraqueza, confusão, sensação de morte iminente.",
+                          "<hr>",
+                          "<b>Grau:</b> IV",
+                          "Sintomatologia: Um dos sintomas anteriores, mais dois ou mais dos seguintes: queda da pressão arterial, colapso, perda de consciência, incontinência (urinária ou fecal), cianose."
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": [
+                      "Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024."
+                    ]
+                  }
+                },
+                {
+                  "tipo": "texto",
+                  "dados": [
+                    "<h4>Acidentes causados por formigas</h4>",
+                    "As reações alérgicas locais se limitam a um processo inflamatório acentuado nas áreas circunvizinhas à picada, com formação de edema e persistência máxima de alguns dias. Ocasionalmente, ocorre a formação de bolha com conteúdo seroso no local. As reações alérgicas com implicação sistêmica são classificadas em quatro graus, conforme intensidade sintomatológica, dos quais os graus III e IV podem cursar com risco de vida (Quadro 1).",
+                    "<h4>Diagnóstico</h4>",
+                    "O diagnóstico é eminentemente clínico-epidemiológico, considerando antecedentes de exposições e manifestações clínicas apresentadas, inseto envolvido, quantidade e local das picadas. Não são empregados exames laboratoriais de rotina para confirmação do tipo de veneno circulante, mas, nos acidentes por abelhas, facilita a contagem do número de picadas pela presença de ferrões na pele da vítima.",
+                    "A gravidade dos pacientes deverá direcionar a realização de exames complementares, como a determinação da intensidade da rabdomiólise, por meio da dosagem dos níveis séricos de enzimas de origem muscular, como creatinoquinase total (CK), lactato desidrogenase (LDH), aldolases e aminotransferases (ALT e AST); e da intensidade da hemólise, por meio da dosagem de hemoglobina, haptoglobina sérica e bilirrubinas, nos pacientes com centenas de picadas.",
+                    "No latrodectismo, as alterações laboratoriais são inespecíficas. São descritos distúrbios hematológicos (leucocitose, linfopenia), bioquímicos (hiperglicemia, hiperfosfatemia), do sedimento urinário (albuminúria, hematúria, leucocitúria) e eletrocardiográficos (fibrilação atrial, bloqueios, diminuição de amplitude do QRS e da onda T, inversão da onda T, alterações do segmento ST e prolongamento do intervalo QT).",
+                    "<h4>Diagnóstico Diferencial</h4>",
+                    "Se o agente causal não for identificado, como, por exemplo, nos acidentes por abelhas que deixam o ferrão, não é possível fazer o diagnóstico diferencial de acidente por himenópteros.",
+                    "<h4>Tratamento</h4>",
+                    "A maior parte das picadas de himenópteros é dolorosa, mas não necessita de nenhum tratamento em particular. A dor e o prurido podem ser manejados com o uso de gelo, analgésicos orais e anti-histamínicos locais. Picadas na região da garganta ou boca requerem maior precaução e atenção médica. O uso de antibióticos é recomendado, nos raros casos, em que há indicativo de infecção secundária. As reações alérgicas sistêmicas devem ser manejadas de acordo com as medidas de suporte preconizadas no tratamento de anafilaxia, independentemente da causa. Aos primeiros sinais de uma reação anafilática moderada ou grave, o paciente deve procurar atendimento médico imediatamente para que se possa administrar adrenalina (epinefrina) injetável, preferencialmente, no músculo da coxa anterolateral médio, devendo ser transportado imediatamente para o setor de emergência. A dose recomendada de adrenalina é de 0,01 mg por quilograma de peso corporal em uma solução 1:1000 (1 mg por mililitro), com uma dose máxima de 0,5 mg em um adulto e 0,3 mg em uma criança. O retardo na administração da adrenalina nas reações mais graves ocasiona risco aumentado de morte. A administração de adrenalina deve ser repetida (em intervalos de 5 a 15 minutos) se o paciente apresenta sintomas persistentes ou refratários ou uma recorrência dos sintomas, mas a maioria dos pacientes requer apenas uma ou duas doses.  Os quadros de intoxicação graves devem ser tratados de acordo com a evolução, sendo fundamental avaliar a intensidade da rabdomiólise e da hemólise, a detecção precoce da injúria renal aguda, além de outras complicações, como necrose hepática, coagulopatia, manifestações cardiovasculares, entre outras, instituindo, com a maior brevidade possível, o manejo adequado dessas complicações.",
+                    "Ainda não há soroterapia disponível para a neutralização dos venenos inoculados em acidentes com himenópteros peçonhentos. No entanto, um soro antiapílico encontra-se em desenvolvimento pelo Centro de Estudos de Venenos e Animais Peçonhentos (Cevap) da Universidade Estadual Paulista (Unesp) em parceria com o Instituto Vital Brasil (IVB), em fase de testes clínicos."
+                  ]
+                }
+              ],
               "detalhes": []
             }
           ]
@@ -1570,32 +2016,191 @@
               "id": "cap-3-2-1",
               "slug": "acidentes-escorpionicos",
               "titulo": "Acidentes Escorpiônicos",
-              "icone": "fas fa-syringe",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_escorpiao.svg",
+              "conteudo": [
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Antiveneno SAEsc a, SAAr b",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve</b>: Dor e parestesia locais c",
+                          "<b>Número de ampolas:</b> -",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado</b>: Dor local intensa associada a uma ou mais manifestações (náuseas, vômitos, sudorese, sialorreia, agitação, taquipneia e taquicardia)",
+                          "<b>Número de ampolas:</b> 2 a 3",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave</b>: Além das manifestações clínicas citadas na forma moderada, há presença de uma ou mais das seguintes manifestações: vômitos profusos e incoercíveis, sudorese profusa, sialorreia intensa, prostração, convulsão, coma, bradicardia, insuficiência cardíaca, edema pulmonar agudo e choque",
+                          "<b>Número de ampolas:</b> 4 a 6"
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": [
+                      "a - SAEsc = Soro antiescorpiônico.",
+                      "b - SAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus)."
+                    ]
+                  }
+                }
+              ],
               "detalhes": []
             },
             {
               "id": "cap-3-2-2",
               "slug": "acidentes-ofidicos",
               "titulo": "Acidentes Ofídicos",
-              "icone": "fas fa-syringe",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_serpente.svg",
+              "conteudo": [
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Acidentes Ofídicos",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Acidente:</b> Botrópico",
+                          "<b>Antiveneno:</b> SABrb, SABLc, SABCd",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> quadro local discreto, sangramento discreto em pele ou mucosas; pode haver apenas distúrbio na coagulação",
+                          "<b>Número de ampolas:</b> 2 a 4",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> Edema e equimose evidentes, sangramento sem comprometimento do estado geral; pode haver distúrbio na coagulação",
+                          "<b>Número de ampolas:</b> 4 a 8",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> alterações locais intensas, hemorragia grave, hipotensão/choque, insuficiência renal, anúria; pode haver distúrbio na coagulação",
+                          "<b>Número de ampolas:</b> 12",
+                          "<hr>",
+                          "<b>Acidente:</b> Laquético a",
+                          "<b>Antiveneno:</b> SABL",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> quadro local presente; pode haver sangramentos, sem manifestações vagais",
+                          "<b>Número de ampolas:</b> 10",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> quadro local intenso, hemorragia intensa, com manifestações vagais",
+                          "<b>Número de ampolas:</b> 20",
+                          "<hr>",
+                          "<b>Acidente:</b> Crotálico",
+                          "<b>Antiveneno:</b> SACre, SABC",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> alterações neuroparalíticas discretas, sem mialgia, escurecimento da urina ou oligúria",
+                          "<b>Número de ampolas:</b> 5",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> alterações neuroparalíticas evidentes, mialgia e mioglobinúria (urina escura) discretas",
+                          "<b>Número de ampolas:</b> 10",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> alterações neuroparalíticas evidentes, mialgia e mioglobinúria intensas, oligúria",
+                          "<b>Número de ampolas:</b> 10",
+                          "<hr>",
+                          "<b>Acidente:</b> Elapídico",
+                          "<b>Antiveneno:</b> SAElap",
+                          "<b>Classificação clínica:</b>",
+                          "Considerar todos os casos como potencialmente graves pelo risco de insuficiência respiratória",
+                          "<b>Número de ampolas:</b> 20"
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": [
+                      "b - SABr = Soro antibotrópico (pentavalente);",
+                      "c - SABL = Soro antibotrópico (pentavalente) e antilaquético;",
+                      "d - SABC = Soro antibotrópico (pentavalente) e anticrotálico;",
+                      "e - SACr = Soro anticrotálico;",
+                      "f - SAEla = Soro antielapídico (bivalente)."
+                    ]
+                  }
+                }
+              ],
               "detalhes": []
             },
             {
               "id": "cap-3-2-3",
               "slug": "acidentes-por-aranhas",
               "titulo": "Acidentes por Aranhas",
-              "icone": "fas fa-syringe",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_aranha.svg",
+              "conteudo": [
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Acidentes por Aranhas",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Acidente:</b> Fonêutrico",
+                          "<b>Antiveneno:</b> SAAr a",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> dor local, edema, eritema, sudorese, piloereção",
+                          "<b>Número de ampolas:</b> -",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> dor local intensa, sudorese, vômitos ocasionais, agitação psicomotora, hipertensão arterial",
+                          "<b>Número de ampolas:</b> 2 a 4",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> sudorese profusa, sialorreia, vômitos profusos, priapismo, choque, edema pulmonar agudo",
+                          "<b>Número de ampolas:</b> 5 a 10",
+                          "<hr>",
+                          "<b>Acidente:</b> Loxoscélico",
+                          "<b>Antiveneno:</b> SALox b, SAAr",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> aranha identificada, lesão característica, ausência de comprometimento sistêmico",
+                          "<b>Número de ampolas:</b> -",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> independentemente da identificação do agente, lesão sugestiva ou característica, manifestações sistêmicas inespecíficas (exantema, febre), ausência de hemólise",
+                          "<b>Número de ampolas:</b> 5 c",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> lesão característica, manifestações clínicas e/ ou evidências laboratoriais de hemólise intravascular",
+                          "<b>Número de ampolas:</b> 10 c"
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": []
+                  }
+                }
+              ],
               "detalhes": []
             },
             {
               "id": "cap-3-2-4",
               "slug": "acidentes-lonomicos",
               "titulo": "Acidentes lonômicos",
-              "icone": "fas fa-syringe",
-              "conteudo": [],
+              "icone": "/images/icones-custom/icones_lagarta.svg",
+              "conteudo": [
+                {
+                  "tipo": "quadro",
+                  "dados": {
+                    "titulo": "Acidente Lonomico (por Taturana)",
+                    "icone": "",
+                    "conteudo": [
+                      {
+                        "tipo": "texto",
+                        "dados": [
+                          "<b>Antiveneno:</b> SALon a",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Leve:</b> Quadro local apenas, sem sangramentos ou distúrbios na coagulação",
+                          "<b>Número de ampolas:</b> -",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Moderado:</b> quadro local presente ou não; tempo de coagulação alterado; sangramentos ausentes ou presentes apenas em pele ou mucosas",
+                          "<b>Número de ampolas:</b> 5",
+                          "<b>Classificação clínica:</b>",
+                          "<b>Grave:</b> quadro local presente ou não; tempo de coagulação alterado; sangramentos em vísceras (risco de morte)",
+                          "<b>Número de ampolas:</b> 10"
+                        ]
+                      }
+                    ],
+                    "alt": [],
+                    "fonte": [
+                      "a - SALon = Soro antilonômico."
+                    ]
+                  }
+                }
+              ],
               "detalhes": []
             }
           ]
@@ -1605,7 +2210,195 @@
           "slug": "glossario",
           "titulo": "Glossário",
           "icone": "fas fa-scroll",
-          "conteudo": [],
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "<b>Acidente Apílico</b>",
+                "Acidente causado por abelhas, himenópteros do gênero Apis.",
+                "<hr>",
+                "<b>Acidente Botrópico</b>",
+                "Acidente causado por jararacas, serpentes do gênero Bothrops ou Bothrocophias.",
+                "<hr>",
+                "<b>Acidente Crotálico</b>",
+                "Acidente causado por cascavéis, serpentes do gênero Crotalus.",
+                "<hr>",
+                "<b>Acidente Elapídico</b>",
+                "Acidente causado por corais-verdadeiras, serpentes da Família Elapidae. causado por cascavéis, serpentes do gênero Crotalus.",
+                "<hr>",
+                "<b>Acidente Escorpiônico</b>",
+                "Acidente causado por escorpião.",
+                "<hr>",
+                "<b>Acidente Fonêutrico</b>",
+                "Acidente causado por aranhas-armadeiras, cujo gênero é Phoneutria.",
+                "<hr>",
+                "<b>Acidente Laquético</b>",
+                "Acidente causado por aranhas conhecidas como viúvas-negras, do gênero Latrodectus.",
+                "<hr>",
+                "<b>Acidente Lonômico</b>",
+                "Acidente causado por lagartas do gênero Lonomia.",
+                "<hr>",
+                "<b>Acidente Loxoscélico</b>",
+                "Acidente causado por aranhas-marrom, do gênero Loxosceles.",
+                "<hr>",
+                "<b>Aguilhão</b>",
+                "O mesmo que ferrão.",
+                "<hr>",
+                "<b>Animais Peçonhentos</b>",
+                "São aqueles que produzem peçonha e possuem um aparato para injetá-la em presas ou predadores. Esse aparato pode ser dentes modificados, aguilhão, ferrão, quelíceras, cerdas urticantes, nematocistos, entre outros.",
+                "<hr>",
+                "<b>Animais Venenosos</b>",
+                "Animais que armazenam substâncias que, ao entrarem em contato com as mucosas de suas vítimas, produzem efeitos deletérios. São exemplos de animais venenosos os sapos, salamandras, peixe baiacu, etc.",
+                "<hr>",
+                "<b>Anticorpo</b>",
+                "Globulina encontrada em fluidos teciduais e no soro, produzida em resposta ao estímulo de antígenos específicos, sendo capaz de se combinar com estes, neutralizando-os ou destruindo-os.",
+                "<hr>",
+                "<b>Antiveneno</b>",
+                "Soro heterólogos utilizado para a neutralização de peçonha de animais peçonhentos.",
+                "<hr>",
+                "<b>Anúria</b>",
+                "Diminuição ou supressão da secreção urinária.",
+                "<hr>",
+                "<b>Aranha viúva-negra</b>",
+                "Aranha do gênero Latrodectus.",
+                "<hr>",
+                "<b>Aranha-armadeira</b>",
+                "Aranha do gênero Phoneutria. Também chamada de aranha-da-bananeira ou aranha-macaca.",
+                "<hr>",
+                "<b>Aranha-marrom</b>",
+                "Aranha do gênero Loxosceles. E conhecida também como aranha-violino e aranha-reclusa.",
+                "<hr>",
+                "<b>Cascavel</b>",
+                "Serpente do gênero Crotalus. Conhecida também como boicininga.",
+                "<hr>",
+                "<b>Cerdas Urticantes</b>",
+                "Estruturas pontiagudas que cobrem o corpo de algumas espécies de lagartas e que contém glândulas secretoras de toxinas.",
+                "<hr>",
+                "<b>Choque Anafilático</b>",
+                "Reação alérgica ou de hipersensibilidade grave que envolve dois ou mais sítios/sistemas. Reações que envolvem o trato respiratório nas primeiras duas horas após qualquer vacinação, sendo mais frequentes nos primeiros 30 minutos.",
+                "<hr>",
+                "<b>Coral-Verdadeira</b>",
+                "Serpente do gênero Micrurus ou Leptomicrurus.",
+                "<hr>",
+                "<b>Doença do Soro</b>",
+                "Reação de hipersensibilidade em que há formação e deposição de complexos imunes. Sua ocorrência está relacionada à administração de soros heterólogos.",
+                "<hr>",
+                "<b>Edema</b>",
+                "Acúmulo anormal de líquido no espaço intersticial (espaço localizado entre os vasos e as células dos tecidos); tumefação; inchaço.",
+                "<hr>",
+                "<b>Equimose</b>",
+                "Mancha na pele, de coloração variável, produzida por extravasamento de sangue.",
+                "<hr>",
+                "<b>Eritema</b>",
+                "Vermelhidão da pele devida à dilatação dos capilares cutâneos e que pode desaparecer temporariamente com a pressão dos dedos; rubor.",
+                "<hr>",
+                "<b>Escorpião Amarelo</b>",
+                "Escorpião da espécie Tityus serrulatus, principal causador de acidentes e óbitos por escorpião no Brasil, sobretudo, mas não somente, nas regiões Sudeste, Centro-Oeste e na Bahia.",
+                "<hr>",
+                "<b>Escorpião-Amarelo-do-Nordeste</b>",
+                "Escorpião da espécie Tityus stigmurus. Causa acidentes principalmente na região Nordeste.",
+                "<hr>",
+                "<b>Escorpião-Marrom</b>",
+                "Escorpião da espécie Tityus bahiensis.",
+                "<hr>",
+                "<b>Escorpião-Preto-da-Amazônia</b>",
+                "Escorpião da espécie Tityus obscurus, causador da maior parte dos acidentes na Região Norte, sobretudo no Pará.",
+                "<hr>",
+                "<b>Exantema</b>",
+                "É o aparecimento de erupções cutâneas vermelhas em uma região específica ou por todo o corpo. Também chamada de rash cutâneo.",
+                "<hr>",
+                "<b>Ferrão</b>",
+                "Aparato pontiagudo utilizado para a injeção da peçonha por alguns animais peçonhentos. Presente em escorpiões, arraias, bagres, abelhas, etc.",
+                "<hr>",
+                "<b>Hemorragia</b>",
+                "Perda súbita de sangue, originada pelo rompimento de um ou mais vasos sanguíneos.",
+                "<hr>",
+                "<b>Imunobiológico</b>",
+                "São produtos de origem biológica (soros e vacinas) usados na prevenção e tratamento de doenças.",
+                "<hr>",
+                "<b>Jararaca</b>",
+                "Serpente do gênero Bothrops ou Botrocophias. São conhecias como jararacuçu, urutu, cruzeira, caiçaca ou comboia.",
+                "<hr>",
+                "<b>Lonomia</b>",
+                "Forma larval (lagarta) de mariposas do gênero Lonomia (família Saturniidade).",
+                "<hr>",
+                "<b>Manifestações Locais</b>",
+                "Sinais e sintomas que estão localizados na região anatômica acometida pela picada ou mordedura de animal peçonhento.",
+                "<hr>",
+                "<b>Manifestações Sistêmicas</b>",
+                "Sinais e sintomas que não estão localizados no local acometido pela picada ou mordedura de animal peçonhento. Envolvem um ou vários sistemas do organismo. Exemplos: febre, convulsão, mialgia, náusea, exantema etc.",
+                "<hr>",
+                "<b>Mialgia</b>",
+                "Dor muscular.",
+                "<hr>",
+                "<b>Necrose</b>",
+                "Morte do tecido.",
+                "<hr>",
+                "<b>Nematocisto</b>",
+                "Organela de defesa de águas-vivas e caravelas, presentes nos tentáculos e no corpo destes animais.",
+                "<hr>",
+                "<b>Parestesia</b>",
+                "Alteração da sensibilidade da pele; formigamento; dormência.",
+                "<hr>",
+                "<b>Partenogênese</b>",
+                "É o crescimento e desenvolvimento de um embrião sem a sua fertilização por um gameta masculino.",
+                "<hr>",
+                "<b>Peçonha</b>",
+                "Coquetel de substâncias, principalmente proteínas e peptídeos, que produzem efeitos deletérios em outros organismos. Necessitam de um aparato para ser injetado na vítima, como dentes, ferrões, aguilhões, etc.",
+                "<hr>",
+                "<b>Priaprismo</b>",
+                "Ereção prolongada e dolorosa do pênis, geralmente sem excitação sexual.",
+                "<hr>",
+                "<b>Ptose palpebral</b>",
+                "Caimento ou fechamento anormal da pálpebra superior.",
+                "<hr>",
+                "<b>Quelíceras</b>",
+                "Primeiro par de apêndices articulados de aracnídeos. Nas aranhas são utilizados para a inoculação da peçonha.",
+                "<hr>",
+                "<b>Reação Anafilática</b>",
+                "Manifestação alérgica grave que provoca alterações na pele e/ou no aparelho respiratório e/ou no aparelho circulatório.",
+                "<hr>",
+                "<b>Soro Antiaracnídico (Loxosceles, Phoneutria e Tityus)</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com aranhas dos gêneros Phoneutria e Loxosceles, e escorpiões do gênero Tityus.",
+                "<hr>",
+                "<b>Soro Antibotrópico (pentavalente)</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Bothrops ou Bothrocophias.",
+                "<hr>",
+                "<b>Soro Antibotrópico (pentavalente) e anticrotálico</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Bothrops, Bothrocophias e Crotalus.",
+                "<hr>",
+                "<b>Soro Antibotrópico (pentavalente) e antilaquético</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Bothrops, Bothrocophias e Lachesis.",
+                "<hr>",
+                "<b>Soro Anticrotálico</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes do gênero Crotalus.",
+                "<hr>",
+                "<b>Soro Antielapídico</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Micrurus ou Leptomicrurus.",
+                "<hr>",
+                "<b>Soro Antiescorpiônico</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com escorpiões do gênero Tityus.",
+                "<hr>",
+                "<b>Soro Antilonômico</b>",
+                "Antiveneno utilizado para neutralizar a peçonha de acidentes com lagartas do gênero Lonomia.",
+                "<hr>",
+                "<b>Soro Heterólogos</b>",
+                "Produto constituído por anticorpos específicos de origem animal, obtidos a partir do plasma de doador (principalmente equinos) de espécie diferente daquela do receptor (homem).",
+                "<hr>",
+                "<b>Sudorese</b>",
+                "Secreção de suor, transpiração.",
+                "<hr>",
+                "<b>Surucucu</b>",
+                "Serpente do gênero Lachesis. Também chamada de pico-de-jaca.",
+                "<hr>",
+                "<b>Toxina</b>",
+                "Uma das proteínas ou peptídeos da peçonha e que podem ser letais para certos organismos.",
+                "<hr>",
+                "<b>Veneno</b>",
+                "Compostos secundários ou metabólitos de micro-organismos, plantas e animais. Seu efeito deletério acontece após o contato destas substâncias com a mucosa das vítimas."
+              ]
+            }
+          ],
           "pontos": []
         }
       ]
