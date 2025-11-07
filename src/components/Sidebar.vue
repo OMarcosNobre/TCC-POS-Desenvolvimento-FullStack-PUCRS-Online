@@ -87,8 +87,18 @@
                 </li>
                 
                 <li v-for="secao in capitulo.children" :key="secao.id" role="none">
+                  <!-- Seção com hiperlink: renderizar link nativo -->
+                  <a v-if="secao.hiperlink"
+                    :href="secao.hiperlink"
+                    class="agnostic-menu-item"
+                    role="menuitem" @click="onMenuItemClick">
+                    <!-- <i :class="[secao.icone]"></i> -->
+                    <span class="content">{{ secao.titulo }}</span>
+                    <i v-if="secao.children && secao.children.length > 0"
+                      :class="['fas', secao.isOpen ? 'fa-chevron-up' : 'fa-chevron-down', 'agnostic-arrow-icon']"></i>
+                  </a>
                   <!-- Seção com filhos: comportamento de toggle em mobile, navegação em desktop -->
-                  <a v-if="secao.children && secao.children.length > 0" href="#"
+                  <a v-else-if="secao.children && secao.children.length > 0" href="#"
                     :class="['agnostic-menu-item', { 'is-open': secao.isOpen }, { 'active': !route.params.pontoSlug && route.params.secaoSlug === secao.slug }]"
                     role="menuitem" @click.prevent="isMobile ? toggleContent(secao) : handleMenuClick(secao, `/${capitulo.slug}/${secao.slug}`)">
                     <!-- <i :class="[secao.icone]"></i> -->
@@ -115,7 +125,16 @@
                     </li>
                     
                     <li v-for="ponto in secao.children" :key="ponto.id" role="none">
-                      <router-link :to="`/${capitulo.slug}/${secao.slug}/${ponto.slug}`" class="agnostic-menu-item"
+                      <!-- Ponto com hiperlink: renderizar link nativo -->
+                      <a v-if="ponto.hiperlink"
+                        :href="ponto.hiperlink"
+                        class="agnostic-menu-item"
+                        role="menuitem" @click="onMenuItemClick">
+                        <!-- <i :class="[ponto.icone || 'fas fa-circle']"></i> -->
+                        <span class="content">{{ ponto.titulo }}</span>
+                      </a>
+                      <!-- Ponto sem hiperlink: navega normalmente -->
+                      <router-link v-else :to="`/${capitulo.slug}/${secao.slug}/${ponto.slug}`" class="agnostic-menu-item"
                         :class="{ 'active': route.params.pontoSlug === ponto.slug }" @click="onMenuItemClick">
                         <!-- <i :class="[ponto.icone || 'fas fa-circle']"></i> -->
                         <span class="content">{{ ponto.titulo }}</span>

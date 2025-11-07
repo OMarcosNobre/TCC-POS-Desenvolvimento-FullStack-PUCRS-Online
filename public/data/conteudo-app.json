@@ -2408,9 +2408,43 @@
       "slug": "rede-de-saude",
       "titulo": "Rede de Saúde",
       "icone": "fas fa-map-marked-alt",
-      "conteudo": [],
-      "secoes": [],
-      "hiperlink": "https://meususdigital.saude.gov.br/publico/rede-saude"
+      "conteudo": [
+        {
+          "tipo": "texto",
+          "dados": [
+            "Aqui você encontrará os links para conhecer e buscar a rede de estabelecimentos de saúde relacioanda ao apoio as pessoas vitimas de acidentes com animais peçonhentos."
+          ]
+        }
+      ],
+      "secoes": [
+        {
+          "id": "cap-4-1",
+          "slug": "rede-de-saude-no-site-do-ministerio-da-saude",
+          "titulo": "Rede de Saúde - No site do Ministério da Saúde ↗",
+          "icone": "fas fa-map-marked-alt",
+          "conteudo": [],
+          "pontos": [],
+          "hiperlink": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
+        },
+        {
+          "id": "cap-4-2",
+          "slug": "rede-de-saude-no-meus-sus-digital",
+          "titulo": "Rede de Saúde - No Meus SUS Digital ↗",
+          "icone": "fas fa-map-marked-alt",
+          "conteudo": [],
+          "pontos": [],
+          "hiperlink": "https://meususdigital.saude.gov.br/publico/rede-saude"
+        },
+        {
+          "id": "cap-4-3",
+          "slug": "rede-de-saude-no-google-maps",
+          "titulo": "Rede de Saúde - No Google Maps ↗",
+          "icone": "fas fa-map-marked-alt",
+          "conteudo": [],
+          "pontos": [],
+          "hiperlink": "https://www.google.com/maps/search/Estabelecimentos+de+sa%C3%BAde+com+soro+antiofidico/@-15.2001503,-60.093404,5z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D"
+        }
+      ]
     },
     {
       "id": "cap-5",

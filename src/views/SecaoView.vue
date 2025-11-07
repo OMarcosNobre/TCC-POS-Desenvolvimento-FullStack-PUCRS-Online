@@ -35,7 +35,8 @@
                   titulo: ponto.titulo,
                   descricao: '',
                   icon: ponto.icone,
-                  link: `/${route.params.capituloSlug}/${secao.slug}/${ponto.slug}`
+                  link: `/${route.params.capituloSlug}/${secao.slug}/${ponto.slug}`,
+                  hiperlink: ponto.hiperlink
                 }" 
               />
             </div>

@@ -35,7 +35,8 @@
                   titulo: secao.titulo,
                   descricao: '',
                   icon: secao.icone,
-                  link: `/${capitulo.slug}/${secao.slug}`
+                  link: `/${capitulo.slug}/${secao.slug}`,
+                  hiperlink: secao.hiperlink
                 }" 
               />
             </div>
