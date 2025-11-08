@@ -3,7 +3,7 @@
     "Nome": "Meu SUS Digital",
     "Descricao": "Guia de Animais Peçonhetos destinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil - Meu SUS Digital.",
     "Url": "https://www.meususdigital.saude.gov.br/animaispeconhentos/",
-    "Pwa": "não"
+    "Pwa": "sim"
   },
   "branding": {
     "Logo": "/images/logo-msd.svg",
@@ -294,8 +294,8 @@
         },
         {
           "id": "cap-2-2",
-          "slug": "o-que-bnaob-fazer-nos-primeiro-socorros",
-          "titulo": "O que <b>NÃO</b> fazer nos primeiro socorros",
+          "slug": "o-que-nao-fazer-nos-primeiro-socorros",
+          "titulo": "O que NÃO fazer nos primeiro socorros",
           "icone": "fas fa-briefcase-medical",
           "conteudo": [
             {

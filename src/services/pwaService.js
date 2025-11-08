@@ -73,7 +73,6 @@ class PwaService {
         newWorker.addEventListener('statechange', () => {
           if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
             console.log('🔄 PwaService: Nova versão pronta. Recarregue para atualizar.')
-            this.showUpdateNotification()
           }
         })
       })
@@ -95,63 +94,23 @@ class PwaService {
       
       // Guarda o evento para usar depois
       this.deferredPrompt = event
-      
-      console.log('📱 PwaService: Prompt de instalação disponível')
-      
-      // Mostra botão de instalação (opcional)
-      this.showInstallButton()
+      console.log('📱 PwaService: Prompt de instalação disponível', {
+        deferredPrompt: !!this.deferredPrompt,
+        eventType: event.type
+      })
+
+        // EMITIR EVENTO CUSTOMIZADO
+      window.dispatchEvent(new CustomEvent('pwaInstallPromptAvailable', {
+        detail: { canInstall: true }
+      }))
+
     })
 
     // Detecta quando o app é instalado
     window.addEventListener('appinstalled', (event) => {
       console.log('🎉 PwaService: App instalado com sucesso!')
       this.deferredPrompt = null
-      this.hideInstallButton()
     })
-  }
-
-  /**
-   * Mostra botão de instalação (implementação básica)
-   */
-  showInstallButton() {
-    // Em uma implementação real, você mostraria um botão na UI
-    console.log('📱 PwaService: Botão de instalação disponível')
-    
-    // Exemplo: criar um botão flutuante
-    const installButton = document.createElement('button')
-    installButton.id = 'pwa-install-button'
-    installButton.className = 'pwa-install-button'
-    installButton.innerHTML = '📱 Instalar App'
-    installButton.style.cssText = `
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #1351b4;
-      color: white;
-      border: none;
-      padding: 12px 16px;
-      border-radius: 8px;
-      cursor: pointer;
-      z-index: 1000;
-      font-family: inherit;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-    `
-    
-    installButton.addEventListener('click', () => {
-      this.promptInstallation()
-    })
-    
-    document.body.appendChild(installButton)
-  }
-
-  /**
-   * Esconde botão de instalação
-   */
-  hideInstallButton() {
-    const installButton = document.getElementById('pwa-install-button')
-    if (installButton) {
-      installButton.remove()
-    }
   }
 
   /**
@@ -226,6 +185,10 @@ class PwaService {
    * Verifica se o PWA pode ser instalado
    */
   canInstall() {
+    console.log('🔍 PwaService: Verificando se pode instalar:', {
+      deferredPrompt: !!this.deferredPrompt,
+      isPwa: this.isPwa
+    })
     return !!this.deferredPrompt
   }
 
@@ -242,12 +205,10 @@ class PwaService {
   setupConnectivityMonitoring() {
     window.addEventListener('online', () => {
       console.log('🌐 PwaService: Conexão restaurada')
-      this.showOnlineNotification()
     })
 
     window.addEventListener('offline', () => {
       console.log('📴 PwaService: Sem conexão')
-      this.showOfflineNotification()
     })
   }
 
@@ -279,7 +240,17 @@ class PwaService {
       supportsPwa: 'serviceWorker' in navigator
     }
   }
+
+  debugStatus() {
+  return {
+    deferredPrompt: !!this.deferredPrompt,
+    isPwa: this.isPwa,
+    serviceWorkerRegistered: this.serviceWorkerRegistered,
+    canInstall: this.canInstall()
+  }
 }
+}
+
 
 // Exportar instância única
 const pwaService = new PwaService()

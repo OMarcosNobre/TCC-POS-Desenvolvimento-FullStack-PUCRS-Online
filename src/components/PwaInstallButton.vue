@@ -95,11 +95,14 @@ onMounted(() => {
   // Configura listeners
   window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt)
   window.addEventListener('appinstalled', handleAppInstalled)
+  window.addEventListener('pwaInstallPromptAvailable', checkInstallability)
+
 })
 
 onUnmounted(() => {
   window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt)
   window.removeEventListener('appinstalled', handleAppInstalled)
+  window.removeEventListener('pwaInstallPromptAvailable', checkInstallability)
 })
 </script>
 
@@ -125,7 +128,7 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   padding: 16px;
-  background: linear-gradient(135deg, #1351b4, #1e6fd9);
+  background-color: var(--color-sus-default);
   color: white;
 }
 
@@ -139,6 +142,7 @@ onUnmounted(() => {
   margin: 0 0 4px 0;
   font-size: 16px;
   font-weight: 600;
+  color: var(--blue-button-color-text);
 }
 
 .pwa-install-text p {
@@ -146,6 +150,7 @@ onUnmounted(() => {
   font-size: 12px;
   opacity: 0.9;
   line-height: 1.4;
+  color: var(--blue-button-color-text);
 }
 
 .pwa-install-actions {
