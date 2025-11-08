@@ -120,6 +120,7 @@ class PwaService {
     // Exemplo: criar um botão flutuante
     const installButton = document.createElement('button')
     installButton.id = 'pwa-install-button'
+    installButton.className = 'pwa-install-button'
     installButton.innerHTML = '📱 Instalar App'
     installButton.style.cssText = `
       position: fixed;

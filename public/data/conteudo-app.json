@@ -3,7 +3,7 @@
     "Nome": "Meu SUS Digital",
     "Descricao": "Guia de Animais Peçonhetos destinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil - Meu SUS Digital.",
     "Url": "https://www.meususdigital.saude.gov.br/animaispeconhentos/",
-    "Pwa": "sim"
+    "Pwa": "não"
   },
   "branding": {
     "Logo": "/images/logo-msd.svg",
@@ -51,6 +51,49 @@
   "capitulos": [
     {
       "id": "cap-1",
+      "slug": "emergencia",
+      "titulo": "Emergência",
+      "icone": "fas fa-phone",
+      "conteudo": [
+        {
+          "tipo": "texto",
+          "dados": [
+            "Em caso de emergência, <b>contate imediatamente o Serviço de Atendimento Móvel de Urgência (SAMU 192) ou o Corpo de Bombeiros (193)</b>. Ligue também para o <b>Centro de Informação e Assistência Toxicológica</b> que atende a sua região."
+          ]
+        }
+      ],
+      "secoes": [
+        {
+          "id": "cap-1-1",
+          "slug": "clique-e-ligue-para-o-samu-192",
+          "titulo": "Clique e Ligue para o SAMU 192 ↗",
+          "icone": "fas fa-map-marked-alt",
+          "conteudo": [],
+          "pontos": [],
+          "hiperlink": "tel:192"
+        },
+        {
+          "id": "cap-1-2",
+          "slug": "consultar-centro-de-informacao-e-assistencia-toxicologica-no-site-do-ministerio-da-saude",
+          "titulo": "Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗",
+          "icone": "fas fa-map-marked-alt",
+          "conteudo": [],
+          "pontos": [],
+          "hiperlink": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
+        },
+        {
+          "id": "cap-1-3",
+          "slug": "clique-e-ligue-para-o-corpo-de-bombeiros-193",
+          "titulo": "Clique e ligue para o Corpo de Bombeiros 193 ↗",
+          "icone": "fas fa-map-marked-alt",
+          "conteudo": [],
+          "pontos": [],
+          "hiperlink": "tel:193"
+        }
+      ]
+    },
+    {
+      "id": "cap-2",
       "slug": "primeiros-socorros",
       "titulo": "Primeiros Socorros",
       "icone": "fas fa-briefcase-medical",
@@ -60,219 +103,259 @@
           "dados": [
             "Em caso de acidente com animal peçonhento siga as instruções abaixo."
           ]
-        },
-        {
-          "tipo": "galeria_imagens",
-          "dados": {
-            "images": [
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-01.png",
-                "alt": "Em caso de acidente, procure atendimento médico imediatamente.",
-                "descricao": "Em caso de acidente, procure atendimento médico imediatamente.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-02.png",
-                "alt": "Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
-                "descricao": "Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-03.png",
-                "alt": "Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).",
-                "descricao": "Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-04.png",
-                "alt": "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.",
-                "descricao": "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-05.png",
-                "alt": "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.",
-                "descricao": "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-06.png",
-                "alt": "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.",
-                "descricao": "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-07.png",
-                "alt": "Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
-                "descricao": "Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-08.png",
-                "alt": "Não tentar “chupar o veneno”.",
-                "descricao": "Não tentar “chupar o veneno”.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-09.png",
-                "alt": "Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.",
-                "descricao": "Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-10.png",
-                "alt": "Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.",
-                "descricao": "Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-11.png",
-                "alt": "Aplique vinagre para desativar os tentáculos aderidos à pele.",
-                "descricao": "Aplique vinagre para desativar os tentáculos aderidos à pele.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-12.png",
-                "alt": "Compressas mornas podem ajudar a aliviar a dor.",
-                "descricao": "Compressas mornas podem ajudar a aliviar a dor.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-13.png",
-                "alt": "compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).",
-                "descricao": "compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-14.png",
-                "alt": "Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.",
-                "descricao": "Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-15.png",
-                "alt": "Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.",
-                "descricao": "Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-16.png",
-                "alt": "Manter a grama aparada.",
-                "descricao": "Manter a grama aparada.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-17.png",
-                "alt": "Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.",
-                "descricao": "Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-18.png",
-                "alt": "Sacudir e examinar roupas e sapatos antes de usá-los.",
-                "descricao": "Sacudir e examinar roupas e sapatos antes de usá-los.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-19.png",
-                "alt": "Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.",
-                "descricao": "Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-20.png",
-                "alt": "Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.",
-                "descricao": "Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-21.png",
-                "alt": "Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.",
-                "descricao": "Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-22.png",
-                "alt": "Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.",
-                "descricao": "Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-23.png",
-                "alt": "Afastar as camas e os berços das paredes.",
-                "descricao": "Afastar as camas e os berços das paredes.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-24.png",
-                "alt": "A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.",
-                "descricao": "A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-25.png",
-                "alt": "Evitar que roupas de cama e mosquiteiros encostem no chão.",
-                "descricao": "Evitar que roupas de cama e mosquiteiros encostem no chão.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-26.png",
-                "alt": "Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.",
-                "descricao": "Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-27.png",
-                "alt": "Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.",
-                "descricao": "Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-28.png",
-                "alt": "Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.",
-                "descricao": "Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-29.png",
-                "alt": "Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.",
-                "descricao": "Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-30.png",
-                "alt": "Não pendurar roupas nas paredes.",
-                "descricao": "Não pendurar roupas nas paredes.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-31.png",
-                "alt": "Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.",
-                "descricao": "Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-32.png",
-                "alt": "Não mexer em colmeias e vespeiros.",
-                "descricao": "Não mexer em colmeias e vespeiros.",
-                "fonte": ""
-              },
-              {
-                "src": "/images/primeiros-socorros/primeiros-socorros-33.png",
-                "alt": "",
-                "descricao": "Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.",
-                "fonte": ""
-              }
-            ],
-            "descricaoGaleria": "",
-            "fonteGaleria": ""
-          }
         }
       ],
-      "secoes": []
+      "secoes": [
+        {
+          "id": "cap-2-1",
+          "slug": "o-que-fazer-nos-primeiro-socorros",
+          "titulo": "O que fazer nos primeiro socorros",
+          "icone": "fas fa-briefcase-medical",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Aqui deve haver um texto de um paragrafo explicando a importância dos primeiros socorros."
+              ]
+            },
+            {
+              "tipo": "galeria_imagens",
+              "dados": {
+                "images": [
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-01.png",
+                    "alt": "Em caso de acidente, procure atendimento médico imediatamente.",
+                    "descricao": "Em caso de acidente, procure atendimento médico imediatamente.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-02.png",
+                    "alt": "Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                    "descricao": "Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-03.png",
+                    "alt": "Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).",
+                    "descricao": "Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-04.png",
+                    "alt": "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.",
+                    "descricao": "Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-05.png",
+                    "alt": "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.",
+                    "descricao": "Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-09.png",
+                    "alt": "Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.",
+                    "descricao": "Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-10.png",
+                    "alt": "Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.",
+                    "descricao": "Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-11.png",
+                    "alt": "Aplique vinagre para desativar os tentáculos aderidos à pele.",
+                    "descricao": "Aplique vinagre para desativar os tentáculos aderidos à pele.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-12.png",
+                    "alt": "Compressas mornas podem ajudar a aliviar a dor.",
+                    "descricao": "Compressas mornas podem ajudar a aliviar a dor.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-13.png",
+                    "alt": "compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).",
+                    "descricao": "compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-15.png",
+                    "alt": "Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.",
+                    "descricao": "Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-16.png",
+                    "alt": "Manter a grama aparada.",
+                    "descricao": "Manter a grama aparada.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-17.png",
+                    "alt": "Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.",
+                    "descricao": "Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-18.png",
+                    "alt": "Sacudir e examinar roupas e sapatos antes de usá-los.",
+                    "descricao": "Sacudir e examinar roupas e sapatos antes de usá-los.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-19.png",
+                    "alt": "Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.",
+                    "descricao": "Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-20.png",
+                    "alt": "Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.",
+                    "descricao": "Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-21.png",
+                    "alt": "Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.",
+                    "descricao": "Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-22.png",
+                    "alt": "Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.",
+                    "descricao": "Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-23.png",
+                    "alt": "Afastar as camas e os berços das paredes.",
+                    "descricao": "Afastar as camas e os berços das paredes.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-24.png",
+                    "alt": "A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.",
+                    "descricao": "A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-25.png",
+                    "alt": "Evitar que roupas de cama e mosquiteiros encostem no chão.",
+                    "descricao": "Evitar que roupas de cama e mosquiteiros encostem no chão.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-26.png",
+                    "alt": "Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.",
+                    "descricao": "Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-27.png",
+                    "alt": "Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.",
+                    "descricao": "Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-28.png",
+                    "alt": "Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.",
+                    "descricao": "Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-29.png",
+                    "alt": "Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.",
+                    "descricao": "Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-31.png",
+                    "alt": "Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.",
+                    "descricao": "Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-33.png",
+                    "alt": "",
+                    "descricao": "Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.",
+                    "fonte": ""
+                  }
+                ],
+                "descricaoGaleria": "",
+                "fonteGaleria": ""
+              }
+            }
+          ],
+          "pontos": []
+        },
+        {
+          "id": "cap-2-2",
+          "slug": "o-que-bnaob-fazer-nos-primeiro-socorros",
+          "titulo": "O que <b>NÃO</b> fazer nos primeiro socorros",
+          "icone": "fas fa-briefcase-medical",
+          "conteudo": [
+            {
+              "tipo": "texto",
+              "dados": [
+                "Aqui deve haver um texto de um paragrafo explicando a importância de não fazer determinadas coisas nos primeiros socorros."
+              ]
+            },
+            {
+              "tipo": "galeria_imagens",
+              "dados": {
+                "images": [
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-06.png",
+                    "alt": "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.",
+                    "descricao": "Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-07.png",
+                    "alt": "Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                    "descricao": "Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-08.png",
+                    "alt": "Não tentar “chupar o veneno”.",
+                    "descricao": "Não tentar “chupar o veneno”.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-14.png",
+                    "alt": "Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.",
+                    "descricao": "Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-30.png",
+                    "alt": "Não pendurar roupas nas paredes.",
+                    "descricao": "Não pendurar roupas nas paredes.",
+                    "fonte": ""
+                  },
+                  {
+                    "src": "/images/primeiros-socorros/primeiros-socorros-32.png",
+                    "alt": "",
+                    "descricao": "Não mexer em colmeias e vespeiros.",
+                    "fonte": ""
+                  }
+                ],
+                "descricaoGaleria": "",
+                "fonteGaleria": ""
+              }
+            }
+          ],
+          "pontos": []
+        }
+      ]
     },
     {
-      "id": "cap-2",
+      "id": "cap-3",
       "slug": "animais-peconhentos",
       "titulo": "Animais Peçonhentos",
       "icone": "/images/icones-custom/icones_serpente.svg",
@@ -295,8 +378,8 @@
                 "fonte": ""
               },
               {
-                "src": "/images/partes-animais/Telson.png",
-                "alt": "Imagem do Telson do escorpião",
+                "src": "/images/partes-animais/Aguilao.png",
+                "alt": "Imagem do Aguilhão do escorpião",
                 "descricao": "",
                 "fonte": ""
               },
@@ -339,7 +422,7 @@
       ],
       "secoes": [
         {
-          "id": "cap-2-1",
+          "id": "cap-3-1",
           "slug": "escorpiao",
           "titulo": "Escorpião",
           "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -369,7 +452,7 @@
           ],
           "pontos": [
             {
-              "id": "cap-2-1-1",
+              "id": "cap-3-1-1",
               "slug": "escorpiao-amarelo",
               "titulo": "Escorpião Amarelo",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -399,7 +482,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-2",
+              "id": "cap-3-1-2",
               "slug": "escorpiao-marrom",
               "titulo": "Escorpião Marrom",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -429,7 +512,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-3",
+              "id": "cap-3-1-3",
               "slug": "escorpiao-amarelo-do-nordeste",
               "titulo": "Escorpião Amarelo do Nordeste",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -459,7 +542,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-4",
+              "id": "cap-3-1-4",
               "slug": "escorpiao-preto-da-amazonia",
               "titulo": "Escorpião-preto da Amazônia",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -489,7 +572,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-5",
+              "id": "cap-3-1-5",
               "slug": "escorpiao-preto",
               "titulo": "Escorpião Preto",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -519,7 +602,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-6",
+              "id": "cap-3-1-6",
               "slug": "tityus-confluens",
               "titulo": "Tityus Confluens",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -549,7 +632,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-7",
+              "id": "cap-3-1-7",
               "slug": "escorpiao-vermelho-domestico",
               "titulo": "Escorpião Vermelho Doméstico",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -579,7 +662,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-8",
+              "id": "cap-3-1-8",
               "slug": "escorpiao-manchado",
               "titulo": "Escorpião Manchado",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -609,7 +692,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-9",
+              "id": "cap-3-1-9",
               "slug": "tityus-silvestres",
               "titulo": "Tityus Silvestres",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -639,7 +722,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-10",
+              "id": "cap-3-1-10",
               "slug": "jaguajir-agamemnon",
               "titulo": "Jaguajir Agamemnon",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -669,7 +752,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-11",
+              "id": "cap-3-1-11",
               "slug": "bothtiurus-araguayae",
               "titulo": "Bothtiurus Araguayae",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -699,7 +782,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-12",
+              "id": "cap-3-1-12",
               "slug": "escorpiao-da-caatinga",
               "titulo": "Escorpião da Caatinga",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -729,7 +812,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-1-13",
+              "id": "cap-3-1-13",
               "slug": "thestylus-aurantiurus",
               "titulo": "Thestylus aurantiurus",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -761,7 +844,7 @@
           ]
         },
         {
-          "id": "cap-2-2",
+          "id": "cap-3-2",
           "slug": "serpentes",
           "titulo": "Serpentes",
           "icone": "/images/icones-custom/icones_serpente.svg",
@@ -788,7 +871,7 @@
           ],
           "pontos": [
             {
-              "id": "cap-2-2-1",
+              "id": "cap-3-2-1",
               "slug": "jararacas",
               "titulo": "Jararacas",
               "icone": "/images/icones-custom/icones_serpente.svg",
@@ -818,7 +901,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-2-2",
+              "id": "cap-3-2-2",
               "slug": "cascavel",
               "titulo": "Cascavel",
               "icone": "/images/icones-custom/icones_serpente.svg",
@@ -848,7 +931,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-2-3",
+              "id": "cap-3-2-3",
               "slug": "surucucu",
               "titulo": "Surucucu",
               "icone": "/images/icones-custom/icones_serpente.svg",
@@ -878,7 +961,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-2-4",
+              "id": "cap-3-2-4",
               "slug": "coral-verdadeira",
               "titulo": "Coral Verdadeira",
               "icone": "/images/icones-custom/icones_serpente.svg",
@@ -910,7 +993,7 @@
           ]
         },
         {
-          "id": "cap-2-3",
+          "id": "cap-3-3",
           "slug": "aranhas",
           "titulo": "Aranhas",
           "icone": "/images/icones-custom/icones_aranha.svg",
@@ -941,7 +1024,7 @@
           ],
           "pontos": [
             {
-              "id": "cap-2-3-1",
+              "id": "cap-3-3-1",
               "slug": "aranha-marrom",
               "titulo": "Aranha Marrom",
               "icone": "/images/icones-custom/icones_aranha.svg",
@@ -971,7 +1054,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-3-2",
+              "id": "cap-3-3-2",
               "slug": "aranha-armadeira",
               "titulo": "Aranha Armadeira",
               "icone": "/images/icones-custom/icones_aranha.svg",
@@ -1002,7 +1085,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-3-3",
+              "id": "cap-3-3-3",
               "slug": "viuva-negra",
               "titulo": "Viúva Negra",
               "icone": "/images/icones-custom/icones_aranha.svg",
@@ -1016,7 +1099,7 @@
                 {
                   "tipo": "imagem",
                   "dados": {
-                    "src": "/images/anima-peco/aranha/viuva-negra.png",
+                    "src": "/images/anima-peco/aranha/viuva_negra.png",
                     "alt": "Imagem de uma Viúva Negra e um mapa do Brasil mostrando a área de endemia da espécie",
                     "descricao": "",
                     "fonte": ""
@@ -1035,7 +1118,7 @@
           ]
         },
         {
-          "id": "cap-2-4",
+          "id": "cap-3-4",
           "slug": "lagartas",
           "titulo": "Lagartas",
           "icone": "/images/icones-custom/icones_lagarta.svg",
@@ -1060,7 +1143,7 @@
           ],
           "pontos": [
             {
-              "id": "cap-2-4-1",
+              "id": "cap-3-4-1",
               "slug": "taturana",
               "titulo": "Taturana",
               "icone": "/images/icones-custom/icones_lagarta.svg",
@@ -1093,7 +1176,7 @@
           ]
         },
         {
-          "id": "cap-2-5",
+          "id": "cap-3-5",
           "slug": "abelhas",
           "titulo": "Abelhas",
           "icone": "/images/icones-custom/icones_abelha.svg",
@@ -1120,7 +1203,7 @@
           ],
           "pontos": [
             {
-              "id": "cap-2-5-1",
+              "id": "cap-3-5-1",
               "slug": "abelha",
               "titulo": "Abelha",
               "icone": "/images/icones-custom/icones_abelha.svg",
@@ -1152,7 +1235,7 @@
           ]
         },
         {
-          "id": "cap-2-6",
+          "id": "cap-3-6",
           "slug": "animais-aquaticos-peconhentos-cnidarios",
           "titulo": "Animais Aquáticos Peçonhentos- Cnidários",
           "icone": "/images/icones-custom/icones_agua-viva.svg",
@@ -1179,7 +1262,7 @@
           ],
           "pontos": [
             {
-              "id": "cap-2-6-1",
+              "id": "cap-3-6-1",
               "slug": "caravela-portuguesa",
               "titulo": "Caravela Portuguesa",
               "icone": "/images/icones-custom/icones_agua-viva.svg",
@@ -1209,7 +1292,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-6-2",
+              "id": "cap-3-6-2",
               "slug": "olindias-sambaquiensis",
               "titulo": "Olindias Sambaquiensis",
               "icone": "/images/icones-custom/icones_agua-viva.svg",
@@ -1241,7 +1324,7 @@
           ]
         },
         {
-          "id": "cap-2-7",
+          "id": "cap-3-7",
           "slug": "peixes-peconhentos",
           "titulo": "Peixes Peçonhentos",
           "icone": "/images/icones-custom/icones_arraia.svg",
@@ -1273,7 +1356,7 @@
           ],
           "pontos": [
             {
-              "id": "cap-2-7-1",
+              "id": "cap-3-7-1",
               "slug": "bagres-marinhos-e-fluviais-mandis",
               "titulo": "Bagres Marinhos e Fluviais (Mandis)",
               "icone": "/images/icones-custom/icones_arraia.svg",
@@ -1287,7 +1370,7 @@
                 {
                   "tipo": "imagem",
                   "dados": {
-                    "src": "/images/anima-peco/peixe/bagres-marinhos-fluviais.png",
+                    "src": "/images/anima-peco/peixe/bagre.png",
                     "alt": "Imagem de um Bagre e um mapa do Brasil mostrando a área de endemia da espécie",
                     "descricao": "",
                     "fonte": ""
@@ -1303,7 +1386,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-2-7-2",
+              "id": "cap-3-7-2",
               "slug": "arraias",
               "titulo": "Arraias",
               "icone": "/images/icones-custom/icones_arraia.svg",
@@ -1338,21 +1421,21 @@
       ]
     },
     {
-      "id": "cap-3",
+      "id": "cap-4",
       "slug": "guia-de-vigilancia",
       "titulo": "Guia de Vigilância",
       "icone": "fas fa-book-medical",
       "conteudo": [],
       "secoes": [
         {
-          "id": "cap-3-1",
+          "id": "cap-4-1",
           "slug": "informacoes-do-guia-de-vigilancia",
           "titulo": "Informações do guia de vigilância",
           "icone": "fas fa-book-medical",
           "conteudo": [],
           "pontos": [
             {
-              "id": "cap-3-1-1",
+              "id": "cap-4-1-1",
               "slug": "guia-de-acidentes-escorpionicos",
               "titulo": "Guia de Acidentes Escorpiônicos",
               "icone": "fas fa-book-medical",
@@ -1497,7 +1580,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-3-1-2",
+              "id": "cap-4-1-2",
               "slug": "guia-de-acidentes-ofidicos",
               "titulo": "Guia de Acidentes Ofídicos",
               "icone": "/images/icones-custom/icones_serpente.svg",
@@ -1656,7 +1739,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-3-1-3",
+              "id": "cap-4-1-3",
               "slug": "guia-de-acidentes-por-aranhas",
               "titulo": "Guia de Acidentes por Aranhas",
               "icone": "/images/icones-custom/icones_aranha.svg",
@@ -1812,7 +1895,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-3-1-4",
+              "id": "cap-4-1-4",
               "slug": "guia-de-acidentes-por-lonomia-e-outras-lagartas",
               "titulo": "Guia de Acidentes por Lonomia e outras lagartas",
               "icone": "/images/icones-custom/icones_lagarta.svg",
@@ -1910,7 +1993,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-3-1-5",
+              "id": "cap-4-1-5",
               "slug": "guia-de-acidentes-por-himenopteros-abelhas-vespas-e-formigas",
               "titulo": "Guia de Acidentes por himenópteros (abelhas, vespas e formigas)",
               "icone": "/images/icones-custom/icones_abelha.svg",
@@ -2007,14 +2090,14 @@
           ]
         },
         {
-          "id": "cap-3-2",
+          "id": "cap-4-2",
           "slug": "antivenenos",
           "titulo": "Antivenenos",
           "icone": "fas fa-syringe",
           "conteudo": [],
           "pontos": [
             {
-              "id": "cap-3-2-1",
+              "id": "cap-4-2-1",
               "slug": "acidentes-escorpionicos",
               "titulo": "Acidentes Escorpiônicos",
               "icone": "/images/icones-custom/icones_escorpiao.svg",
@@ -2051,7 +2134,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-3-2-2",
+              "id": "cap-4-2-2",
               "slug": "acidentes-ofidicos",
               "titulo": "Acidentes Ofídicos",
               "icone": "/images/icones-custom/icones_serpente.svg",
@@ -2120,7 +2203,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-3-2-3",
+              "id": "cap-4-2-3",
               "slug": "acidentes-por-aranhas",
               "titulo": "Acidentes por Aranhas",
               "icone": "/images/icones-custom/icones_aranha.svg",
@@ -2168,7 +2251,7 @@
               "detalhes": []
             },
             {
-              "id": "cap-3-2-4",
+              "id": "cap-4-2-4",
               "slug": "acidentes-lonomicos",
               "titulo": "Acidentes lonômicos",
               "icone": "/images/icones-custom/icones_lagarta.svg",
@@ -2207,7 +2290,7 @@
           ]
         },
         {
-          "id": "cap-3-3",
+          "id": "cap-4-3",
           "slug": "glossario",
           "titulo": "Glossário",
           "icone": "fas fa-scroll",
@@ -2405,7 +2488,7 @@
       ]
     },
     {
-      "id": "cap-4",
+      "id": "cap-5",
       "slug": "rede-de-saude",
       "titulo": "Rede de Saúde",
       "icone": "fas fa-map-marked-alt",
@@ -2419,7 +2502,7 @@
       ],
       "secoes": [
         {
-          "id": "cap-4-1",
+          "id": "cap-5-1",
           "slug": "consultar-centro-de-informacao-e-assistencia-toxicologica-no-site-do-ministerio-da-saude",
           "titulo": "Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗",
           "icone": "fas fa-map-marked-alt",
@@ -2428,7 +2511,7 @@
           "hiperlink": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
         },
         {
-          "id": "cap-4-2",
+          "id": "cap-5-2",
           "slug": "consultar-hospitais-de-referencia-para-atendimento-site-do-ministerio-da-saude",
           "titulo": "Consultar Hospitais de Referência para Atendimento site do Ministério da Saúde ↗",
           "icone": "fas fa-map-marked-alt",
@@ -2437,65 +2520,13 @@
           "hiperlink": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia"
         },
         {
-          "id": "cap-4-3",
+          "id": "cap-5-3",
           "slug": "consultar-centro-de-informacao-e-assistencia-toxicologica-no-meus-sus-digital",
           "titulo": "Consultar Centro de Informação e Assistência Toxicológica no Meus SUS Digital ↗",
           "icone": "fas fa-map-marked-alt",
           "conteudo": [],
           "pontos": [],
-          "hiperlink": "https://meususdigital.saude.gov.br/publico/rede-saude"
-        },
-        {
-          "id": "cap-4-4",
-          "slug": "consultar-estabelecimento-com-soro-antiveneno-google-maps",
-          "titulo": "Consultar Estabelecimento com soro antiveneno Google Maps ↗",
-          "icone": "fas fa-map-marked-alt",
-          "conteudo": [],
-          "pontos": [],
-          "hiperlink": "https://www.google.com/maps/search/Estabelecimentos+de+sa%C3%BAde+com+soro+antiofidico/@-15.2001503,-60.093404,5z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D"
-        }
-      ]
-    },
-    {
-      "id": "cap-5",
-      "slug": "emergencia",
-      "titulo": "Emergência",
-      "icone": "fas fa-phone",
-      "conteudo": [
-        {
-          "tipo": "texto",
-          "dados": [
-            "Em caso de emergência, <b>contate imediatamente o Serviço de Atendimento Móvel de Urgência (SAMU 192) ou o Corpo de Bombeiros (193)</b>. Ligue também para o Centro de Informação e Assistência Toxicológica que atende a sua região."
-          ]
-        }
-      ],
-      "secoes": [
-        {
-          "id": "cap-5-1",
-          "slug": "clique-e-ligue-para-o-samu-192",
-          "titulo": "Clique e Ligue para o SAMU 192 ↗",
-          "icone": "fas fa-map-marked-alt",
-          "conteudo": [],
-          "pontos": [],
-          "hiperlink": "tel:192"
-        },
-        {
-          "id": "cap-5-2",
-          "slug": "clique-e-ligue-para-os-corpo-de-bombeiros-193",
-          "titulo": "Clique e ligue para os Corpo de Bombeiros 193 ↗",
-          "icone": "fas fa-map-marked-alt",
-          "conteudo": [],
-          "pontos": [],
-          "hiperlink": "tel:193"
-        },
-        {
-          "id": "cap-5-3",
-          "slug": "consultar-centro-de-informacao-e-assistencia-toxicologica-no-site-do-ministerio-da-saude",
-          "titulo": "Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗",
-          "icone": "fas fa-map-marked-alt",
-          "conteudo": [],
-          "pontos": [],
-          "hiperlink": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
+          "hiperlink": "https://meususdigital.saude.gov.br/publico/estabelecimento-lista"
         }
       ]
     }

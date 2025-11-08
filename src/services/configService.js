@@ -54,7 +54,8 @@ const getDefaultConfig = () => {
     site: {
       nome: 'Guia de Mudanças Climáticas',
       descricao: 'Guia interativo sobre clima e saúde',
-      url: 'https://clima.saude.gov.br'
+      url: 'https://clima.saude.gov.br',
+      Pwa: 'não'
     },
     branding: {
       logo: '/images/guia-mudanca-clima-logo.svg',

@@ -2,7 +2,7 @@
 Nome: Meu SUS Digital
 Descricao: Guia de Animais Peçonhetos destinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil - Meu SUS Digital.
 Url: https://www.meususdigital.saude.gov.br/animaispeconhentos/
-Pwa: sim
+Pwa: não
 
 [Branding]
 Logo: /images/logo-msd.svg
@@ -31,10 +31,43 @@ Alt: Marca do Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Sa�
 
 [Capitulo]
 Id: cap-1
+Titulo: Emergência
+Icone: fas fa-phone
+Texto:
+- Em caso de emergência, <b>contate imediatamente o Serviço de Atendimento Móvel de Urgência (SAMU 192) ou o Corpo de Bombeiros (193)</b>. Ligue também para o <b>Centro de Informação e Assistência Toxicológica</b> que atende a sua região.
+
+[Secao]
+Id: cap-1-1
+Titulo: Clique e Ligue para o SAMU 192 ↗
+Icone: fas fa-map-marked-alt
+>>Hiperlink: https://wa.me/5511999999999
+Hiperlink: tel:192
+
+[Secao]
+Id: cap-1-2
+Titulo: Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗
+Icone: fas fa-map-marked-alt
+Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox
+
+[Secao]
+Id: cap-1-3
+Titulo: Clique e ligue para o Corpo de Bombeiros 193 ↗
+Icone: fas fa-map-marked-alt
+Hiperlink: tel:193
+
+[Capitulo]
+Id: cap-2
 Titulo: Primeiros Socorros
 Icone: fas fa-briefcase-medical
 Texto:
--Em caso de acidente com animal peçonhento siga as instruções abaixo.
+- Em caso de acidente com animal peçonhento siga as instruções abaixo.
+
+[Secao] 
+Id: cap-2-1 
+Titulo: O que fazer nos primeiro socorros 
+Icone: fas fa-briefcase-medical 
+Texto: 
+- Aqui deve haver um texto de um paragrafo explicando a importância dos primeiros socorros. 
 
 [Galeria]
 Imagem: /images/primeiros-socorros/primeiros-socorros-01.png
@@ -57,18 +90,6 @@ Imagem: /images/primeiros-socorros/primeiros-socorros-05.png
 Alt: Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
 DescricaoImagem: Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
 
-Imagem: /images/primeiros-socorros/primeiros-socorros-06.png
-Alt: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
-DescricaoImagem: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-07.png
-Alt: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
-DescricaoImagem: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-08.png
-Alt: Não tentar “chupar o veneno”.
-DescricaoImagem: Não tentar “chupar o veneno”.
-
 Imagem: /images/primeiros-socorros/primeiros-socorros-09.png
 Alt: Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.
 DescricaoImagem:Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.
@@ -88,10 +109,6 @@ DescricaoImagem: Compressas mornas podem ajudar a aliviar a dor.
 Imagem: /images/primeiros-socorros/primeiros-socorros-13.png
 Alt: compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
 DescricaoImagem: compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-14.png
-Alt: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
-DescricaoImagem: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-15.png
 Alt: Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
@@ -153,17 +170,9 @@ Imagem: /images/primeiros-socorros/primeiros-socorros-29.png
 Alt: Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
 DescricaoImagem: Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
 
-Imagem: /images/primeiros-socorros/primeiros-socorros-30.png
-Alt: Não pendurar roupas nas paredes.
-DescricaoImagem: Não pendurar roupas nas paredes.
-
 Imagem: /images/primeiros-socorros/primeiros-socorros-31.png
 Alt: Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
 DescricaoImagem: Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-32.png
-Alt: Não mexer em colmeias e vespeiros.
-DescricaoImagem: Não mexer em colmeias e vespeiros.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-33.png
 Alt: Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
@@ -173,8 +182,47 @@ Alt:
 DescricaoGaleria: 
 FonteGaleria: 
 
+[Secao] 
+Id: cap-2-2 
+Titulo: O que NÃO fazer nos primeiro socorros 
+Icone: fas fa-briefcase-medical 
+Texto: 
+- Aqui deve haver um texto de um paragrafo explicando a importância de não fazer determinadas coisas nos primeiros socorros. 
+
+[Galeria]
+
+Imagem: /images/primeiros-socorros/primeiros-socorros-06.png
+Alt: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
+DescricaoImagem: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
+
+Imagem: /images/primeiros-socorros/primeiros-socorros-07.png
+Alt: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
+DescricaoImagem: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
+
+Imagem: /images/primeiros-socorros/primeiros-socorros-08.png
+Alt: Não tentar “chupar o veneno”.
+DescricaoImagem: Não tentar “chupar o veneno”.
+
+Imagem: /images/primeiros-socorros/primeiros-socorros-14.png
+Alt: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
+DescricaoImagem: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
+
+Imagem: /images/primeiros-socorros/primeiros-socorros-30.png
+Alt: Não pendurar roupas nas paredes.
+DescricaoImagem: Não pendurar roupas nas paredes.
+
+Imagem: /images/primeiros-socorros/primeiros-socorros-32.png
+Alt: Não mexer em colmeias e vespeiros.
+DescricaoImagem: Não mexer em colmeias e vespeiros.
+
+Alt:
+DescricaoGaleria: 
+FonteGaleria: 
+
+
+
 [Capitulo]
-Id: cap-2
+Id: cap-3
 Titulo: Animais Peçonhentos
 Icone: /images/icones-custom/icones_serpente.svg
 Texto:
@@ -184,8 +232,8 @@ Texto:
 [Galeria]
 Imagem: /images/partes-animais/Presa.png
 Alt: Imagem das presas de uma cobra
-Imagem: /images/partes-animais/Telson.png
-Alt: Imagem do Telson do escorpião
+Imagem: /images/partes-animais/Aguilao.png
+Alt: Imagem do Aguilhão do escorpião
 Imagem: /images/partes-animais/Cerdas-urticantes.png
 Alt: Imagem das Cerdas urticantes de uma lagarta
 Imagem: /images/partes-animais/Ferrão.png
@@ -202,7 +250,7 @@ Texto:
 - Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros.
 
 [Secao] 
-Id: cap-2-1 
+Id: cap-3-1 
 Titulo: Escorpião 
 Icone: /images/icones-custom/icones_escorpiao.svg 
 Texto: 
@@ -219,7 +267,7 @@ Lista:
 -Afastar as camas e os berços das paredes. Evitar que roupas de cama e mosquiteiros encostem no chão. Não pendurar roupas nas paredes. 
  
 [Ponto] 
-Id: cap-2-1-1 
+Id: cap-3-1-1 
 Titulo: Escorpião Amarelo 
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -230,7 +278,7 @@ Texto:
 -É a principal espécie que causa acidentes graves no Brasil, com muitos registros de óbitos, principalmente em crianças. Possui as pernas e cauda amarelo-clara, e o tronco escuro. A denominação da espécie é devida à presença de uma serrilha nos 3º e 4º anéis da cauda. Mede até 7 cm de comprimento. Sua reprodução é partenogenética, na qual cada mãe tem aproximadamente dois partos com, em média, 20 filhotes cada, por ano, podendo chegar a 160 filhotes durante a vida. 
 
 [Ponto] 
-Id: cap-2-1-2 
+Id: cap-3-1-2 
 Titulo: Escorpião Marrom 
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -241,7 +289,7 @@ Texto:
 -Tem o tronco escuro, pernas e pedipalpos com manchas escuras e cauda marrom-avermelhado. Não possui serrilha na cauda, e o adulto mede cerca de 7 cm. O macho é diferenciado por possuir pedipalpos volumosos com um vão arredondado entre os dedos utilizado para conter a fêmea durante “dança nupcial” que culmina com a liberação de espermatóforo no solo e a fecundação da fêmea. Cada fêmea tem aproximadamente 2 partos com 20 filhotes em média cada, por ano, chegando a 160 filhotes durante a vida. 
 
 [Ponto] 
-Id: cap-2-1-3 
+Id: cap-3-1-3 
 Titulo: Escorpião Amarelo do Nordeste 
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -252,7 +300,7 @@ Texto:
 -Assemelha-se ao <i>T. Serrulatus</i> nos hábitos e na coloração, porém apresenta uma faixa escura longitudinal na parte dorsal do seu abdômen, seguido de uma mancha triangular no cefalotórax. Também possui serrilha, porém, menos acentuada, no 3º e 4º anéis da cauda. Também pode se reproduzir por <b>partenogênese</b>.  
 
 [Ponto] 
-Id: cap-2-1-4 
+Id: cap-3-1-4 
 Titulo: Escorpião-preto da Amazônia 
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -263,7 +311,7 @@ Texto:
 -Quando adultos, possuem coloração negra, podendo chegar a 9 cm de comprimento. Porém, quando jovens, sua coloração é bem diferente, com o corpo e apêndices castanhos e totalmente manchados de escuro, podendo ser confundido com outras espécies da região amazônica. Macho e fêmea são bem distintos, sendo que o primeiro apresenta os pedipalpos bastante finos e alongados, assim como o tronco e a cauda, em relação à fêmea. 
 
 [Ponto] 
-Id: cap-2-1-5 
+Id: cap-3-1-5 
 Titulo: Escorpião Preto 
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -274,7 +322,7 @@ Texto:
 -Tem de 7 a 9 cm de comprimento. Colorido vermelho-escuro, quase negro com discretas manchas no tronco e pernas. Quarto e quinto segmentos da cauda mais espessos com relação aos demais. Presença de um espinho sob o ferrão. 
 
 [Ponto] 
-Id: cap-2-1-6 
+Id: cap-3-1-6 
 Titulo: Tityus Confluens 
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -285,7 +333,7 @@ Texto:
 -Mede de 4 a 6 cm de comprimento. Colorido geral amarelo claro. Pernas e palpos sem manchas e tronco escuro. É semelhante ao Tityus serrulatus, porém sem serrilha na cauda. Presença de um espinho sob o ferrão. 
 
 [Ponto] 
-Id: cap-2-1-7 
+Id: cap-3-1-7 
 Titulo: Escorpião Vermelho Doméstico
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -296,7 +344,7 @@ Texto:
 -Comprimento de 4,3 a 6,2 cm. Coloração amarelo-avermelhado com três faixas escuras longitudinais nos tergitos. Pernas amarelo claro e sem manchas, pedipalpos sem manchas ou com manchas discretas. Abdômen sem manchas com o quinto segmento mais avermelhado. Ausência de serrilha na cauda e ausência de mancha escura na parte ventral do 5º segmento caudal. Presença de espinho sob o ferrão. 
 
 [Ponto] 
-Id: cap-2-1-8
+Id: cap-3-1-8
 Titulo: Escorpião Manchado
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -307,7 +355,7 @@ Texto:
 -De 5 a 7 cm de comprimento. Colorido geral castanho amarelado com manchas nas pernas e palpos, as espécies encontradas na Região Sul apresentam uma coloração mais escura. Presença de três faixas longitudinais na face dorsal do tronco e de um espinho sob o ferrão. 
 
 [Ponto] 
-Id: cap-2-1-9
+Id: cap-3-1-9
 Titulo: Tityus Silvestres
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -318,7 +366,7 @@ Texto:
 -Comprimento de 2,5 a 4,5 cm. Colorido geral marrom amarelado, com manchas em todo o corpo, pernas e palpos, com exceção do último segmento da cauda e do ferrão. Presença de um espinho sob o ferrão.
 
 [Ponto] 
-Id: cap-2-1-10
+Id: cap-3-1-10
 Titulo: Jaguajir Agamemnon
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -329,7 +377,7 @@ Texto:
 -De grande porte, medindo de 10 a 11 cm de comprimento. Colorido marrom escuro, com pernas amareladas e palpos amarelo-escuro. Presença de espinho sob o ferrão. 
 
 [Ponto] 
-Id: cap-2-1-11
+Id: cap-3-1-11
 Titulo: Bothtiurus Araguayae
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -340,7 +388,7 @@ Texto:
 -De pequeno porte, com comprimento variando de 2,7 a 3,6 cm. Colorido geral marrom com discretas manchas escuras. Pernas, também com manchas. Ausência de espinho sob o ferrão. 
 
 [Ponto] 
-Id: cap-2-1-12
+Id: cap-3-1-12
 Titulo: Escorpião da Caatinga
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -351,7 +399,7 @@ Texto:
 -De 6 a 8 cm de comprimento. Colorido geral amarelo-palha, sem manchas. Presença de discreto espinho sob o ferrão, as vezes bastante reduzido. 
 
 [Ponto] 
-Id: cap-2-1-13
+Id: cap-3-1-13
 Titulo: Thestylus aurantiurus
 Icone: /images/icones-custom/icones_escorpiao.svg
 Texto:  
@@ -363,7 +411,7 @@ Texto:
 
 
 [Secao] 
-Id: cap-2-2
+Id: cap-3-2
 Titulo: Serpentes 
 Icone: /images/icones-custom/icones_serpente.svg 
 Texto: 
@@ -377,7 +425,7 @@ Lista:
 -Serpentes se abrigam em locais quentes, escuros e úmidos. Deve-se ter cuidado ao mexer em pilhas de lenha, palhadas de feijão, milho ou cana, e ao revirar cupinzeiros. 
 
 [Ponto] 
-Id: cap-2-2-1
+Id: cap-3-2-1
 Titulo: Jararacas
 Icone: /images/icones-custom/icones_serpente.svg
 Texto:  
@@ -388,7 +436,7 @@ Texto:
 -São serpentes dos gêneros Bothrops ou Bothrocophias. São também conhecidas como jararacuçu, urutu, cruzeira, caiçaca, comboia, malha-de-sapo. É o grupo que causa maioria dos acidentes com serpentes no Brasil. São 29 espécies encontradas em todo o território nacional. De hábitos predominantemente crepusculares e noturnos, a maioria é terrestre, havendo algumas poucas espécies que vivem em árvores. As jararacas são caracterizadas por apresentar a cauda lisa e na grande maioria, os desenhos ao longo das laterais do corpo são em forma de um “V” invertido trapezoidal. Jararacas adultas podem variar entre 50 e 180 cm de comprimento, dependendo da espécie. 
 
 [Ponto] 
-Id: cap-2-2-2
+Id: cap-3-2-2
 Titulo: Cascavel
 Icone: /images/icones-custom/icones_serpente.svg
 Texto:  
@@ -399,7 +447,7 @@ Texto:
 -São identificadas pela presença de um guizo, chocalho ou maracá na cauda. Agrupa várias subespécies, pertencentes à espécie Crotalus durissus. Popularmente são também conhecidas por boicininga, maracambóia, maracá e outras denominações. São encontradas em campos abertos, áreas secas, arenosas e pedregosas e raramente na faixa litorânea. Não ocorrem em florestas fechadas e no Pantanal. O temor popular a essas serpentes se deve a crença da sua agressividade relacionada ao ruído produzido pelo seu chocalho. Entretanto, trata-se de serpentes pouco agressivas e seu comportamento de recuar, agrupar o corpo e produzir o ruído com o chocalho é uma ação puramente defensiva e territorial. 
 
 [Ponto] 
-Id: cap-2-2-3
+Id: cap-3-2-3
 Titulo: Surucucu
 Icone: /images/icones-custom/icones_serpente.svg
 Texto:  
@@ -410,7 +458,7 @@ Texto:
 -Ocorre somente uma espécie no Brasil, a Lachesis muta. A surucucu ou pico-de-jaca é a maior serpente peçonhenta das Américas, podendo chegar a 3,5 m de comprimento. As surucucus são serpentes extremamente temidas, podendo ser identificadas pelas características de sua cauda, que apresentam as últimas fileiras de escamas subcaudais eriçadas, semelhante a coroa de um abacaxi, e um espinho na ponta. Bem elevadas, suas escamas dorsais também são ligeiramente diferenciadas, lembrando a casca da fruta jaca. 
 
 [Ponto] 
-Id: cap-2-2-4
+Id: cap-3-2-4
 Titulo: Coral Verdadeira
 Icone: /images/icones-custom/icones_serpente.svg
 Texto:  
@@ -421,7 +469,7 @@ Texto:
 -As serpentes da Família Elapidae são conhecidas comumente como serpentes corais por apresentar uma coloração chamativa, de anéis corporais pretos e brancos intercalados, em sua maioria absoluta, por outro de cor vermelha, amarela ou alaranjada. Entretanto, existem espécies Amazônicas onde os anéis vermelhos não existem. São terrestres, vivendo enterradas sob o solo ou folhiços. Uma espécie apresenta adaptação aquática. Possuem porte variável, variando entre 25 e 150 cm. 
 
 [Secao] 
-Id: cap-2-3
+Id: cap-3-3
 Titulo: Aranhas 
 Icone: /images/icones-custom/icones_aranha.svg 
 Texto:
@@ -440,7 +488,7 @@ Lista:
 -Afastar as camas e berços das paredes. Evitar que roupas de cama e mosquiteiros encostem no chão. Inspecionar sapatos e tênis antes de calçá-los. 
 
 [Ponto] 
-Id: cap-2-3-1
+Id: cap-3-3-1
 Titulo: Aranha Marrom
 Icone: /images/icones-custom/icones_aranha.svg 
 Texto:  
@@ -451,7 +499,7 @@ Texto:
 -São aranhas do gênero Loxosceles e são chamadas de aranhas-violino. Não são agressivas, picam geralmente ao serem comprimidas contra o corpo. Possuem 1 cm de corpo e até 3 cm de comprimento total. Possuem hábitos noturnos, constroem teias irregulares, como “algodão esfiapado”. Escondem-se em telhas, tijolos, madeiras, atrás ou embaixo de móveis, quadros, rodapés, caixas ou objetos armazenados em depósitos, garagens, porões, e outros ambientes com pouca iluminação e movimentação. No Brasil existem cerca de 18 espécies de aranhas-marrom. 
 
 [Ponto] 
-Id: cap-2-3-2
+Id: cap-3-3-2
 Titulo: Aranha Armadeira
 Icone: /images/icones-custom/icones_aranha.svg 
 Texto:  
@@ -463,19 +511,19 @@ Texto:
 -Ocorrem nas Américas, da Costa Rica até o norte da Argentina. No Brasil podem ser encontradas em todas as regiões. 
 
 [Ponto] 
-Id: cap-2-3-3
+Id: cap-3-3-3
 Titulo: Viúva Negra
 Icone: /images/icones-custom/icones_aranha.svg 
 Texto:  
 - <b>Nome Científico:</b> <i>Latrodectus</i> 
-Imagem: /images/anima-peco/aranha/viuva-negra.png
+Imagem: /images/anima-peco/aranha/viuva_negra.png
 Alt: Imagem de uma Viúva Negra e um mapa do Brasil mostrando a área de endemia da espécie 
 Texto:  
 -São do gênero Latrodectus. Não são agressivas. A fêmea pode chegar a 2 cm e o macho de 2 a 3 mm. Têm atividade noturna e hábito de viver em grupos. Fazem teias irregulares em arbustos, gramíneas, cascas de coco, canaletas de chuva ou sob pedras. São encontradas próximas ou dentro das casas, em ambientes sombreados, como frestas, sob cadeiras e mesas em jardins. No Brasil, ocorrem 3 espécies.
 -São encontradas em todos os continentes, exceto o Antártico. Há notificações de acidentes com viúvas-negras em todos os estados brasileiros.
 
 [Secao] 
-Id: cap-2-4
+Id: cap-3-4
 Titulo: Lagartas 
 Icone: /images/icones-custom/icones_lagarta.svg 
 Texto:
@@ -488,7 +536,7 @@ Lista:
 -Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro para evitar o acidente. 
 
 [Ponto] 
-Id: cap-2-4-1
+Id: cap-3-4-1
 Titulo: Taturana
 Icone: /images/icones-custom/icones_lagarta.svg 
 Texto:  
@@ -500,7 +548,7 @@ Texto:
 -Ocorrem 2 espécies do gênero Lonomia no Brasil, uma da região centro-sul e outra na região Norte. 
 
 [Secao] 
-Id: cap-2-5
+Id: cap-3-5
 Titulo: Abelhas 
 Icone: /images/icones-custom/icones_abelha.svg 
 Texto: 
@@ -514,7 +562,7 @@ Lista:
 -Barulhos, perfumes fortes, desodorantes, o próprio suor do corpo e cores escuras (principalmente preta e azul-marinho) desencadeiam o comportamento agressivo e, consequentemente, o ataque de abelhas. Sons de motores de aparelhos de jardinagem, por exemplo, exercem extrema irritação em abelhas. O mesmo ocorre com som de motores de popa. 
 
 [Ponto] 
-Id: cap-2-5-1
+Id: cap-3-5-1
 Titulo: Abelha
 Icone: /images/icones-custom/icones_abelha.svg 
 Texto:  
@@ -525,7 +573,7 @@ Texto:
 -Abelhas estão presentes em todo o território brasileiro. As regiões Sudeste e Nordeste são as que apresentam o maior número de notificações de acidentes. 
 
 [Secao] 
-Id: cap-2-6
+Id: cap-3-6
 Titulo: Animais Aquáticos Peçonhentos- Cnidários 
 Icone: /images/icones-custom/icones_agua-viva.svg 
 Texto: 
@@ -540,7 +588,7 @@ Lista:
 -Ouriços-do-mar são os animais que mais provocam acidentes em banhistas, mas a espécie predominante na costa brasileira não envenena, causando somente lesões traumáticas pelas espículas. Colônias de ouriços-do-mar são comuns no litoral, especialmente entre pedras e piscinas naturais, devendo ser feitas campanhas de alerta para os banhistas. 
 
 [Ponto] 
-Id: cap-2-6-1
+Id: cap-3-6-1
 Titulo: Caravela Portuguesa
 Icone: /images/icones-custom/icones_agua-viva.svg
 Texto:  
@@ -552,7 +600,7 @@ Texto:
 
 
 [Ponto] 
-Id: cap-2-6-2
+Id: cap-3-6-2
 Titulo: Olindias Sambaquiensis
 Icone: /images/icones-custom/icones_agua-viva.svg
 Texto:  
@@ -563,7 +611,7 @@ Texto:
 -Espécie de água-viva responsável por surtos de milhares de acidentes anuais na Região Sul do País. 
 
 [Secao] 
-Id: cap-2-7
+Id: cap-3-7
 Titulo: Peixes Peçonhentos 
 Icone: /images/icones-custom/icones_arraia.svg
 Texto:
@@ -577,18 +625,18 @@ Lista:
 
 
 [Ponto] 
-Id: cap-2-7-1
+Id: cap-3-7-1
 Titulo: Bagres Marinhos e Fluviais (Mandis)
 Icone: /images/icones-custom/icones_arraia.svg
 Texto:  
 - <b>Nome Científico:</b> <i>Ariidae e Pimelodidae</i> 
-Imagem: /images/anima-peco/peixe/bagres-marinhos-fluviais.png
+Imagem: /images/anima-peco/peixe/bagre.png
 Alt: Imagem de um Bagre e um mapa do Brasil mostrando a área de endemia da espécie  
 Texto:
 -Os bagres que mais causam envenenamentos são das famílias Ariidae (marinhos) e Pimelodidae (fluviais). Nos rios e lagos, as espécies mais importantes pertencem aos gêneros Pimelodus (mandis-amarelos, mandijubas) e Pimelodella (mandis-chorões), enquanto nos ambientes costeiros as espécies pertencentes aos gêneros Cathorops e Genidens (bagre-amarelo e bagre-urutu) merecem maior destaque. A maior parte das espécies de bagres e mandis contêm células glandulares sob o tegumento dos ferrões, por meio dos quais toxinas são inoculadas, provocando dor e necrose (neurotoxicidade e proteólise). 
 
 [Ponto] 
-Id: cap-2-7-2
+Id: cap-3-7-2
 Titulo: Arraias
 Icone: /images/icones-custom/icones_arraia.svg
 Texto:  
@@ -601,19 +649,19 @@ Texto:
 
 
 [Capitulo]
-Id: cap-3
+Id: cap-4
 Titulo: Guia de Vigilância
 Icone: fas fa-book-medical
 Texto:
 
 [Secao] 
-Id: cap-3-1
+Id: cap-4-1
 Titulo: Informações do guia de vigilância
 Icone: fas fa-book-medical
 Texto:
 
 [Ponto] 
-Id: cap-3-1-1
+Id: cap-4-1-1
 Titulo: Guia de Acidentes Escorpiônicos 
 Icone: fas fa-book-medical
 Texto: 
@@ -708,7 +756,7 @@ Texto:
 
 
 [Ponto] 
-Id: cap-3-1-2
+Id: cap-4-1-2
 Titulo: Guia de Acidentes Ofídicos 
 Icone: /images/icones-custom/icones_serpente.svg 
 Texto: 
@@ -819,10 +867,8 @@ FonteQuadro:
 - e - SACr = Soro anticrotálico; 
 - f - SAEla = Soro antielapídico (bivalente). 
 
-
-
 [Ponto] 
-Id: cap-3-1-3
+Id: cap-4-1-3
 Titulo: Guia de Acidentes por Aranhas
 Icone: /images/icones-custom/icones_aranha.svg
 Texto:
@@ -935,7 +981,7 @@ Texto:
 
  
 [Ponto] 
-Id: cap-3-1-4
+Id: cap-4-1-4
 Titulo: Guia de Acidentes por Lonomia e outras lagartas
 Icone: /images/icones-custom/icones_lagarta.svg 
 Texto:
@@ -1009,10 +1055,8 @@ Texto:
 - Devido à natureza heteróloga, a administração dos antivenenos pode causar reações adversas precoces ou tardias. No entanto, testes de sensibilidade cutânea não são recomendados, pois, além de terem baixo valor preditivo, retardam o início da soroterapia. 
 - Para mais informações, consultar o Manual de Vigilância Epidemiológica de Eventos Adversos Pós-vacinação (2021). 
 
- 
-
 [Ponto] 
-Id: cap-3-1-5
+Id: cap-4-1-5
 Titulo: Guia de Acidentes por himenópteros (abelhas, vespas e formigas)
 Icone: /images/icones-custom/icones_abelha.svg 
 Texto:
@@ -1091,12 +1135,12 @@ Texto:
  
 
 [Secao]
-Id: cap-3-2
+Id: cap-4-2
 Titulo: Antivenenos
 Icone: fas fa-syringe
 
 [Ponto] 
-Id: cap-3-2-1
+Id: cap-4-2-1
 Titulo: Acidentes Escorpiônicos
 Icone: /images/icones-custom/icones_escorpiao.svg 
 
@@ -1118,7 +1162,7 @@ FonteQuadro:
 - b - SAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus).
 
 [Ponto] 
-Id: cap-3-2-2
+Id: cap-4-2-2
 Titulo: Acidentes Ofídicos
 Icone: /images/icones-custom/icones_serpente.svg 
 
@@ -1178,7 +1222,7 @@ FonteQuadro:
 
 
 [Ponto] 
-Id: cap-3-2-3
+Id: cap-4-2-3
 Titulo: Acidentes por Aranhas
 Icone: /images/icones-custom/icones_aranha.svg 
 Texto:
@@ -1213,7 +1257,7 @@ TextoQuadro:
 
 
 [Ponto] 
-Id: cap-3-2-4
+Id: cap-4-2-4
 Titulo: Acidentes lonômicos
 Icone: /images/icones-custom/icones_lagarta.svg 
 
@@ -1234,7 +1278,7 @@ FonteQuadro:
 - a - SALon = Soro antilonômico.
 
 [Secao]
-Id: cap-3-3
+Id: cap-4-3
 Titulo: Glossário
 Icone: fas fa-scroll
  
@@ -1544,70 +1588,40 @@ Texto:
 - Compostos secundários ou metabólitos de micro-organismos, plantas e animais. Seu efeito deletério acontece após o contato destas substâncias com a mucosa das vítimas. 
 
 >>[Capitulo]
->>Id: cap-4
+>>Id: cap-5
 >>Titulo: Rede de Saúde
 >>Icone: fas fa-map-marked-alt
 >>Hiperlink: https://meususdigital.saude.gov.br/publico/rede-saude
 
 [Capitulo]
-Id: cap-4
+Id: cap-5
 Titulo: Rede de Saúde
 Icone: fas fa-map-marked-alt
 Texto:
 - Aqui você encontrará os links para conhecer e buscar a rede de estabelecimentos de saúde relacioanda ao apoio as pessoas vitimas de acidentes com animais peçonhentos.
 
 [Secao]
-Id: cap-4-1
+Id: cap-5-1
 Titulo: Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗
 Icone: fas fa-map-marked-alt
 Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox
 
 [Secao]
-Id: cap-4-2
+Id: cap-5-2
 Titulo: Consultar Hospitais de Referência para Atendimento site do Ministério da Saúde ↗
 Icone: fas fa-map-marked-alt
 Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia
 
 [Secao]
-Id: cap-4-3
+Id: cap-5-3
 Titulo: Consultar Centro de Informação e Assistência Toxicológica no Meus SUS Digital ↗
 Icone: fas fa-map-marked-alt
-Hiperlink: https://meususdigital.saude.gov.br/publico/rede-saude
+Hiperlink: https://meususdigital.saude.gov.br/publico/estabelecimento-lista
 
-[Secao]
-Id: cap-4-4
-Titulo: Consultar Estabelecimento com soro antiveneno Google Maps ↗ 
-Icone: fas fa-map-marked-alt
-Hiperlink: https://www.google.com/maps/search/Estabelecimentos+de+sa%C3%BAde+com+soro+antiofidico/@-15.2001503,-60.093404,5z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D
+>>[Secao]
+>>Id: cap-5-4
+>>Titulo: Consultar Estabelecimento com soro antiveneno Google Maps ↗ 
+>>Icone: fas fa-map-marked-alt
+>>Hiperlink: https://www.google.com/maps/search/Estabelecimentos+de+sa%C3%BAde+com+soro+antiofidico/@-15.2001503,-60.093404,5z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D
 
->>[Capitulo]
->>Id: cap-5
->>Titulo: Emergência
->>Icone: fas fa-phone
->>Hiperlink: tel:192
->>Hiperlink: https://wa.me/5511999999999
 
-[Capitulo]
-Id: cap-5
-Titulo: Emergência
-Icone: fas fa-phone
-Texto:
-- Em caso de emergência, <b>contate imediatamente o Serviço de Atendimento Móvel de Urgência (SAMU 192) ou o Corpo de Bombeiros (193)</b>. Ligue também para o Centro de Informação e Assistência Toxicológica que atende a sua região.
-
-[Secao]
-Id: cap-5-1
-Titulo: Clique e Ligue para o SAMU 192 ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: tel:192
-
-[Secao]
-Id: cap-5-2
-Titulo: Clique e ligue para os Corpo de Bombeiros 193 ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: tel:193
-
-[Secao]
-Id: cap-5-3
-Titulo: Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox
