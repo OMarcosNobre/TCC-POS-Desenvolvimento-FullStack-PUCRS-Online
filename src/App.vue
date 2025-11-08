@@ -23,14 +23,16 @@
 
       <Footer />
       <CookieConsent /> <!-- Adiciona o componente de cookies aqui -->
-      <PwaInstallButton /> <!-- Adiciona o componente de instalação PWA -->
+      <PwaInstallButton v-if="showPwa" /> <!-- Adiciona o componente de instalação PWA -->
       <OfflineIndicator /> <!-- Adiciona indicador de conectividade -->
     </div>
   </ErrorBoundary>
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue';
+// import { ref, onMounted } from 'vue';
+import { ref, onMounted, computed } from 'vue'
+import { getSiteConfig } from './services/configService'
 import { RouterView } from 'vue-router'
 import Header from './components/Header.vue'
 import Sidebar from './components/Sidebar.vue'
@@ -54,6 +56,19 @@ const toggleSidebar = () => {
 const closeSidebar = () => {
   isSidebarOpen.value = false;
 };
+
+// Lógica para PwaInstallButton
+const showPwa = computed(() => {
+  const siteConfig = getSiteConfig()
+  const pwaValue = siteConfig?.Pwa
+
+  if (pwaValue === undefined || pwaValue === null) {
+    return true  // Mostra por padrão se não existe
+  }
+
+  return pwaValue !== false && pwaValue !== 'false'
+});
+
 
 // Load site configuration on app startup
 onMounted(async () => {

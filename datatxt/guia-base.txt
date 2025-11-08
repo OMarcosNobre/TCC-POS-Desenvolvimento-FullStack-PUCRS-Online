@@ -2,7 +2,7 @@
 Nome: Meu SUS Digital
 Descricao: Guia de Animais Peçonhetos destinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil - Meu SUS Digital.
 Url: https://www.meususdigital.saude.gov.br/animaispeconhentos/
-Pwa: sim
+Pwa: false
 
 [Branding]
 Logo: /images/logo-msd.svg
