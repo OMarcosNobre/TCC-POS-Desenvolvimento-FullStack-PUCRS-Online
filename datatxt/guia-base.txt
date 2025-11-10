@@ -1,1627 +1,203 @@
 [Site]
-Nome: Meu SUS Digital
-Descricao: Guia de Animais Peçonhetos destinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil - Meu SUS Digital.
-Url: https://www.meususdigital.saude.gov.br/animaispeconhentos/
-Pwa: false
+Nome: Framework para criação de Mini-Sites
+Descricao: Documentação oficial sobre a solução completa e inovadora para criação rápida de sites e aplicativos institucionais, seguindo o padrão GOV.BR.
+Url: https://framework.gov.br/
+Pwa: sim
 
 [Branding]
-Logo: /images/logo-msd.svg
-LogoContraste: /images/logo-msd-contraste.svg
+Logo: /images/logo-app.svg
+LogoContraste: /images/logo-app-contraste.svg
 Favicon: /images/favicon.png
 OgImage: /images/og-image-app.png
 
 [SEO]
-Titulo: Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde
-Descricao: Guia de Animais Peçonhetos descinado a ajudar as pessoas a identificar, prevenir e tratar acidentes causados por animais peçonhetos no Brasil.
+Titulo: Framework - Criação Rápida de Mini-Sites
+Descricao: Solução para criação rápida de mini-sites e PWAs, garantindo consistência visual e acessibilidade com o Design System GOV.BR.
 AnalyticsId: G-xxxxxxxxx
 GoogleTagManager: GT-xxxxxxxxx
-Ogimage: /images/og-image-app.png
-Ogtype: website
-Twittercard: summary_large_image
-Twittersite: @minsaude
-Keywords: animais peconhentos, prevenção, cuidado, SUS
+Keywords: framework, mini-sites, gov.br, vue3, pwa, acessibilidade, nodejs
 
 [Capa]
-Titulo: Guia de Animais Peçonhetos
+Titulo: Framework para criação de Mini-Sites
 Texto:
--O aplicativo <b>Animais Peçonhentos Brasil</b> é uma iniciativa da Coordenação-Geral de Vigilância de Zoonoses e Doenças de Transmissão Vetorial do Ministério da Saúde (CGZV/DEDT/SVSA/MS) em parceria com a Secretaria de Informação e Saúde Digital (SEIDIGI) que oferece uma plataforma completa para ajudar você a se proteger dos acidentes por animais peçonhentos. Descubra tudo sobre os principais animais peçonhentos de importância em saúde, incluindo características e distribuição geográfica. Receba orientações detalhadas sobre prevenção de acidentes e procedimentos de primeiros socorros em caso de emergência. Além disso, encontre facilmente os pontos de atendimento soroterápico mais próximos e trace rotas até esses locais.   
+- O <b>Framework de Mini-Sites</b> é uma solução completa e inovadora, desenvolvida especificamente para atender às necessidades do Ministério da Saúde.
+- Ele combina <i>tecnologia moderna</i> com <i>processos simplificados</i> para entregar soluções web de alta qualidade em tempo recorde.
+- O Framework é um <b>pipeline completo</b> que une a metodologia de cocriação de conteúdo com a automação de <i>build<i>.
 
 Imagem: /images/logo-app.svg
-Alt: Marca do Guia de Animais Peçonhetos - Meu SUS Digital - Ministério da Saúde
+Alt: Logo Framework para criação de Mini-Sites em cor roxa, apenas tipografia
 
 [Capitulo]
 Id: cap-1
-Titulo: Emergência
-Icone: fas fa-phone
+Titulo: Visão Geral e Benefícios
+Icone: fas fa-clipboard
+
 Texto:
-- Em caso de emergência, <b>contate imediatamente o Serviço de Atendimento Móvel de Urgência (SAMU 192) ou o Corpo de Bombeiros (193)</b>. Ligue também para o <b>Centro de Informação e Assistência Toxicológica</b> que atende a sua região.
+- O objetivo principal do Framework é <b>dar autonomia para as equipes de conteúdo</b> e <b>reduzir custos</b>.
+- Ele garante a consistência visual e de acessibilidade em todos os sites gerados, utilizando o Design System do GOV.BR.
 
 [Secao]
 Id: cap-1-1
-Titulo: Clique e Ligue para o SAMU 192 ↗
-Icone: fas fa-map-marked-alt
->>Hiperlink: https://wa.me/5511999999999
-Hiperlink: tel:192
+Titulo: Eficiência e Economia
+Icone: fas fa-coins
+
+Texto:
+- Uma das maivantagens é a diminuição drástica de tempo e custos operacionais.
+- A cride novos sites pode passar de meses para <i>dias ou horas<i>.
+- O tempo total de projeto pode ser reduzido e5 semanas (82% de redução do tempo).
+- Há uma redução de custos por eliminar a necessidade de desenvolvimento customizado para cada projeto.
+
+TituloLista: Vantagens Operacionais
+Lista:
+- Reutilização de componentes prontos e testados.
+- Manutenção centralizada, onde atualizaçõesrameworeficiam todos os projetos.
+- O Framework oferece escalabilidade para dezenas de projetos.
 
 [Secao]
 Id: cap-1-2
-Titulo: Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox
+Titulo: Qualidade e Experiência do Usuário
+Icone: fas fa-medal
 
-[Secao]
-Id: cap-1-3
-Titulo: Clique e ligue para o Corpo de Bombeiros 193 ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: tel:193
+Texto:
+- A padronização e a qualidade são garantidas pela integração nativa com o Design System oficial do Governo Federal (dsgov.br).
+
+TituloLista: Benefícios de Qualidade e Acessibilidade
+Lista:
+- <b>Padronização<b>: Segue padrões oficiais do governo federal do Brasil.
+- <b>Acessibilidade<b>: Componentes são otimizados, garantindo conteúdo acessível para pessoas com deficiência.
+- <b>Performance<b>: Oferece carregamento rápido e experiência fluida.
+- <b>PWA (Progressive Web App)<b>: Permite funcionalidades de aplicativo nativo, possibilitando a instalação e funcionamento offline.
+- <b>SEO Otimizado<b>: Geração automática de meta tags para otimização em buscadores.
 
 [Capitulo]
 Id: cap-2
-Titulo: Primeiros Socorros
-Icone: fas fa-briefcase-medical
+Titulo: Arquitetura e Tecnologias
+Icone: fas fa-tools
+
 Texto:
-- Em caso de acidente com animal peçonhento siga as instruções abaixo.
+- A arquitetura do framework foca em desacoplar a gestão de conteúdo do motor de renderização.
 
-[Secao] 
-Id: cap-2-1 
-Titulo: O que fazer nos primeiro socorros 
-Icone: fas fa-briefcase-medical 
-Texto: 
-- Aqui deve haver um texto de um paragrafo explicando a importância dos primeiros socorros. 
+[Secao]
+Id: cap-2-1
+Titulo: Pipeline de Conteúdo
+Icone: fas fa-stream
 
-[Galeria]
-Imagem: /images/primeiros-socorros/primeiros-socorros-01.png
-Alt: Em caso de acidente, procure atendimento médico imediatamente.
-DescricaoImagem: Imagem 01 - Em caso de acidente, procure atendimento médico imediatamente.
+Texto:
+- O Framework opera transformando um arquivo de texto simples em um site estático e dinâmico. A lógica de transformação é a seguinte:
+- <i>ARQUIVO DE TEXTO</i> (`datatxt/guia-base.txt`) → <i>SCRIPT DE CONVERSÃO</i> (`script-txt-to-json.js`) → <i>ARQUIVO JSON</i> (`public/data/conteudo-app.json`) → <i>APLICAÇÃO VUE.JS</i> → <i>SITE ESTÁTICO</i> (`dist/`).
+- Isso corresponde às fases de Conteúdo (Redator), Conversão (Node.js), Dados (API Estática), Renderização (Navegador) e Deploy (Servidor Web).
 
-Imagem: /images/primeiros-socorros/primeiros-socorros-02.png
-Alt: Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
-DescricaoImagem: Imagem 02 - Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
+[Secao]
+Id: cap-2-2
+Titulo: Stack Tecnológico
+Icone: fas fa-microchip
 
-Imagem: /images/primeiros-socorros/primeiros-socorros-03.png
-Alt: Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).
-DescricaoImagem: Imagem 03 - Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).
+Texto:
+- As tecnologias utilizadas garantem modernidade e desempenho.
 
-Imagem: /images/primeiros-socorros/primeiros-socorros-04.png
-Alt: Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.
-DescricaoImagem: Imagem 04 - Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.
+TituloLista: Tecnologias Chave
+Lista:
+- <b>Frontend<b>: Vue 3 e Vite.
+- <b>Pipeline de Conteúdo<b>: Node.js.
+- <b>Design System<b>: @govbr-ds/core.
+- <b>Roteamento<b>: Vue Router.
 
-Imagem: /images/primeiros-socorros/primeiros-socorros-05.png
-Alt: Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
-DescricaoImagem: Imagem 05 - Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
+[Secao]
+Id: cap-2-3
+Titulo: Gerenciamento Desacoplado
+Icone: fas fa-server
 
-Imagem: /images/primeiros-socorros/primeiros-socorros-09.png
-Alt: Imagem das Cerdas urticantes de uma lagarta 
-DescricaoImagem: Imagem 09 - Imagem das Cerdas urticantes de uma lagarta 
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-10.png
-Alt: Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.
-DescricaoImagem: Imagem 10 - Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-11.png
-Alt: Aplique vinagre para desativar os tentáculos aderidos à pele.
-DescricaoImagem: Imagem 11 - Aplique vinagre para desativar os tentáculos aderidos à pele.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-12.png
-Alt: Compressas mornas podem ajudar a aliviar a dor.
-DescricaoImagem: Imagem 12 - Compressas mornas podem ajudar a aliviar a dor.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-13.png
-Alt: compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
-DescricaoImagem: Imagem 13 - compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-15.png
-Alt: Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
-DescricaoImagem: Imagem 15 - Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-16.png
-Alt: Manter a grama aparada.
-DescricaoImagem: Imagem 16 - Manter a grama aparada.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-17.png
-Alt: Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.
-DescricaoImagem: Imagem 17 - Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-18.png
-Alt: Sacudir e examinar roupas e sapatos antes de usá-los.
-DescricaoImagem: Imagem 18 - Sacudir e examinar roupas e sapatos antes de usá-los.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-19.png
-Alt: Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.
-DescricaoImagem: Imagem 19 - Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-20.png
-Alt: Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.
-DescricaoImagem: Imagem 20 - Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-21.png
-Alt: Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.
-DescricaoImagem: Imagem 21 - Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-22.png
-Alt: Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.
-DescricaoImagem: Imagem 22 - Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-23.png
-Alt: Afastar as camas e os berços das paredes.
-DescricaoImagem: Imagem 23 - Afastar as camas e os berços das paredes.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-24.png
-Alt: A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.
-DescricaoImagem: Imagem 24 - A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-25.png
-Alt: Evitar que roupas de cama e mosquiteiros encostem no chão.
-DescricaoImagem: Imagem 25 - Evitar que roupas de cama e mosquiteiros encostem no chão.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-26.png
-Alt: Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.
-DescricaoImagem: Imagem 26 - Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-27.png
-Alt: Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.
-DescricaoImagem: Imagem 27 -  Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-28.png
-Alt: Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.
-DescricaoImagem: Imagem 28 - Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-29.png
-Alt: Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
-DescricaoImagem: Imagem 29 - Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-31.png
-Alt: Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
-DescricaoImagem: Imagem 31 - Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-33.png
-Alt: Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
-DescricaoImagem: Imagem 33 - Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
-
-Alt:
-DescricaoGaleria: 
-FonteGaleria: 
-
-[Secao] 
-Id: cap-2-2 
-Titulo: O que NÃO fazer nos primeiro socorros 
-Icone: fas fa-briefcase-medical 
-Texto: 
-- Aqui deve haver um texto de um paragrafo explicando a importância de não fazer determinadas coisas nos primeiros socorros. 
-
-[Galeria]
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-06.png
-Alt: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
-DescricaoImagem: Imagem 06 - Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-07.png
-Alt: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
-DescricaoImagem: Imagem 07 - Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-08.png
-Alt: Não tentar “chupar o veneno”.
-DescricaoImagem: Imagem 08 - Não tentar “chupar o veneno”.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-14.png
-Alt: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
-DescricaoImagem: Imagem 14 - Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-30.png
-Alt: Não pendurar roupas nas paredes.
-DescricaoImagem: Imagem 30 - Não pendurar roupas nas paredes.
-
-Imagem: /images/primeiros-socorros/primeiros-socorros-32.png
-Alt: Não mexer em colmeias e vespeiros.
-DescricaoImagem: Imagem 32 - Não mexer em colmeias e vespeiros.
-
-Alt:
-DescricaoGaleria: 
-FonteGaleria: 
-
-
+Texto:
+- Todo o conteúdo do site é gerenciado em um único arquivo `.txt`.
+- Um script Node.js converte esse arquivo `.txt` em uma estrutura JSON que alimenta a aplicação Vue 3.
+- As páginas e URLs são criadas dinamicamente (Roteamento Dinâmico) com base na estrutura definida no arquivo de conteúdo [12].
+- O arquivo JSON gerado é estático (`public/data/conteudo-app.json`) e não deve ser editado manualmente, pois é sobrescrito a cada <i>build</i> [13, 14].
 
 [Capitulo]
 Id: cap-3
-Titulo: Animais Peçonhentos
-Icone: /images/icones-custom/icones_serpente.svg
-Texto:
-- <h4>Você sabe o que é um animal peçonhento?</h4>
-- São animais que produzem uma peçonha e são capazes de injetá-la em suas vítimas. Eles podem utilizar para injetar a peçonha um aparelho inoculador, como presas, ferrões, quelíceras, cerdas urticantes, nematocistos, entre outros.
-
-[Galeria]
-Imagem: /images/partes-animais/Presa.png
-Alt: Imagem das presas de uma cobra
-Imagem: /images/partes-animais/Aguilao.png
-Alt: Imagem do Aguilhão do escorpião
-Imagem: /images/partes-animais/Cerdas-urticantes.png
-Alt: Imagem das Cerdas urticantes de uma lagarta
-Imagem: /images/partes-animais/Ferrão.png
-Alt: Imagem de um Ferrão de abelha
-Imagem: /images/partes-animais/Queliíceras.png
-Alt: Imagem das Queliíceras de uma aranha
-Imagem: /images/partes-animais/Esporão.png
-Alt: Imagem de um Esporão de uma arraia
-DescricaoGaleria: Seis imagens de partes de animais peçonnhentos em sequência
-FonteGaleria:
+Titulo: Gestão de Conteúdo (Para Conteudistas)
+Icone: fas fa-file-alt
 
 Texto:
-- Apesar de muitos considerarem esses termos como sinônimos, existem distinções conceituais entre animais peçonhentos e venenosos. Ambos produzem toxinas em glândulas ou tecidos, mas os animais venenosos armazenam essas substâncias para defesa contra predadores, enquanto os peçonhentos têm a capacidade adicional de injetá-las ativamente, seja em presas para predar ou em predadores para se defender.
-- Os principais animais peçonhentos que causam acidentes no Brasil são algumas espécies de serpentes, de escorpiões, de aranhas, de lepidópteros (mariposas e suas lagartas), de himenópteros (abelhas, formigas e vespas), de coleópteros (potós), de quilópodes (lacraias), de peixes, de cnidários (águas-vivas e caravelas), entre outros.
+- A principal característica do Framework é que os conteudistas <b>não precisam editar o código Vue</b> para alterar o site /[1]. O conteúdo é definido por uma sintaxe simples em um arquivo de texto [1].
 
-[Secao] 
-Id: cap-3-1 
-Titulo: Escorpião 
-Icone: /images/icones-custom/icones_escorpiao.svg 
-Texto: 
--São aracnídeos terrestres, dotados de 4 pares de pernas e 1 par de pedipalpos (pinças), por onde seguram suas presas. Possuem duas glândulas de veneno na ponta do seu abdómen (chamada de cauda), que também conta com um ferrão por onde injeta o veneno nas suas vítimas. No Brasil, onde existem cerca de 160 espécies de escorpiões, as responsáveis pelos acidentes graves pertencem ao gênero Tityus, principalmente as espécies de importância em saúde, como Tityus serrulatus, Tityus bahiensis, Tityus stigmurus e Tityus obscurus. 
-TituloLista: Prevenção 
-Lista: 
--Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados, para evitar baratas, moscas ou outros insetos que servem de alimento para os escorpiões; 
--Combater a proliferação de baratas no intradomicílio. No caso da utilização de pesticidas, recomenda-se o uso de formulações do tipo gel ou pó. Esta atividade deve ser executada somente por profissionais de empresas especializadas; 
--Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências; 
--Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais. 
--Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas. Manter a grama aparada; 
--Sacudir e examinar roupas e sapatos antes de usá-los, pois escorpiões podem se esconder neles e picam ao serem comprimidos contra o corpo; 
--Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques. Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados; 
--Afastar as camas e os berços das paredes. Evitar que roupas de cama e mosquiteiros encostem no chão. Não pendurar roupas nas paredes. 
- 
-[Ponto] 
-Id: cap-3-1-1 
-Titulo: Escorpião Amarelo 
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus serrulatus</i> 
-Imagem: /images/anima-peco/escorpiao/escorpiao-amarelo.png 
-Alt: Imagem do escorpião amarelo e um mapa do Brasil mostrando a área de endemia da espécie. 
-Texto:  
--É a principal espécie que causa acidentes graves no Brasil, com muitos registros de óbitos, principalmente em crianças. Possui as pernas e cauda amarelo-clara, e o tronco escuro. A denominação da espécie é devida à presença de uma serrilha nos 3º e 4º anéis da cauda. Mede até 7 cm de comprimento. Sua reprodução é partenogenética, na qual cada mãe tem aproximadamente dois partos com, em média, 20 filhotes cada, por ano, podendo chegar a 160 filhotes durante a vida. 
+[Secao]
+Id: cap-3-1
+Titulo: Estrutura Hierárquica
+Icone: fas fa-sitemap
 
-[Ponto] 
-Id: cap-3-1-2 
-Titulo: Escorpião Marrom 
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus bahiensis</i> 
-Imagem: /images/anima-peco/escorpiao/escorpiao-marrom.png 
-Alt: Imagem do escorpião marrom e um mapa do Brasil mostrando a área de endemia da espécie.  
 Texto:
--Tem o tronco escuro, pernas e pedipalpos com manchas escuras e cauda marrom-avermelhado. Não possui serrilha na cauda, e o adulto mede cerca de 7 cm. O macho é diferenciado por possuir pedipalpos volumosos com um vão arredondado entre os dedos utilizado para conter a fêmea durante “dança nupcial” que culmina com a liberação de espermatóforo no solo e a fecundação da fêmea. Cada fêmea tem aproximadamente 2 partos com 20 filhotes em média cada, por ano, chegando a 160 filhotes durante a vida. 
+- A hierarquia e a navegação do site são criadas através de blocos de estrutura.
 
-[Ponto] 
-Id: cap-3-1-3 
-Titulo: Escorpião Amarelo do Nordeste 
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i> Tityus stigmurus </i> 
-Imagem: /images/anima-peco/escorpiao/escopiao-amarelo-do-nordeste.png 
-Alt: Imagem do escorpião amarelo e um mapa do Brasil mostrando a área de endemia da espécie. 
-Texto:
--Assemelha-se ao <i>T. Serrulatus</i> nos hábitos e na coloração, porém apresenta uma faixa escura longitudinal na parte dorsal do seu abdômen, seguido de uma mancha triangular no cefalotórax. Também possui serrilha, porém, menos acentuada, no 3º e 4º anéis da cauda. Também pode se reproduzir por <b>partenogênese</b>.  
+TituloLista: Blocos de Estrutura de Conteúdo
+Lista:
+- `[Capa]`: Define o conteúdo da página inicial.
+- `[Capitulo]`: Cria uma seção principal (entrada no menu).
+- `[Secao]`: Cria uma sub-seção dentro de um Capítulo.
+- `[Ponto]`: Cria um sub-nível dentro de uma Seção.
+- `[Detalhe]`: Cria um nível final de conteúdo.
 
-[Ponto] 
-Id: cap-3-1-4 
-Titulo: Escorpião-preto da Amazônia 
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus obscurus</i> 
-Imagem: /images/anima-peco/escorpiao/escorpiao-preto-da-amazonia.png 
-Alt: Imagem do escorpião Escorpião-preto da Amazônia e um mapa do Brasil mostrando a área de endemia da espécie. 
-Texto:
--Quando adultos, possuem coloração negra, podendo chegar a 9 cm de comprimento. Porém, quando jovens, sua coloração é bem diferente, com o corpo e apêndices castanhos e totalmente manchados de escuro, podendo ser confundido com outras espécies da região amazônica. Macho e fêmea são bem distintos, sendo que o primeiro apresenta os pedipalpos bastante finos e alongados, assim como o tronco e a cauda, em relação à fêmea. 
-
-[Ponto] 
-Id: cap-3-1-5 
-Titulo: Escorpião Preto 
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus metuendus</i> 
-Imagem: /images/anima-peco/escorpiao/escorpiao-preto.png 
-Alt: Imagem do escorpião Escorpião Preto e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:
--Tem de 7 a 9 cm de comprimento. Colorido vermelho-escuro, quase negro com discretas manchas no tronco e pernas. Quarto e quinto segmentos da cauda mais espessos com relação aos demais. Presença de um espinho sob o ferrão. 
-
-[Ponto] 
-Id: cap-3-1-6 
-Titulo: Tityus Confluens 
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus confluens</i> 
-Imagem: /images/anima-peco/escorpiao/tityus-confluens.png
-Alt: Imagem do escorpião Tityus Confluens e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:
--Mede de 4 a 6 cm de comprimento. Colorido geral amarelo claro. Pernas e palpos sem manchas e tronco escuro. É semelhante ao Tityus serrulatus, porém sem serrilha na cauda. Presença de um espinho sob o ferrão. 
-
-[Ponto] 
-Id: cap-3-1-7 
-Titulo: Escorpião Vermelho Doméstico
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus tribittatu</i> 
-Imagem: /images/anima-peco/escorpiao/escorpiao-vermelho-domestico.png
-Alt: Imagem do escorpião Escorpião Vermelho Doméstico e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:
--Comprimento de 4,3 a 6,2 cm. Coloração amarelo-avermelhado com três faixas escuras longitudinais nos tergitos. Pernas amarelo claro e sem manchas, pedipalpos sem manchas ou com manchas discretas. Abdômen sem manchas com o quinto segmento mais avermelhado. Ausência de serrilha na cauda e ausência de mancha escura na parte ventral do 5º segmento caudal. Presença de espinho sob o ferrão. 
-
-[Ponto] 
-Id: cap-3-1-8
-Titulo: Escorpião Manchado
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus costatus</i> 
-Imagem: /images/anima-peco/escorpiao/escorpiao-manchado.png
-Alt: Imagem do escorpião Escorpião Manchado e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:
--De 5 a 7 cm de comprimento. Colorido geral castanho amarelado com manchas nas pernas e palpos, as espécies encontradas na Região Sul apresentam uma coloração mais escura. Presença de três faixas longitudinais na face dorsal do tronco e de um espinho sob o ferrão. 
-
-[Ponto] 
-Id: cap-3-1-9
-Titulo: Tityus Silvestres
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Tityus Silvestres</i> 
-Imagem: /images/anima-peco/escorpiao/tityus-silvestres.png
-Alt: Imagem do escorpião Tityus Silvestres e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:
--Comprimento de 2,5 a 4,5 cm. Colorido geral marrom amarelado, com manchas em todo o corpo, pernas e palpos, com exceção do último segmento da cauda e do ferrão. Presença de um espinho sob o ferrão.
-
-[Ponto] 
-Id: cap-3-1-10
-Titulo: Jaguajir Agamemnon
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Jaguajir Agamemnon</i> 
-Imagem: /images/anima-peco/escorpiao/jaguajir-agamemnon.png
-Alt: Imagem do escorpião Jaguajir Agamemnon e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:
--De grande porte, medindo de 10 a 11 cm de comprimento. Colorido marrom escuro, com pernas amareladas e palpos amarelo-escuro. Presença de espinho sob o ferrão. 
-
-[Ponto] 
-Id: cap-3-1-11
-Titulo: Bothtiurus Araguayae
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Bothtiurus Araguayae</i> 
-Imagem: /images/anima-peco/escorpiao/bothriurus-araguayae.png
-Alt: Imagem do escorpião Bothtiurus Araguayae e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:
--De pequeno porte, com comprimento variando de 2,7 a 3,6 cm. Colorido geral marrom com discretas manchas escuras. Pernas, também com manchas. Ausência de espinho sob o ferrão. 
-
-[Ponto] 
-Id: cap-3-1-12
-Titulo: Escorpião da Caatinga
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Jaguajir Rochai</i> 
-Imagem: /images/anima-peco/escorpiao/escorpiao-da-caatinga.png
-Alt: Imagem do escorpião Escorpião da Caatinga e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:
--De 6 a 8 cm de comprimento. Colorido geral amarelo-palha, sem manchas. Presença de discreto espinho sob o ferrão, as vezes bastante reduzido. 
-
-[Ponto] 
-Id: cap-3-1-13
-Titulo: Thestylus aurantiurus
-Icone: /images/icones-custom/icones_escorpiao.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Thestylus Aurantiurus</i> 
-Imagem: /images/anima-peco/escorpiao/thestylus-aurantiurus.png
-Alt: Imagem do escorpião Thestylus aurantiurus e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:  
--De pequeno porte, medindo de 3,4 a 3,7 cm de comprimento. Colorido geral marrom escuro, quase preto. Ausência de espinho sob o ferrão 
-
-
-[Secao] 
+[Secao]
 Id: cap-3-2
-Titulo: Serpentes 
-Icone: /images/icones-custom/icones_serpente.svg 
-Texto: 
--As serpentes são repteis que estão presentes em diversos ambientes, sobretudo em áreas rurais. À medida que ocorrem desmatamentos, podem se aproximar e se adaptar ao meio modificado pelo homem, o que dificulta o seu controle. O crescimento desordenado das cidades muitas vezes não é acompanhado por uma infraestrutura de saneamento, resultando em acúmulo de lixo e proliferação de roedores. Esses acabam atraindo serpentes para áreas urbanas e aumento no número de acidentes. Os acidentes com serpentes de interesse médico no Brasil estão divididos em 4 grupos, dependendo da serpente causadora: acidente botrópico, causado pelas jararacas; acidente crotálico, causado pelas cascavéis; acidente laquético, causado pelas surucucus; e acidente elapídico, causado pelas corais-verdadeiras. Outras serpentes também podem causar acidentes, mas sem maior gravidade. 
-TituloLista: Prevenção 
-Lista: 
--Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais; 
--No amanhecer e no entardecer, evitar a aproximação de vegetação muito próxima ao chão, gramados ou até mesmo jardins, pois é nesse momento que serpentes estão em maior atividade; 
--Não montar acampamento próxima a áreas onde normalmente há roedores (plantações, pastos ou matos) e, por conseguinte, maior número de serpentes; 
--Evitar acúmulo de lixo ou entulho, de pedras, tijolos, telhas e madeiras, bem como não deixar mato alto ao redor das casas. Isso atrai e serve de abrigo para pequenos animais, que servem de alimentos às serpentes; 
--Serpentes se abrigam em locais quentes, escuros e úmidos. Deve-se ter cuidado ao mexer em pilhas de lenha, palhadas de feijão, milho ou cana, e ao revirar cupinzeiros. 
+Titulo: Componentes de Configuração Global
+Icone: fas fa-cog
 
-[Ponto] 
-Id: cap-3-2-1
-Titulo: Jararacas
-Icone: /images/icones-custom/icones_serpente.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Bothrops ou Bothrocophias</i> 
-Imagem: /images/anima-peco/serpente/jararacas.png
-Alt: Imagem de uma Jararacas e um mapa do Brasil mostrando a área de endemia da espécie
 Texto:
--São serpentes dos gêneros Bothrops ou Bothrocophias. São também conhecidas como jararacuçu, urutu, cruzeira, caiçaca, comboia, malha-de-sapo. É o grupo que causa maioria dos acidentes com serpentes no Brasil. São 29 espécies encontradas em todo o território nacional. De hábitos predominantemente crepusculares e noturnos, a maioria é terrestre, havendo algumas poucas espécies que vivem em árvores. As jararacas são caracterizadas por apresentar a cauda lisa e na grande maioria, os desenhos ao longo das laterais do corpo são em forma de um “V” invertido trapezoidal. Jararacas adultas podem variar entre 50 e 180 cm de comprimento, dependendo da espécie. 
+- Estes blocos devem aparecer no início do arquivo `.txt` e definem as configurações para o site inteiro.
 
-[Ponto] 
-Id: cap-3-2-2
-Titulo: Cascavel
-Icone: /images/icones-custom/icones_serpente.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Crotalus Durissus</i> 
-Imagem: /images/anima-peco/serpente/cascavel.png
-Alt: Imagem de uma Cascavel e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:  
--São identificadas pela presença de um guizo, chocalho ou maracá na cauda. Agrupa várias subespécies, pertencentes à espécie Crotalus durissus. Popularmente são também conhecidas por boicininga, maracambóia, maracá e outras denominações. São encontradas em campos abertos, áreas secas, arenosas e pedregosas e raramente na faixa litorânea. Não ocorrem em florestas fechadas e no Pantanal. O temor popular a essas serpentes se deve a crença da sua agressividade relacionada ao ruído produzido pelo seu chocalho. Entretanto, trata-se de serpentes pouco agressivas e seu comportamento de recuar, agrupar o corpo e produzir o ruído com o chocalho é uma ação puramente defensiva e territorial. 
+TituloQuadro: Exemplos de Blocos Globais
+IconeQuadro: fas fa-globe
+ListaQuadro:
+- `[Site]`: Configurações gerais (Nome, Descricao, Url).
+- `[Branding]`: Define os caminhos para logo, favicon e imagem de compartilhamento (OgImage).
+- `[SEO]`: Configurações de otimização de busca (Titulo, Descricao, AnalyticsId, Keywords).
+AltQuadro: Configurações globais necessárias no arquivo de texto.
 
-[Ponto] 
-Id: cap-3-2-3
-Titulo: Surucucu
-Icone: /images/icones-custom/icones_serpente.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Lachesis Muta</i> 
-Imagem: /images/anima-peco/serpente/surucucu.png
-Alt: Imagem de uma Sururucu e um mapa do Brasil mostrando a área de endemia da espécie
-Texto:  
--Ocorre somente uma espécie no Brasil, a Lachesis muta. A surucucu ou pico-de-jaca é a maior serpente peçonhenta das Américas, podendo chegar a 3,5 m de comprimento. As surucucus são serpentes extremamente temidas, podendo ser identificadas pelas características de sua cauda, que apresentam as últimas fileiras de escamas subcaudais eriçadas, semelhante a coroa de um abacaxi, e um espinho na ponta. Bem elevadas, suas escamas dorsais também são ligeiramente diferenciadas, lembrando a casca da fruta jaca. 
-
-[Ponto] 
-Id: cap-3-2-4
-Titulo: Coral Verdadeira
-Icone: /images/icones-custom/icones_serpente.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Família Elapidae</i> 
-Imagem: /images/anima-peco/serpente/coral-verdadeira.png
-Alt: Imagem de uma Coral Verdadeira e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:  
--As serpentes da Família Elapidae são conhecidas comumente como serpentes corais por apresentar uma coloração chamativa, de anéis corporais pretos e brancos intercalados, em sua maioria absoluta, por outro de cor vermelha, amarela ou alaranjada. Entretanto, existem espécies Amazônicas onde os anéis vermelhos não existem. São terrestres, vivendo enterradas sob o solo ou folhiços. Uma espécie apresenta adaptação aquática. Possuem porte variável, variando entre 25 e 150 cm. 
-
-[Secao] 
+[Secao]
 Id: cap-3-3
-Titulo: Aranhas 
-Icone: /images/icones-custom/icones_aranha.svg 
-Texto:
--Aranhas são animais invertebrados pertencentes à Classe Arachnida, assim como os escorpiões, e à Ordem Araneae. São caracterizadas por possuírem um exoesqueleto de quitina, onde a cabeça e o tórax são fundidos (cefalotórax) e de onde saem quatro pares de patas, um par de pedipalpos, que funcionam como órgão sensorial, e um par de quelíceras, onde fica situado o ferrão. As fiandeiras, órgão capaz de produzir a seda, estão situadas no final do abdômen. Quase todas as aranhas, com exceção de duas famílias, produzem e armazenam secreção nas suas glândulas de veneno. No Brasil há 3 gêneros de aranhas consideradas de importância médica. 
+Titulo: Componentes Visuais
+Icone: fas fa-object-group
 
-TituloLista: Prevenção
+Texto:
+- Estes blocos são usados para construir o conteúdo das páginas, dentro dos blocos de estrutura.
+
+TituloLista: Tipos de Blocos Visuais
 Lista:
--Manter jardins e quintais limpos. Evitar o acúmulo de entulhos, folhas secas, lixo doméstico, material de construção nas proximidades das casas; 
--Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas. Manter a grama aparada; 
--Limpar periodicamente os terrenos baldios vizinhos, pelo menos, numa faixa de um a dois metros junto das casas; 
--Sacudir roupas e sapatos antes de usá-los, pois as aranhas podem se esconder neles e picar ao serem comprimidos contra o corpo; 
--Usar calçados e luvas de raspas de couro; 
--Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e paredes, consertar rodapés despregados, colocar soleiras nas portas e telas nas janelas. 
--Usar telas em ralos do chão, pias ou tanques; 
--Combater a proliferação de insetos para evitar o aparecimento das aranhas que deles se alimentam; 
--Afastar as camas e berços das paredes. Evitar que roupas de cama e mosquiteiros encostem no chão. Inspecionar sapatos e tênis antes de calçá-los. 
-
-[Ponto] 
-Id: cap-3-3-1
-Titulo: Aranha Marrom
-Icone: /images/icones-custom/icones_aranha.svg 
-Texto:  
-- <b>Nome Científico:</b> <i>Laxosceles</i> 
-Imagem: /images/anima-peco/aranha/aranha-marrom.png
-Alt: Imagem de uma Aranha Marrom e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:  
--São aranhas do gênero Loxosceles e são chamadas de aranhas-violino. Não são agressivas, picam geralmente ao serem comprimidas contra o corpo. Possuem 1 cm de corpo e até 3 cm de comprimento total. Possuem hábitos noturnos, constroem teias irregulares, como “algodão esfiapado”. Escondem-se em telhas, tijolos, madeiras, atrás ou embaixo de móveis, quadros, rodapés, caixas ou objetos armazenados em depósitos, garagens, porões, e outros ambientes com pouca iluminação e movimentação. No Brasil existem cerca de 18 espécies de aranhas-marrom. 
-
-[Ponto] 
-Id: cap-3-3-2
-Titulo: Aranha Armadeira
-Icone: /images/icones-custom/icones_aranha.svg 
-Texto:  
-- <b>Nome Científico:</b> <i>Phoneutria</i> 
-Imagem: /images/anima-peco/aranha/aranha-armadeira.png
-Alt: Imagem de uma Aranha Armadeira e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:
--São aranhas do gênero Phoneutria. Bastante agressivas, assumem posição de defesa, podendo saltar até 40 cm de distância. O corpo pode atingir 4 cm, com 15 cm de envergadura. Elas são caçadoras, com atividade noturna. Abrigam-se sob troncos, palmeiras, bromélias e entre folhas de bananeira. Podem se alojar também em sapatos, atrás de móveis, cortinas, sob vasos, entulhos, materiais de construção, etc. Ocorrem 7 espécies no Brasil. 
--Ocorrem nas Américas, da Costa Rica até o norte da Argentina. No Brasil podem ser encontradas em todas as regiões. 
-
-[Ponto] 
-Id: cap-3-3-3
-Titulo: Viúva Negra
-Icone: /images/icones-custom/icones_aranha.svg 
-Texto:  
-- <b>Nome Científico:</b> <i>Latrodectus</i> 
-Imagem: /images/anima-peco/aranha/viuva_negra.png
-Alt: Imagem de uma Viúva Negra e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:  
--São do gênero Latrodectus. Não são agressivas. A fêmea pode chegar a 2 cm e o macho de 2 a 3 mm. Têm atividade noturna e hábito de viver em grupos. Fazem teias irregulares em arbustos, gramíneas, cascas de coco, canaletas de chuva ou sob pedras. São encontradas próximas ou dentro das casas, em ambientes sombreados, como frestas, sob cadeiras e mesas em jardins. No Brasil, ocorrem 3 espécies.
--São encontradas em todos os continentes, exceto o Antártico. Há notificações de acidentes com viúvas-negras em todos os estados brasileiros.
-
-[Secao] 
-Id: cap-3-4
-Titulo: Lagartas 
-Icone: /images/icones-custom/icones_lagarta.svg 
-Texto:
--A lagarta (taturana, marandová, mandorová, mondrová, ruga, oruga, bicho-peludo) é uma das fases do ciclo biológico de mariposas e borboletas (lepidópteros). Os acidentes provocados por lagartas, popularmente chamados de “queimaduras”, têm evolução benigna na maioria dos casos. As lagartas do gênero Lonomia são as únicas que têm relevância para a saúde pública, pois podem ocasionar acidentes graves ou mortes. A inoculação do veneno no organismo se dá por meio do contato das cerdas urticantes com a pele. 
-Somente a fase larval (lagartas) desses animais é capaz de produzir efeitos sobre o organismo; as demais (pupa, ovo e adulto) são inofensivas, exceto as mariposas fêmeas adultas do gênero Hylesia, que apresentam cerdas no abdômen. Em contato com a pele, essas cerdas podem causar dermatite 
-
-TituloLista: Prevenção 
-Lista: 
--Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos, ensinando-as a verificar a presença delas antes de brincar em jardins e pomares; 
--Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro para evitar o acidente. 
-
-[Ponto] 
-Id: cap-3-4-1
-Titulo: Taturana
-Icone: /images/icones-custom/icones_lagarta.svg 
-Texto:  
-- <b>Nome Científico:</b> <i>Lonomia</i> 
-Imagem: /images/anima-peco/lagarta/taturana.png
-Alt: Imagem de uma Taturana e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:
-- Grupos de Lonomia costumam viver em troncos de árvores frutíferas durante o dia. À noite sobem para as copas, onde se alimentam das folhas. Possuem o dorso de cor amarronzada, coberto por cerdas urticantes em forma de espinhos de cor verde, semelhantes a pequenos pinheiros. Alguns segmentos possuem uma coloração mais clara. As mariposas, fase adulta dessas lagartas, não causam maiores problemas. 
--Ocorrem 2 espécies do gênero Lonomia no Brasil, uma da região centro-sul e outra na região Norte. 
-
-[Secao] 
-Id: cap-3-5
-Titulo: Abelhas 
-Icone: /images/icones-custom/icones_abelha.svg 
-Texto: 
--Abelhas são insetos da ordem Hymenoptera, assim como as vespas e as formigas. Destacam-se os exemplares da espécie Apis mellifera (subfamília Apinae), chamadas abelha europeia e abelha africanizada. Esses himenópteros ferroam e deixam suas estruturas inoculadoras no acidentado. Os “aguilhões” (ferrões), que são ovipositores modificados em estrutura de defesa, possuem a ponta serrilhada. 
--Normalmente, depois das primeiras picadas, o enxame inteiro começa a atacar devido ao feromônio de alarme liberado pelas operárias que ferroaram inicialmente. 
-TituloLista: Prevenção 
-Lista:
--Não mexer em colmeias e vespeiros. Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção; 
--A remoção das colônias de abelhas situadas em lugares públicos ou residências deve ser efetuada por profissionais devidamente treinados e equipados, preferencialmente à noite ou ao entardecer, quando os insetos estão calmos; 
--Evite aproximar-se de colmeias de abelhas africanizadas sem estar com vestuário e equipamentos adequados (macacão, luvas, máscara, botas, fumigador etc.); 
--Barulhos, perfumes fortes, desodorantes, o próprio suor do corpo e cores escuras (principalmente preta e azul-marinho) desencadeiam o comportamento agressivo e, consequentemente, o ataque de abelhas. Sons de motores de aparelhos de jardinagem, por exemplo, exercem extrema irritação em abelhas. O mesmo ocorre com som de motores de popa. 
-
-[Ponto] 
-Id: cap-3-5-1
-Titulo: Abelha
-Icone: /images/icones-custom/icones_abelha.svg 
-Texto:  
-- <b>Nome Científico:</b> <i>Apis mellifera</i> 
-Imagem: /images/anima-peco/abelha/abelha.png
-Alt: Imagem de uma Abelha e um mapa do Brasil mostrando a área de endemia da espécie 
-Texto:
--Abelhas estão presentes em todo o território brasileiro. As regiões Sudeste e Nordeste são as que apresentam o maior número de notificações de acidentes. 
-
-[Secao] 
-Id: cap-3-6
-Titulo: Animais Aquáticos Peçonhentos- Cnidários 
-Icone: /images/icones-custom/icones_agua-viva.svg 
-Texto: 
--Cnidários (águas-vivas e caravelas) são animais de aspecto gelatinoso, de vida livre ou não, que apresentam tentáculos dotados de cnidócitos, células de defesa portadoras de nematocistos. Essas organelas apresentam em seu interior um filamento enrolado capaz de inocular toxinas. 
--No Brasil, existem quatro classes de cnidários associadas a acidentes com humanos: Anthozoa (anêmonas e corais, que são fixos ao substrato), Hydrozoa (caravelas típicas, com seu balão flutuador púrpura, e a pequena espécie Olindias sambaquiensis), Scyphozoa (principalmente a espécie Chrysaora lactea) e Cubozoa (as cubomedusas Tamoya haplonema e Chiropsalmus quadrumanus, que causam os acidentes mais graves e são facilmente identificáveis pelo corpo cuboide com quatro longos tentáculos). 
--Águas-vivas (ou medusas) e caravelas são animais aquáticos simples e de vida livre que pertencem ao Filo Cnidaria, assim como as anêmonas e corais. Estes animais possuem um complexo ciclo de vida, sendo as águas-vivas a forma adulta, e os pólipos uma das fases intermediárias. Caravelas, porém, são agrupamentos de pólipos, não sendo águas-vivas verdadeiras. 
-
-TituloLista: Prevenção
-Lista: 
--Quando massas populacionais desses animais chegam às praias em tempos de veraneio (blooms), os guarda-vidas podem alertar a população com cartazes ou proibir o banho de mar em certas áreas; 
--Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia; 
--Ouriços-do-mar são os animais que mais provocam acidentes em banhistas, mas a espécie predominante na costa brasileira não envenena, causando somente lesões traumáticas pelas espículas. Colônias de ouriços-do-mar são comuns no litoral, especialmente entre pedras e piscinas naturais, devendo ser feitas campanhas de alerta para os banhistas. 
-
-[Ponto] 
-Id: cap-3-6-1
-Titulo: Caravela Portuguesa
-Icone: /images/icones-custom/icones_agua-viva.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Hydrozoa</i> 
-Imagem: /images/anima-peco/cnidario/caravela-portuguesa.png
-Alt: Imagem de uma Caravela Portuguesa e um mapa do Brasil mostrando a área de endemia da espécie  
-Texto:  
--É um hidrozoário que provoca acidentes que podem ser graves principalmente nas Regiões Norte e Nordeste do Brasil. 
-
-
-[Ponto] 
-Id: cap-3-6-2
-Titulo: Olindias Sambaquiensis
-Icone: /images/icones-custom/icones_agua-viva.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Hydrozoa</i> 
-Imagem: /images/anima-peco/cnidario/olindias-sambaquiensis.png
-Alt: Imagem de uma Olindias Sambaquiensis e um mapa do Brasil mostrando a área de endemia da espécie  
-Texto:  
--Espécie de água-viva responsável por surtos de milhares de acidentes anuais na Região Sul do País. 
-
-[Secao] 
-Id: cap-3-7
-Titulo: Peixes Peçonhentos 
-Icone: /images/icones-custom/icones_arraia.svg
-Texto:
--O acidente provocado por peixes peçonhentos ou acantóxicos denomina-se ictismo. Peixe peçonhento ou acantóxico é aquele que possui glândulas epidérmicas de veneno associadas com esporões em nanadeiras e cauda. Há poucos estudos sobre os casos de ictismo no Brasil, embora existam aproximadamente 130 espécies de peixes que provocam acidentes entre os pescadores, mergulhadores e banhitas... 
-TituloLista: Prevenção 
-
-Lista:
--Ouriços-do-mar são os animais que mais provocam acidentes em banhistas, mas a espécie predominante na costa brasileira não envenena, causando somente lesões traumáticas pelas espículas. Colônias de ouriços-do-mar são comuns no litoral, especialmente entre pedras e piscinas naturais, devendo ser feitas campanhas de alerta para os banhistas; 
--Peixes peçonhentos (arraias, bagres, peixes-escorpião) causam acidentes em pescadores, sendo as campanhas dirigidas para este segmento da população, com bons resultados. Uma exceção são bagres pisados por banhistas nas praias. A prevenção de acidentes deve ser no sentido de alertar os banhistas sobre cuidados durante caminhadas na praia e aos pescadores durante a retirada desses peixes da rede ou do anzol; 
--Arraias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando atravessando correntes faz o peixe se afastar e evita acidentes. 
-
-
-[Ponto] 
-Id: cap-3-7-1
-Titulo: Bagres Marinhos e Fluviais (Mandis)
-Icone: /images/icones-custom/icones_arraia.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Ariidae e Pimelodidae</i> 
-Imagem: /images/anima-peco/peixe/bagre.png
-Alt: Imagem de um Bagre e um mapa do Brasil mostrando a área de endemia da espécie  
-Texto:
--Os bagres que mais causam envenenamentos são das famílias Ariidae (marinhos) e Pimelodidae (fluviais). Nos rios e lagos, as espécies mais importantes pertencem aos gêneros Pimelodus (mandis-amarelos, mandijubas) e Pimelodella (mandis-chorões), enquanto nos ambientes costeiros as espécies pertencentes aos gêneros Cathorops e Genidens (bagre-amarelo e bagre-urutu) merecem maior destaque. A maior parte das espécies de bagres e mandis contêm células glandulares sob o tegumento dos ferrões, por meio dos quais toxinas são inoculadas, provocando dor e necrose (neurotoxicidade e proteólise). 
-
-[Ponto] 
-Id: cap-3-7-2
-Titulo: Arraias
-Icone: /images/icones-custom/icones_arraia.svg
-Texto:  
-- <b>Nome Científico:</b> <i>Myliobatiformes</i> 
-Imagem: /images/anima-peco/peixe/arraia.png
-Alt: Imagem de uma Arraia e um mapa do Brasil mostrando a área de endemia da espécie  
-Texto:  
--As arraias são peixes cartilaginosos que possuem o corpo na forma oval ou elíptica, achatadas dorsoventralmente. Apenas as espécies pertencentes à ordem Myliobatiformes possuem de um a quatro ferrões na cauda, com bordas serrilhadas e recobertos por um epitélio glandular rico em células secretoras de toxinas, que se rompem quando em contato com a vítima. 
--No Brasil, as arraias que causam acidentes em ambiente costeiro pertencem às famílias Dasyatidae (arraias-prego ou arraias-lixa), Myliobatidae (arraias-chita ou arraias-pintadas) e Rhinopteridae (arraias-ticonhas). Já nos ambientes fluviais, estas pertencem à família Potamotrygonidae (arraias-de-fogo). 
-
+- `Texto:`: Para parágrafos, suportando formatação como <i>negrito</i> e <i>itálico<i>.
+- `Imagem:`: Para imagens individuais, sendo o campo `Alt:` (texto alternativo) obrigatório para acessibilidade.
+- `[Galeria]`: Para agrupar múltiplas imagens.
+- `TituloLista:` e `Lista:`: Para criar listas com marcadores.
+- `TituloQuadro:`: Para caixas coloridas de destaque (Quadro de Destaque).
+- `Aspas:`: Para citações.
 
 [Capitulo]
 Id: cap-4
-Titulo: Guia de Vigilância
-Icone: fas fa-book-medical
-Texto:
+Titulo: Processo de Cocriação
+Icone: fas fa-chalkboard-teacher
 
-[Secao] 
+Texto:
+- Para agilizar a estruturação do conteúdo, foi elaborada uma estratégia de oficina de cocriação que permite formar mais pessoas capacitadas a trabalhar com o framework.
+
+[Secao]
 Id: cap-4-1
-Titulo: Informações do guia de vigilância
-Icone: fas fa-book-medical
-Texto:
+Titulo: Fluxo de Trabalho Proposto
+Icone: fas fa-tasks
 
-[Ponto] 
-Id: cap-4-1-1
-Titulo: Guia de Acidentes Escorpiônicos 
-Icone: fas fa-book-medical
-Texto: 
--<h4>Escorpianismo</h4> 
--CID 10: T63.2 e X22 
--<b>Características Gerais</b>
--<b>Descrição</b> 
--Acidente causado pela inoculação de toxinas, por intermédio do aparelho inoculador (ferrão) de escorpiões, podendo determinar alterações locais e sistêmicas. 
-
-<h4>Agentes Causais</h4> 
-
-TituloLista: Os escorpiões de importância médica no Brasil pertencem ao gênero Tityus, com quatro espécies principais: 
-Lista: 
--T. serrulatus (escorpião-amarelo); 
--T. bahiensis (escorpião-marrom); 
--T. stigmurus (escorpião-amarelo do Nordeste); e T. obscurus (escorpião-preto da Amazônia). 
-
-Texto: 
--Podem ser encontrados em áreas secas, biotas úmidas, áreas costeiras e regiões urbanas. O hábito noturno é registrado para a maioria das espécies. Dentro do domicílio, podem se esconder em armários, calçados ou sob peças de roupas deixadas no chão, aumentando o risco de acidentes. 
--São animais carnívoros e alimentam-se principalmente de insetos, como grilos e baratas. Seus predadores incluem lacraias, aranhas, formigas, lagartos, serpentes, sapos, aves e alguns mamíferos. 
--São animais carnívoros e alimentam-se principalmente de insetos, como grilos e baratas. Seus predadores incluem lacraias, aranhas, formigas, lagartos, serpentes, sapos, aves e alguns mamíferos. 
-
-TituloLista:Manifestações Clínicas 
+TituloLista: Fases da Oficina de Cocriação
 Lista:
-- <b>Manifestações locais</b>: a dor (instalação imediata em praticamente todos os casos) é o principal sintoma, podendo se irradiar para o membro e ser acompanhada de parestesia, eritema e sudorese local. Em geral, o quadro mais intenso de dor ocorre nas primeiras horas após o acidente; 
-- <b>Manifestações sistêmicas</b>:s: após intervalo de minutos até poucas horas (duas a três), podem surgir, principalmente em crianças, os seguintes sintomas: sudorese profusa, agitação psicomotora, tremores, náuseas, vômitos, sialorréia, hipertensão ou hipotensão arterial, arritmia cardíaca, insuficiência cardíaca congestiva, edema pulmonar agudo e choque. A presença dessas manifestações indica a suspeita do diagnóstico de escorpionismo, mesmo na ausência de história de picada ou de identificação do animal. 
-
-Texto: 
--Apesar de a intensidade das manifestações clínicas depender da quantidade de peçonha inoculada, os adultos apresentam quadro local benigno, enquanto crianças constituem o grupo mais suscetível ao envenenamento sistêmico grave.  
-
--<h4>Diagnóstico</h4>
--É eminentemente clínico-epidemiológico, não sendo empregado exame laboratorial de rotina para confirmação do tipo de veneno circulante. 
--Alguns exames complementares são úteis para auxílio no diagnóstico e acompanhamento de pacientes com manifestações sistêmicas (Quadro 1). 
-
-
-TituloQuadro: Quadro 1 – Exames complementares para o diagnóstico e acompanhamento de vítimas de escorpionismo com manifestações sistêmicas. 
-TextoQuadro:
-- <b>Exame:</b> Eletrocardiograma 
-- <b>Alterações:</b> 
-- Taqui ou bradicardia sinusal, extrassístoles ventriculares, distúrbios na repolarização ventricular, presença de ondas U proeminentes, alterações semelhantes às observadas no infarto agudo do miocárdio e bloqueio na condução ventricular.
-
--<hr>
-
-- <b>Exame:</b>Radiografia de torax 
-- <b>Alterações:</b>
-- Aumento da área cardíaca e sinais de edema pulmonar agudo 
-
--<hr>
-
-- <b>Exame:</b> Ecocardiografia 
-- <b>Alterações:</b>
-ListaQuadro:
-- Hipocinesia do septo interventricular e de parede, às vezes associada a regurgitação mitral 
-- Creatinofosfoquinase (CPK) e sua fração MB elevadas, hiperglicemia, hiperamilasemia, hipopotassemia e hiponatremia 
-
-Texto: 
-<h4>Diagnóstico diferencial</h4>
--Quando não há histórico de picada e/ou identificação do agente causal, o diagnóstico diferencial deve ser feito com acidente por aranha do gênero Phoneutria (aranha-armadeira), que provoca quadro local e sistêmico semelhante ao do escorpionismo. 
--<b>Tratamento</b> 
--Na maioria dos casos, onde há somente quadro local, o tratamento é sintomático e consiste no alívio da dor por infiltração de anestésico sem vasoconstritor, como lidocaína 2%, ou analgésico sistêmico, como dipirona 10 mg/kg. 
--O tratamento específico consiste na administração do soro antiescorpiônico (SAEsc) ou soro antiaracnídico (Loxosceles, Phoneutria, Tityus) (SAAr) aos pacientes clinicamente classificados como moderados ou graves (Quadro 2). Em acidentes escorpiônicos, deve-se utilizar prioritariamente o SAEsc. O SAAr é indicado em casos de impossibilidade de diferenciação entre os acidentes com aranhas do gênero Phoneutria e escorpiões do gênero Tityus, ou em situação de falta do SAEsc. 
-
-TituloQuadro: Quadro 2 – Número de ampolas de soro antiescorpiônico ou antiaracnídico (Loxosceles, Pheneutria, Tityus) específico de acordo com a gravidade do acidente.
-TextoQuadro: 
-- <b>Antiveneno:</b> -SAEsca, SAArb
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> Dor e parestesia locais c 
-- <b>Nº de ampolas:</b> -
-
-- <hr>
-
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> Dor local intensa associada a uma ou mais manifestações (náuseas, vômitos, sudorese, sialorreia, agitação, taquipneia e taquicardia) 
-- <b>Nº de ampolas:</b> 2 a 3
-
-- <hr>
-
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> Além das manifestações clínicas citadas na forma moderada, há presença de uma ou mais das seguintes manifestações: vômitos profusos e incoercíveis, sudorese profusa, sialorreia intensa, prostração, convulsão, coma, bradicardia, insuficiência cardíaca, edema pulmonar agudo e choque  
-- <b>Nº de ampolas:</b> 4 a 6
-
-FonteQuadro:
-- Fonte: Adaptado do Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos (2001). 
-- a - SAEsc = Soro antiescorpiônico.
-- b - SAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus). 
-- c - Tempo de observação das crianças picadas: 6 a 12 horas.
-
-Texto:
--No escorpionismo, o tempo entre o acidente e o início de manifestações sistêmicas graves é relativamente mais curto do que nos acidentes ofídicos. Desse modo, em especial quanto às crianças, o diagnóstico e o tratamento oportunos são cruciais na reversão do quadro de envenenamento, sendo o suporte às condições vitais do acidentado indispensáveis para o sucesso do tratamento. 
--Devido à natureza heteróloga, a administração dos antivenenos pode causar reações adversas precoces ou tardias. No entanto, testes de sensibilidade cutânea não são recomendados, pois, além de terem baixo valor preditivo, retardam o início da soroterapia. 
--Para mais informações, consultar o Manual de Vigilância Epidemiológica de Eventos Adversos Pós-vacinação (2021). 
-
-
-[Ponto] 
-Id: cap-4-1-2
-Titulo: Guia de Acidentes Ofídicos 
-Icone: /images/icones-custom/icones_serpente.svg 
-Texto: 
-- <h4>Acidentes Ofídicos</h4> 
-- CID 10: T63.0 e X20 
-- <b>Caracteristicas Gerais</b> 
-- <b>Descrição</b> 
-- Acidente causado pela mordedura de serpente peçonhenta, com ou sem envenenamento, utilizando as presas inoculadoras de peçonha, podendo determinar alterações locais (na região da picada) e sistêmicas. 
-
--<h4>Agentes causais</h4> 
-- Os acidentes por serpentes de importância médica no Brasil são divididos em quatro tipos: 
-
-Lista:  
--Botrópico – causado por serpentes dos gêneros <i>Bothrops</i> e <i>Bothrocophias</i> (jararaca, jararacuçu, urutu, cruzeira, caissaca). É o de maior importância e distribuição dentre os acidentes ofídicos no Brasil; 
--Crotálico – ocasionado por serpentes do gênero <i>Crotalus</i> (cascavel). No país é representado apenas pela espécie Crotalus <i>durissus</i>; 
--Laquético – provocado por serpentes do gênero <i>Lachesis</i> (surucucu-pico-de-jaca, surucucu-de-fogo, surucutinga). No país é causado somente pela espécie <i>Lachesis muta</i>; 
--Elapídico – causado por serpentes dos gêneros <i>Micrurus</i> e <i>Leptomicrurus</i>. O gênero <i>Micrurus</i> (coral-verdadeira) é o principal representante de importância médica da família Elapidae no Brasil. 
- 
-Texto: 
--Diversos outros gêneros de serpentes de menor importância em saúde (que causam acidentes de menor gravidade) são encontrados no Brasil, sendo também causas comuns de acidentes: Phylodrias (cobra-verde, cobra-cipó), Clelia (muçurana, cobra-preta), Oxyrhopus (falsa-coral), Waglerophis (boipeva) e Helicops (cobra-d’água). Acidentes causados por serpentes da família Boidae, como a sucuri e a jiboia, não causam envenenamento. 
--<h4>Manifestações Clínicas</h4> 
-
-TítuloLista: Acidente botrópico 
-Lista: 
--<b>Manifestações locais</b>: dor, edema e equimose na região da picada (pode progredir ao longo do membro acometido). As marcas de picada e sangramento nem sempre são visíveis nos pontos de introdução das presas. Bolhas com conteúdo seroso ou sero-hemorrágico podem surgir e originar áreas de necrose, que, juntamente com infecção secundária, constituem as principais complicações locais e podem levar à amputação e/ou déficit funcional do membro. 
--<b>Manifestações sistêmicas</b>: sangramentos em pele e mucosas são comuns (gengivorragia, equimoses a distância do local da picada); hematúria, hematêmese e hemorragia em outras cavidades. Hipotensão pode ser decorrente de sequestro de líquido no membro picado ou hipovolemia consequente a sangramentos, que podem contribuir para o desenvolvimento de insuficiência renal aguda. 
-
-Texto:
-- <h4>Acidente Laquético</h4> 
-- As manifestações locais e sistêmicas são indistinguíveis do quadro botrópico. A diferenciação clínica se faz quando, nos acidentes laquéticos, estão presentes alterações vagais (náuseas, vômitos, cólicas abdominais, diarreia, hipotensão, choque). 
-
-TituloLista: Acidente Crotálico 
-Lista:
--<b>Manifestações locais</b>: não se evidenciam alterações significativas. Dor e edema são usualmente discretos e restritos ao redor da picada. Eritema e parestesia são comuns. 
--<b>Manifestações sistêmicas</b>: manifestações neuroparalíticas com progressão crânio-caudal, iniciando-se por ptose palpebral, turvação visual e oftalmoplegia. Distúrbios de olfato e paladar, ptose mandibular e sialorreia podem ocorrer com o passar das horas. Raramente, a musculatura da caixa torácica é acometida, a qual ocasiona insuficiência respiratória aguda. Essas manifestações neurotóxicas regridem lentamente, porém são reversíveis. Também raramente pode haver gengivorragia e outros sangramentos discretos. Progressivamente, surgem mialgia generalizada e escurecimento da cor da urina (cor de Coca-Cola ou de chá preto). A injúria renal aguda é a principal complicação e causa de óbito. 
-
-TítuloLista: Acidente Elapídico
-Lista:
--<b>Manifestações locais</b>: dor e parestesia na região da picada são discretos, não havendo lesões evidentes. 
--<b>Manifestações sistêmicas</b>: fácies miastênica ou neurotóxica (comum ao acidente crotálico). As possíveis complicações são decorrentes da progressão da paralisia da face para músculos respiratórios. 
-
-TítuloLista: Acidentes por outras serpentes 
-Lista:
--A maioria das picadas causa apenas traumatismo local. Nos acidentes por Phylodrias e Clelia pode haver manifestações não graves na região da picada (edema, dor e equimose). 
-
-Texto:
-- <h4>Diagnóstico</h4> 
-- É eminentemente clínico-epidemiológico, não sendo empregado, na rotina clínica, exame laboratorial para confirmação do tipo de peçonha circulante. 
-- Nos acidentes botrópicos, laquéticos e crotálicos, exames de coagulação devem ser realizados para confirmação diagnóstica e avaliação da eficácia da soroterapia. 
- 
-- <h4>Diagnóstico Diferencial</h4> 
--Para as áreas onde há superposição na distribuição geográfica de serpentes do grupo Bothrops e do gênero Lachesis, o diagnóstico diferencial somente é possível com a identificação do animal ou, no caso de acidente laquético, pela possibilidade de desenvolvimento de manifestações vagais. 
-
--<h4>Tratamento</h4> 
--O tratamento é feito com a aplicação do antiveneno (soro) específico para cada tipo de acidente, de acordo com a gravidade do envenenamento (Quadro 1). 
--A administração de antivenenos deve seguir as orientações descritas no tópico 6.3 da Parte III e nos Quadros 4, 5 e 6 da Parte V do Manual de Normas e Procedimentos para Vacinação (2014). 
-
-TituloQuadro: Quadro 1 – Número de ampolas de soro antiofídico (botrópico, laquético, crotálico e elapídico) conforme a gravidade do 
-TextoQuadro:
-- <h4>Soro Botrópico</h4> 
-- <b>Antiveneno:</b> SABrB, SABL, SABCi, SABCd
-- <b>Leve:</b> Quadro local discreto, sangramento discreto em pele ou mucosas; pode haver aumento discreto no tempo de coagulação. 
-- <b>Número de ampolas:</b> 2 a 4
-- <b>Moderado:</b> Edema e sangramento evidentes, comprometimento do estado geral; pode haver distúrbio na coagulação. 
-- <b>Número de ampolas:</b> 4 a 8 
-- <b>Grave:</b> Alterações locais intensas, hemorragia grave, hipotensão/choque, insuficiência renal; pode haver distúrbio na coagulação. 
-- <b>Número de ampolas:</b> 12 
-
-- <hr>
-
-- <h4>Soro Laquético</h4> 
-- <b>Antiveneno:</b> SABL 
-- <b>Classificação clínica:</b>  
-- <b>Moderado:</b> Quadro local presente; pode haver sangramentos sem manifestações vagais. 
-- <b>Número de ampolas:</b> 10
-- <b>Classificação clínica:</b>  
-- <b>Grave</b>: Quadro local intenso, hemorragia intensa, manifestações vagais. 
-- <b>Número de ampolas:</b> 20
-
-- <hr>
-
-- <h4>Soro Crotálico</h4> 
-- <b>Antiveneno:</b> SACrB, SABC
-- <b>Classificação clínica:</b> 
-- <b>Leve:</b> Alterações neuromusculares discretas, sem mialgia, escurecimento da urina ou oligúria. 
-- <b>Número de ampolas:</b> 5
-- <b>Classificação clínica:</b> 
-- <b>Moderado:</b> Alterações neuromusculares, mioglobina urinária escura discretas. 
-- <b>Número de ampolas:</b> 10
-- <b>Classificação clínica:</b> 
-- <b>Grave:</b> Alterações neuromusculares marcantes, mioglobinúria intensa, oligúria. 
-- <b>Número de ampolas:</b> 20 
-
-- <hr>
-
-- <h4>Soro Elapídico</h4> 
-- <b>Antiveneno:</b> SAElaF 
-- <b>Classificação clínica:</b> 
-- Considerar todos os casos potencialmente graves pelo risco de insuficiência respiratória. 
-- <b>Número de ampolas:</b> 20 
-
-FonteQuadro:  
-- Fonte: Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024. 
-- a - Devido à potencial gravidade do acidente laquético (Caixa de texto: acidente causado por surucucus, serpente do gênero Lachesis), são considerados clinicamente moderados ou graves, não havendo casos leves. 
-- b - SABr = Soro antibotrópico (pentavalente);
-- c - SABL = Soro antibotrópico (pentavalente) e antilaquético; 
-- d - SABC = Soro antibotrópico (pentavalente) e anticrotálico; 
-- e - SACr = Soro anticrotálico; 
-- f - SAEla = Soro antielapídico (bivalente). 
-
-[Ponto] 
-Id: cap-4-1-3
-Titulo: Guia de Acidentes por Aranhas
-Icone: /images/icones-custom/icones_aranha.svg
-Texto:
-- <h4>Acidentes por Aranhas</h4> 
-- CID 10: T63.3 e X21 
-- <b>Caracteristicas Gerais</b> 
-- <b>Descrição</b> 
--Acidente causado pela inoculação de toxinas, por intermédio do aparelho inoculador (quelíceras) de aranhas, podendo determinar alterações locais e sistêmicas. 
-
-- <h4>Agentes causais</h4> 
-
-TituloLista: As aranhas de interesse médico no Brasil são representadas pelos gêneros: 
-Lista:
-- Loxosceles (aranha-marrom): podem atingir 1 cm de corpo e até 4 cm de envergadura de pernas. Constroem teias irregulares em fendas de barrancos, sob cascas de árvores, telhas e tijolos, atrás de quadros e móveis e em vestimentas, geralmente ao abrigo da luz. Não são agressivas e picam, em especial, quando comprimidas contra o corpo. As principais causadoras de acidentes são: L. intermedia, L. laeta e L. gaucho; 
-- Phoneutria (aranha-armadeira, aranha-macaca, aranha-da-banana): atingem 3 a 4 cm de corpo e até 15 cm de envergadura de pernas. Não constroem teia geométrica e são de hábito predominantemente noturno. Os acidentes ocorrem, frequentemente, dentro das residências, ao se calçar sapatos e botas ou manusear materiais de construção, entulho ou lenha. No Brasil, ocorrem as espécies: P. nigriventer, P. bahiensis, P. keyserlingi, P. fera, P. reidyi, P. boliviensis, P. pertyi e P. eickstedtae; 
-- Latrodectus (viúva-negra): constroem teias irregulares entre vegetações arbustivas e gramíneas, podendo apresentar hábitos domiciliares e peridomiciliares. Somente as fêmeas, que apresentam corpo de 1 cm de comprimento e até 3 cm de envergadura de pernas, são causadoras de acidentes, que ocorrem normalmente quando são comprimidas contra o corpo. No Brasil, até o momento são conhecidas duas espécies: L. geometricus e L. curacaviensis (ou L. gr. mactans). 
-
-Texto: 
-- Outras aranhas comuns no peridomicílio, como as representantes da família Lycosidae (aranha-de-grama, aranha-de-jardim) e as caranguejeiras, não representam um problema de saúde pública. Eventualmente podem ocasionar acidente com picada dolorosa, porém sem potencial de repercussão sistêmica de importância. 
-
-- <h4>Manifestações Clínicas<h4>
- 
-TituloLista: Loxoscelismo
-Lista:
-- <b>Manifestações locais</b>: picada, usualmente pouco dolorosa, que pode não ser percebida. Após algumas horas: dor, eritema e edema na região da picada; equimose central e áreas de palidez (placa marmórea). Eventualmente, bolhas com conteúdo sero-hemorrágico; área endurecida à palpação. A lesão cutânea pode evoluir para necrose seca e úlcera; 
-- <b>Manifestações sistêmicas</b>: queixas inespecíficas (mal-estar, cefaleia, febre, exantema). A presença de hemólise intravascular caracteriza a chamada forma cutâneo-hemolítica (cutâneo-visceral) do loxoscelismo, observada na minoria dos casos, em geral nas primeiras 72 horas após a picada. Os casos graves podem evoluir para insuficiência renal aguda. 
-
-TituloLista: Foneutrismo
-Lista: 
-- <b>Manifestações locais</b>: dor irradiada e de início imediato (sintoma mais característico), que pode ser bastante intensa nas primeiras 3 a 4 horas após a picada; o quadro pode ser acompanhado por edema e sudorese no local e parestesia ao longo do membro. As marcas dos pontos de inoculação podem ou não serem visualizadas; 
-- <b>Manifestações sistêmicas</b>: associados ao quadro local, os pacientes podem apresentar taquicardia, hipertensão arterial, agitação psicomotora e vômitos. Crianças podem apresentar manifestações graves, como sudorese profusa, sialorreia, priapismo, hipotensão, choque e edema pulmonar agudo, que ocasionalmente podem evoluir para óbito. 
-
-TituloLista: Latrodectismo 
-Lista: 
-- <b>Manifestações locais</b>: dor local de pequena intensidade, que evolui com sensação de queimação; pápula eritematosa e sudorese localizada; 
-- <b>Manifestações sistêmicas</b>:são frequentemente alterações motoras (dor irradiada; contrações espasmódicas dos membros inferiores; contraturas musculares intermitentes; tremores; dor com rigidez abdominal, que pode simular abdome agudo) e fácies latrodectísmica (contratura facial e trismo dos masseteres). Manifestações menos frequentes: opressão precordial, taquicardia e hipertensão arterial, náuseas, vômitos, sialorreia e priapismo.  
-
-Texto:
-- <h4>Diagnóstico</h4> 
-- É eminentemente clínico-epidemiológico, não sendo empregado na rotina hospitalar exame laboratorial para confirmação do tipo de veneno circulante. 
-- Na forma cutâneo-hemolítica do loxoscelismo, as alterações laboratoriais podem ser subclínicas, com anemia aguda e hiperbilirrubinemia indireta. Elevação dos níveis séricos de ureia e creatinina é observada somente quando há insuficiência renal aguda. 
-- No latrodectismo, as alterações laboratoriais são inespecíficas. São descritos distúrbios hematológicos (leucocitose, linfopenia), bioquímicos (hiperglicemia, hiperfosfatemia), do sedimento urinário (albuminúria, hematúria, leucocitúria) e eletrocardiográficos (fibrilação atrial, bloqueios, diminuição de amplitude do QRS e da onda T, inversão da onda T, alterações do segmento ST e prolongamento do intervalo QT). 
-- As alterações laboratoriais do foneutrismo são semelhantes às do escorpionismo, notadamente aquelas decorrentes de comprometimento cardiovascular. 
-
-- <h4>Diagnóstico diferencial</h4> 
-- Os quadros de dor local observados nos acidentes por aranha Phoneutria e escorpiônicos são indistinguíveis. Nesses casos, mesmo que o agente não seja identificado, é realizado o tratamento sintomático e, se houver indicação de soroterapia, deve ser utilizado o SAAr. 
-
-- <h4>Tratamento</h4> 
-- <b>Loxoscelismo</b> 
-- O tratamento soroterápico é indicado em pacientes classificados clinicamente como moderados ou graves (Quadro 1). 
-- A administração dos antivenenos deve ser feita por via intravenosa, conforme descrito para os soros antiofídicos, devendo ser tomado cuidados perante a possibilidade de ocorrência de reações adversas. 
-
-- <b>Foneutrismo</b> 
-- Tratamento sintomático: compressa morna no local da picada e analgésico sistêmico; infiltração anestésica local ou troncular sem vasoconstritor, como lidocaína 2%. Havendo recorrência da dor, pode ser necessária nova infiltração, em geral, em intervalos de 60 minutos. Caso não haja resposta satisfatória ao anestésico, recomenda-se o uso de meperidina 50-100 mg para adultos ou 1 mg/kg para crianças, por via intramuscular. 
-- A soroterapia tem indicação restrita, conforme a gravidade do acidente, sendo utilizado o SAAr (Quadro 1). 
-
-<h4>Latrodectismo</h4> 
-
-TituloLista: Tratamento sintomático e de suporte: 
-Lista:
-- Antissepsia local; 
-- Aplicação de gelo, inicialmente, ou compressa de água morna, posteriormente, no local da picada; 
-- Benzodiazepínicos do tipo Diazepan: 5 a 10 mg para adultos e 1 a 2 mg/dose para crianças, intravenoso, de 4 em 4 horas, se necessário; 
-- Gluconato de cálcio 10%: 10 a 20 mL para adultos e 1 mg/kg para crianças, intravenoso lentamente, de 4 em 4 horas, se necessário; 
-- Clorpromazina: 25 a 50 mg para adultos e 0,55 mg/kg/dose para crianças, intravenoso, de 8 em 8 horas, se necessário; 
-- Analgésicos, se necessário; 
-- Outros medicamentos: morfina, prostigmina, fenobarbital e fenitoína; 
-- Observação mínima de 24 horas. 
-
-
-TituloQuadro: Quadro 1 - Número de ampolas de soro antiaracnídico (Phoneutria, Loxosceles e Tityus) ou antiloxoscélico indicado para cada tipo e gravidade do acidente 
-
-TextoQuadro:
-- <h4>Fonêutrico</h4> 
-- <b>Antiveneno:</b> SAArA
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> Dor local, edema, eritema, sudorese, piloereção.
-- <b>Número de ampolas:</b> 0
-- <b>Classificação clínica:</b>
-- <b>Moderado</b>: Dor local intensa, sudorese, vômitos ocasionais, agitação psicomotora, hipertensão arterial. 
-- <b>Número de ampolas:</b> 2 a 4
-- <b>Classificação clínica:</b>
-- <b>Grave</b>: Sudorese profusa, sialorreia, vômitos profusos, priapismo, choque, edema pulmonar agudo. 
-- <b>Número de ampolas:</b> 5 a 10
-
-- <hr>
- 
-- <h4>Loxoscélico</h4>  
-- <b>Antiveneno:</b> SALoxb, SAAr
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> Aranha identificada, lesão característica, ausência de comprometimento sistêmico. 
-- <b>Número de ampolas:</b> -
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> independentemente da identificação do agente, lesão sugestiva ou característica, manifestações sistêmicas inespecíficas (exantema, febre), ausência de hemólise. 
-- <b>Número de ampolas:</b> 5
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> lesão característica, manifestações clínicas e/ou evidências laboratoriais de hemólise intravascular. 
-- <b>Número de ampolas:</b> 10
-
-FonteQuadro: 
-- Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024. 
-- a - SAAr = Soro antiaracnídico (Phoneutria, Loxosceles e Tityus). 
-- b - SALox = Soro antiloxoscélico (trivalente). 
-- c - Recomenda-se a associação com prednisona: em adultos, 40 mg/dia; e em crianças, 1 mg/kg/dia, durante 5 dias. 
-
-Texto: 
-- Em acidentes loxoscélicos, deve-se utilizar prioritariamente o soro antiloxoscélico (trivalente) (SALox). O SAAr é indicado em situação de falta do SALox. 
-- Devido à natureza heteróloga, a administração dos antivenenos pode causar reações adversas precoces ou tardias. No entanto, testes de sensibilidade cutânea não são recomendados, pois, além de terem baixo valor preditivo, retardam o início da soroterapia. 
-- Para mais informações, consultar o Manual de Vigilância Epidemiológica de Eventos Adversos Pós-vacinação (2021). 
-
- 
-[Ponto] 
-Id: cap-4-1-4
-Titulo: Guia de Acidentes por Lonomia e outras lagartas
-Icone: /images/icones-custom/icones_lagarta.svg 
-Texto:
-- <h4>Guia de Acidentes por Lomia e outras lagartas</h4> 
-- CID 10: T63.4 e X25  
-- <b>Caracteristicas Gerais</b>  
-- <b>Descrição</b> 
-- Acidente causado pela penetração de cerdas de lagartas (larvas de lepidópteros) na pele, ocorrendo a inoculação de toxinas que podem determinar alterações locais e, nos envenenamentos pelo gênero Lonomia, manifestações sistêmicas.  
-
-- <h4>Agentes causais</h4> 
-- As principais famílias de lepidópteros causadoras de acidentes são a Megalopygidae e a Saturniidae. Os representantes da família Megalopygidae (megalopigídeos), conhecidos como “lagartas cabeludas”, apresentam cerdas pontiagudas, curtas e que contêm glândulas de veneno, entremeadas por outras longas, coloridas e inofensivas. Já as lagartas da família Saturniidae (saturnídeos), conhecidas como “lagartas espinhudas”, têm cerdas semelhantes a “espinhos”, ramificadas e pontiagudas, de aspecto arbóreo, com tonalidades, em especial, esverdeadas. Nessa família se inclui o gênero Lonomia. 
-- As lagartas do gênero Lonomia apresentam toxinas capazes de provocar envenenamentos moderados ou graves. Há duas espécies descritas para o Brasil: L. obliqua e L. achelous, esta última encontrada principalmente na região Norte. O gênero é o único, até o momento, responsável por manifestações sistêmicas caracterizadas por quadros hemorrágicos. São conhecidas por diversos nomes populares, entre eles taturana, oruga e ruga. 
-- Alimentam-se durante a noite, permanecendo nos troncos das árvores durante o dia. Os megalopigídeos são solitários, enquanto os saturnídeos têm hábitos gregários, fazendo com que acidentes ocorram com várias lagartas. 
-
-- <h4>Manifestações Clínicas</h4> 
-
-Lista: 
-- <b>Manifestações locais</b>: dor imediata (queimação), irradiada para o membro, com área de eritema e edema na região do contato. Podem-se evidenciar lesões puntiformes eritematosas nos pontos de inoculação das cerdas e adenomegalia regional dolorosa. Bolhas e necrose cutânea superficial são raras. Os sintomas normalmente regridem em 24 horas, sem maiores complicações. 
-- <b>Manifestações sistêmicas</b>: somente observadas nos acidentes por Lonomia. Instalam-se algumas horas após o acidente, mesmo depois da regressão do quadro local. Presença de queixas inespecíficas (cefaleia, mal-estar, náuseas e dor abdominal), que muitas vezes estão associadas ou antecedem manifestações hemorrágicas (gengivorragia, equimoses espontâneas ou traumáticas, epistaxe). Hematúria, hematêmese e hemoptise podem indicar maior gravidade. Insuficiência renal aguda e hemorragia intracraniana têm sido associadas a óbitos. 
-
-Texto: 
-
-- <h4>Diagnóstico</h4> 
--É eminentemente clínico-epidemiológico, não sendo empregado na rotina hospitalar exame laboratorial para confirmação do tipo de veneno circulante. 
--Na forma cutâneo-hemolítica do loxoscelismo, as alterações laboratoriais podem ser subclínicas, com anemia aguda e hiperbilirrubinemia indireta. Elevação dos níveis séricos de ureia e creatinina é observada somente quando há insuficiência renal aguda. 
--No latrodectismo, as alterações laboratoriais são inespecíficas. São descritos distúrbios hematológicos (leucocitose, linfopenia), bioquímicos (hiperglicemia, hiperfosfatemia), do sedimento urinário (albuminúria, hematúria, leucocitúria) e eletrocardiográficos (fibrilação atrial, bloqueios, diminuição de amplitude do QRS e da onda T, inversão da onda T, alterações do segmento ST e prolongamento do intervalo QT). 
--As alterações laboratoriais do foneutrismo são semelhantes às do escorpionismo, notadamente aquelas decorrentes de comprometimento cardiovascular. 
- 
-- <h4>Diagnóstico Diferencial</h4> 
- - Se o agente causal não for identificado e houver somente manifestações locais, não é possível fazer o diagnóstico diferencial de acidente por Lonomia e outros lepidópteros. 
-
-- <h4>Diagnóstico Diferencial</h4> 
-- Se o agente causal não for identificado e houver somente manifestações locais, não é possível fazer o diagnóstico diferencial de acidente por Lonomia e outros lepidópteros. 
-
--<h4>Tratamento</h4> 
--O tratamento do quadro local é realizado com medidas sintomáticas: lavagem e compressas na região com água fria ou gelada, analgésicos e anti-histamínicos sistêmicos e infiltração local com anestésico do tipo lidocaína 2% sem vasoconstritor. 
--Nos acidentes com manifestações hemorrágicas, o paciente deve ser mantido em repouso, evitando-se intervenções traumáticas, como injeções intramusculares, punções e manipulações cirúrgicas até a normalização da coagulopatia. 
--O tratamento soroterápico é indicado em pacientes classificados clinicamente como moderados ou graves (Quadro 1). 
-
-
-TituloQuadro: Quadro 1 – Número de ampolas de soro antiaracnídico (Phoneutria, Loxosceles e Tityus) ou antiloxoscélico indicado para cada tipo e gravidade do acidente.
-TextoQuadro:
-- <h4>Soro Fonêutico</h4>
-- <b>Antiveneno:</b> SAAra
-- <b>Leve:</b> Dor local, edema, eritema, sudorese, piloereção.
-- <b>Número de ampolas:</b> -
-- <b>Moderado:</b> Dor local intensa, sudorese, vômitos ocasionais, hipertensão arterial.
-- <b>Número de ampolas:</b> 2 a 4
-- <b>Grave:</b> Sudorese profusa, sialorreia, vômitos profusos, priapismo, choque, edema pulmonar agudo.
-- <b>Número de ampolas:</b> 5 a 10
-
-- <hr>
-
-- <h4>Soro Loxoscélico</h4>
-- <b>Antiveneno:</b> SALox, SAAr
-- <b>Leve:</b> Aranha identificada, lesão incaracterística, ausência de comprometimento sistêmico.
-- <b>Número de ampolas:</b> -
-- <b>Moderado:</b> Lesão sugestiva ou característica, manifestações sistêmicas inespecíficas (exantema, febre), ausência de hemólise.
-- <b>Número de ampolas:</b> 5
-- <b>Grave:</b> Lesão característica, manifestações clínicas e laboratoriais de hemólise intravascular.
-- <b>Número de ampolas:</b> 10 c
-
-FonteQuadro:
-- Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024.
-- a - SALox = Soro antiloxoscélico;
-- b - SAAr = Soro antiaracnídico;
-- c - Em casos graves de loxoscelismo, recomenda-se dose máxima de 10 ampolas.
-
-Texto: 
-- Se um paciente entrar em contato com lagarta, mas não apresentar sangramento ou alteração na coagulação, recomenda-se observação clínica e controle laboratorial durante as primeiras 24 horas após o acidente. Se nesse período surgir quadro hemorrágico e/ou alteração da coagulação, é indicada a soroterapia específica. 
-- Devido à natureza heteróloga, a administração dos antivenenos pode causar reações adversas precoces ou tardias. No entanto, testes de sensibilidade cutânea não são recomendados, pois, além de terem baixo valor preditivo, retardam o início da soroterapia. 
-- Para mais informações, consultar o Manual de Vigilância Epidemiológica de Eventos Adversos Pós-vacinação (2021). 
-
-[Ponto] 
-Id: cap-4-1-5
-Titulo: Guia de Acidentes por himenópteros (abelhas, vespas e formigas)
-Icone: /images/icones-custom/icones_abelha.svg 
-Texto:
-- <h4>Guia de Acidentes por himenópteros (abelhas, vespas e formigas)</h4>
-- CID 10: T63.4 e  X23 
-- <b>Caracteristicas Gerais</b> 
-- <b>Descrição</b> 
-- Acidente causado pela inoculação de toxinas por meio de aparelho inoculador (ferrão) de insetos da ordem Hymenoptera (formigas, abelhas, vespas e marimbondos), podendo determinar reações locais e sistêmicas alérgicas e/ou tóxicas.  
-
-- <h4>Agentes causais</h4> 
-
-- A ordem Hymenoptera compreende os insetos detentores de aparelhos inoculadores de veneno localizados no ápice do abdômen das fêmeas. Os envenenamentos podem ocorrer porque muitos desses insetos são sociais, podendo formar colônias com muitos indivíduos, que atuam coordenadamente. A maioria deles pica apenas para defesa, embora algumas espécies também realizem proteção do seu território. 
-- Considerados de interesse em saúde, a ocorrência de acidentes por insetos peçonhentos pertencentes à ordem Hymenoptera, subordem Apocrita, envolve três famílias: 
-
-Lista: 
-- <b>Apidae (abelhas e mamangavas)</b>: as abelhas estão distribuídas mundialmente, com numerosas subespécies. Em muitas espécies, observa-se a organização social, em que se distinguem as castas de machos, fêmeas e operárias. As principais espécies de abelhas envolvidas em acidentes no Brasil são híbridas das origens europeia e africana, e apresentam um elevado grau de agressividade quando comparadas às demais espécies presentes no País; 
-- <b>Vespidae (vespa amarela, vespão)</b>: também conhecidas como marimbondos ou cabas, as vespas estão amplamente distribuídas pelo mundo. No Brasil, já foram descritas mais de 400 espécies. Apesar de muitas espécies possuírem hábitos solitários, algumas apresentam a característica de defender suas colônias em enxames. São capazes de, após injetar o veneno, picar repetidamente, pois não deixam o ferrão no local da picada; 
-- <b>Formicidae (formigas)</b>: as formigas estão presentes em praticamente todos os ambientes. Muitas espécies possuem mecanismos de defesa diversificados, como a presença de aguilhão abdominal ligado a glândulas de veneno, mandíbulas desenvolvidas, e outras ainda podem se defender por meio da ejeção de uma secreção malcheirosa. No Brasil, embora já tenham sido descritas mais de mil espécies, os acidentes estão relacionados às subfamílias Dorylinae, Ponerinae e Myrmicinae. 
- 
-Texto:
-- Os venenos contêm diversos componentes de baixo peso molecular, sendo as glicoproteínas as mais frequentes. Os vespídeos podem inocular pequenas quantidades de veneno em diversas picadas (2 mg a 17 mg), enquanto as abelhas sofrem autoamputação de parte do corpo quando picam e inoculam uma maior quantia de peçonha em uma picada única (50 mg a 140 mg). 
-
-- <h4>Manifestações Clínicas</h4>
-- As manifestações clínicas decorrentes dos acidentes envolvendo himenópteros podem ser classificadas como tóxicas ou alérgicas, bem como locais ou sistêmicas. As manifestações tóxicas são atribuídas à ação dos componentes dos venenos, e as manifestações alérgicas envolvem mecanismos de hipersensibilidade, nas quais os alérgenos presentes no veneno interagem com anticorpos e/ou células específicas, induzindo uma resposta inflamatória de variada intensidade. 
-
-- <h4>Acidentes causados por abelhas e vespas</h4> 
-- Os efeitos locais e sistêmicos do veneno de abelhas e vespas são semelhantes, com menor intensidade nas vespas; entretanto há pouca reação imunológica e sensibilização cruzada entre esses venenos. 
-
-- <b>Manifestações Tóxicas</b>
-- As reações tóxicas locais caracterizam-se pela presença de dor, eritema e edema no local da picada, com duração limitada a algumas horas, em baixa intensidade. 
-- As manifestações tóxicas sistêmicas não requerem prévia sensibilização e decorrem de múltiplas picadas. Quando causadas por abelhas, em geral, estão relacionadas a incidentes com mais de 100 picadas em indivíduos adultos e algumas dezenas de picadas em crianças, grupo de maior risco. O quadro clínico pode envolver uma sintomatologia histamínica e/ou adrenérgica. A primeira é caracterizada pelo surgimento de prurido, rubor e calor generalizados, podendo envolver pápulas e placas urticariformes pelo corpo; e a segunda caracteriza-se pela ocorrência de taquicardia, sudorese e hipertermia. Outros sinais clínicos relatados são hipotensão, taquicardia, cefaléia, náuseas, vômitos, cólicas abdominais e broncoespasmo. Devido ao amplo efeito citotóxico, um grande número de picadas pode causar dano tecidual, rabdomiólise e hemólise, levando a sérias complicações, incluindo injúria renal aguda, além de necrose hepática, trombocitopenia, lesão miocárdica, cardiopatias, convulsões e arritmias cardíacas. O edema massivo pode causar hipovolemia e choque devido ao deslocamento de fluidos. O óbito geralmente envolve injúria renal aguda e/ou insuficiência respiratória. 
-
-- <b>Manifestações Alérgicas</b> 
--A maioria dos venenos de Hymenoptera não tem toxicidade elevada para humanos, entretanto proporcionam condições ideais para o desenvolvimento de respostas alérgicas mediadas por anticorpos IgE em indivíduos predispostos e, também, por outros mediadores celulares e moleculares. 
-- As reações alérgicas locais se limitam a um processo inflamatório acentuado nas áreas circunvizinhas à picada, com formação de edema e persistência máxima de alguns dias. Ocasionalmente, ocorre a formação de bolha com conteúdo seroso no local. As reações alérgicas com implicação sistêmica são classificadas em quatro graus, conforme intensidade sintomatológica, dos quais os graus III e IV podem cursar com risco de vida (Quadro 1). 
-
-TituloQuadro: Quadro 1 - Classificação da gravidade das reações alérgicas sistêmicas à picada de himenópteros.
-TextoQuadro: 
-- <h4><b>Acidente:</b> Hymenoptera</h4> 
-- <b>Grau:</b> I
-- Sintomatologia: Urticária generalizada, prurido, mal-estar, ansiedade. 
-
--<hr>
-
-- <b>Grau:</b> II
-- Sintomatologia: Um dos sintomas anteriores, mais dois ou mais dos seguintes: angioedema (define grau II isoladamente), broncoespasmo leve, náuseas, vômitos, diarreia, dor abdominal e tontura. 
-
--<hr>
-
-- <b>Grau:</b> III
-- Sintomatologia: Um dos sintomas anteriores, mais dois ou mais dos seguintes: dispneia, sibilos, estridor (qualquer um desses três define grau III), disfagia, disartria, rouquidão, fraqueza, confusão, sensação de morte iminente. 
-
--<hr>
-
-- <b>Grau:</b> IV
-- Sintomatologia: Um dos sintomas anteriores, mais dois ou mais dos seguintes: queda da pressão arterial, colapso, perda de consciência, incontinência (urinária ou fecal), cianose. 
-
-FonteQuadro:
--Ministério da Saúde. Guia de Vigilância de Animais Peçonhentos, 2024. 
-
-Texto:
-- <h4>Acidentes causados por formigas</h4> 
-- As reações alérgicas locais se limitam a um processo inflamatório acentuado nas áreas circunvizinhas à picada, com formação de edema e persistência máxima de alguns dias. Ocasionalmente, ocorre a formação de bolha com conteúdo seroso no local. As reações alérgicas com implicação sistêmica são classificadas em quatro graus, conforme intensidade sintomatológica, dos quais os graus III e IV podem cursar com risco de vida (Quadro 1). 
-
-- <h4>Diagnóstico</h4> 
-- O diagnóstico é eminentemente clínico-epidemiológico, considerando antecedentes de exposições e manifestações clínicas apresentadas, inseto envolvido, quantidade e local das picadas. Não são empregados exames laboratoriais de rotina para confirmação do tipo de veneno circulante, mas, nos acidentes por abelhas, facilita a contagem do número de picadas pela presença de ferrões na pele da vítima. 
-- A gravidade dos pacientes deverá direcionar a realização de exames complementares, como a determinação da intensidade da rabdomiólise, por meio da dosagem dos níveis séricos de enzimas de origem muscular, como creatinoquinase total (CK), lactato desidrogenase (LDH), aldolases e aminotransferases (ALT e AST); e da intensidade da hemólise, por meio da dosagem de hemoglobina, haptoglobina sérica e bilirrubinas, nos pacientes com centenas de picadas. 
-- No latrodectismo, as alterações laboratoriais são inespecíficas. São descritos distúrbios hematológicos (leucocitose, linfopenia), bioquímicos (hiperglicemia, hiperfosfatemia), do sedimento urinário (albuminúria, hematúria, leucocitúria) e eletrocardiográficos (fibrilação atrial, bloqueios, diminuição de amplitude do QRS e da onda T, inversão da onda T, alterações do segmento ST e prolongamento do intervalo QT). 
-
-- <h4>Diagnóstico Diferencial</h4> 
-- Se o agente causal não for identificado, como, por exemplo, nos acidentes por abelhas que deixam o ferrão, não é possível fazer o diagnóstico diferencial de acidente por himenópteros.  
-
-- <h4>Tratamento</h4> 
-- A maior parte das picadas de himenópteros é dolorosa, mas não necessita de nenhum tratamento em particular. A dor e o prurido podem ser manejados com o uso de gelo, analgésicos orais e anti-histamínicos locais. Picadas na região da garganta ou boca requerem maior precaução e atenção médica. O uso de antibióticos é recomendado, nos raros casos, em que há indicativo de infecção secundária. As reações alérgicas sistêmicas devem ser manejadas de acordo com as medidas de suporte preconizadas no tratamento de anafilaxia, independentemente da causa. Aos primeiros sinais de uma reação anafilática moderada ou grave, o paciente deve procurar atendimento médico imediatamente para que se possa administrar adrenalina (epinefrina) injetável, preferencialmente, no músculo da coxa anterolateral médio, devendo ser transportado imediatamente para o setor de emergência. A dose recomendada de adrenalina é de 0,01 mg por quilograma de peso corporal em uma solução 1:1000 (1 mg por mililitro), com uma dose máxima de 0,5 mg em um adulto e 0,3 mg em uma criança. O retardo na administração da adrenalina nas reações mais graves ocasiona risco aumentado de morte. A administração de adrenalina deve ser repetida (em intervalos de 5 a 15 minutos) se o paciente apresenta sintomas persistentes ou refratários ou uma recorrência dos sintomas, mas a maioria dos pacientes requer apenas uma ou duas doses.  Os quadros de intoxicação graves devem ser tratados de acordo com a evolução, sendo fundamental avaliar a intensidade da rabdomiólise e da hemólise, a detecção precoce da injúria renal aguda, além de outras complicações, como necrose hepática, coagulopatia, manifestações cardiovasculares, entre outras, instituindo, com a maior brevidade possível, o manejo adequado dessas complicações. 
-- Ainda não há soroterapia disponível para a neutralização dos venenos inoculados em acidentes com himenópteros peçonhentos. No entanto, um soro antiapílico encontra-se em desenvolvimento pelo Centro de Estudos de Venenos e Animais Peçonhentos (Cevap) da Universidade Estadual Paulista (Unesp) em parceria com o Instituto Vital Brasil (IVB), em fase de testes clínicos. 
- 
-
-[Secao]
-Id: cap-4-2
-Titulo: Antivenenos
-Icone: fas fa-syringe
-
-[Ponto] 
-Id: cap-4-2-1
-Titulo: Acidentes Escorpiônicos
-Icone: /images/icones-custom/icones_escorpiao.svg 
-
-
-TituloQuadro: Antiveneno SAEsc a, SAAr b
-TextoQuadro:
-- <b>Classificação clínica:</b>
-- <b>Leve</b>: Dor e parestesia locais c
-- <b>Número de ampolas:</b> -
-- <b>Classificação clínica:</b>
-- <b>Moderado</b>: Dor local intensa associada a uma ou mais manifestações (náuseas, vômitos, sudorese, sialorreia, agitação, taquipneia e taquicardia)
-- <b>Número de ampolas:</b> 2 a 3
-- <b>Classificação clínica:</b>
-- <b>Grave</b>: Além das manifestações clínicas citadas na forma moderada, há presença de uma ou mais das seguintes manifestações: vômitos profusos e incoercíveis, sudorese profusa, sialorreia intensa, prostração, convulsão, coma, bradicardia, insuficiência cardíaca, edema pulmonar agudo e choque
-- <b>Número de ampolas:</b> 4 a 6
-
-FonteQuadro:
-- a - SAEsc = Soro antiescorpiônico.
-- b - SAAr = Soro antiaracnídico (Loxosceles, Phoneutria, Tityus).
-
-[Ponto] 
-Id: cap-4-2-2
-Titulo: Acidentes Ofídicos
-Icone: /images/icones-custom/icones_serpente.svg 
-
-TituloQuadro: Acidentes Ofídicos
-TextoQuadro:
-- <b>Acidente:</b> Botrópico
-- <b>Antiveneno:</b> SABrb, SABLc, SABCd 
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> quadro local discreto, sangramento discreto em pele ou mucosas; pode haver apenas distúrbio na coagulação
-- <b>Número de ampolas:</b> 2 a 4
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> Edema e equimose evidentes, sangramento sem comprometimento do estado geral; pode haver distúrbio na coagulação
-- <b>Número de ampolas:</b> 4 a 8
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> alterações locais intensas, hemorragia grave, hipotensão/choque, insuficiência renal, anúria; pode haver distúrbio na coagulação
-- <b>Número de ampolas:</b> 12
-
-- <hr>
- 
-- <b>Acidente:</b> Laquético a
-- <b>Antiveneno:</b> SABL 
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> quadro local presente; pode haver sangramentos, sem manifestações vagais
-- <b>Número de ampolas:</b> 10
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> quadro local intenso, hemorragia intensa, com manifestações vagais
-- <b>Número de ampolas:</b> 20
-
-- <hr>
- 
-- <b>Acidente:</b> Crotálico
-- <b>Antiveneno:</b> SACre, SABC 
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> alterações neuroparalíticas discretas, sem mialgia, escurecimento da urina ou oligúria
-- <b>Número de ampolas:</b> 5
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> alterações neuroparalíticas evidentes, mialgia e mioglobinúria (urina escura) discretas
-- <b>Número de ampolas:</b> 10
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> alterações neuroparalíticas evidentes, mialgia e mioglobinúria intensas, oligúria
-- <b>Número de ampolas:</b> 10
-
-- <hr>
- 
-- <b>Acidente:</b> Elapídico
-- <b>Antiveneno:</b> SAElap 
-- <b>Classificação clínica:</b>
-- Considerar todos os casos como potencialmente graves pelo risco de insuficiência respiratória
-- <b>Número de ampolas:</b> 20
-
-FonteQuadro:
-- b - SABr = Soro antibotrópico (pentavalente);
-- c - SABL = Soro antibotrópico (pentavalente) e antilaquético;
-- d - SABC = Soro antibotrópico (pentavalente) e anticrotálico;
-- e - SACr = Soro anticrotálico;
-- f - SAEla = Soro antielapídico (bivalente).
-
-
-[Ponto] 
-Id: cap-4-2-3
-Titulo: Acidentes por Aranhas
-Icone: /images/icones-custom/icones_aranha.svg 
-Texto:
-
-TituloQuadro: Acidentes por Aranhas
-TextoQuadro:
-- <b>Acidente:</b> Fonêutrico
-- <b>Antiveneno:</b> SAAr a
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> dor local, edema, eritema, sudorese, piloereção
-- <b>Número de ampolas:</b> -
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> dor local intensa, sudorese, vômitos ocasionais, agitação psicomotora, hipertensão arterial
-- <b>Número de ampolas:</b> 2 a 4
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> sudorese profusa, sialorreia, vômitos profusos, priapismo, choque, edema pulmonar agudo
-- <b>Número de ampolas:</b> 5 a 10
-
-- <hr>
-
-- <b>Acidente:</b> Loxoscélico
-- <b>Antiveneno:</b> SALox b, SAAr
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> aranha identificada, lesão característica, ausência de comprometimento sistêmico
-- <b>Número de ampolas:</b> -
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> independentemente da identificação do agente, lesão sugestiva ou característica, manifestações sistêmicas inespecíficas (exantema, febre), ausência de hemólise
-- <b>Número de ampolas:</b> 5 c
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> lesão característica, manifestações clínicas e/ ou evidências laboratoriais de hemólise intravascular
-- <b>Número de ampolas:</b> 10 c
-
-
-[Ponto] 
-Id: cap-4-2-4
-Titulo: Acidentes lonômicos
-Icone: /images/icones-custom/icones_lagarta.svg 
-
-TituloQuadro: Acidente Lonomico (por Taturana)
-TextoQuadro:
-- <b>Antiveneno:</b> SALon a 
-- <b>Classificação clínica:</b>
-- <b>Leve:</b> Quadro local apenas, sem sangramentos ou distúrbios na coagulação
-- <b>Número de ampolas:</b> -
-- <b>Classificação clínica:</b>
-- <b>Moderado:</b> quadro local presente ou não; tempo de coagulação alterado; sangramentos ausentes ou presentes apenas em pele ou mucosas
-- <b>Número de ampolas:</b> 5
-- <b>Classificação clínica:</b>
-- <b>Grave:</b> quadro local presente ou não; tempo de coagulação alterado; sangramentos em vísceras (risco de morte)
-- <b>Número de ampolas:</b> 10
-
-FonteQuadro:
-- a - SALon = Soro antilonômico.
-
-[Secao]
-Id: cap-4-3
-Titulo: Glossário
-Icone: fas fa-scroll
- 
-Texto: 
-
-- <b>Acidente Apílico</b> 
-- Acidente causado por abelhas, himenópteros do gênero Apis. 
-
-<hr>
-
-- <b>Acidente Botrópico</b> 
-- Acidente causado por jararacas, serpentes do gênero Bothrops ou Bothrocophias. 
- 
- <hr>
-
-- <b>Acidente Crotálico</b>  
-- Acidente causado por cascavéis, serpentes do gênero Crotalus. 
- 
- <hr>
-
-- <b>Acidente Elapídico</b> 
-- Acidente causado por corais-verdadeiras, serpentes da Família Elapidae. causado por cascavéis, serpentes do gênero Crotalus. 
-
-<hr>
-
-- <b>Acidente Escorpiônico</b> 
-- Acidente causado por escorpião. 
-
-<hr>
-
-- <b>Acidente Fonêutrico</b> 
-- Acidente causado por aranhas-armadeiras, cujo gênero é Phoneutria. 
-
-<hr>
-
-- <b>Acidente Laquético</b> 
-- Acidente causado por aranhas conhecidas como viúvas-negras, do gênero Latrodectus. 
-
-<hr>
-
-- <b>Acidente Lonômico</b> 
-- Acidente causado por lagartas do gênero Lonomia. 
-
-<hr>
-
-- <b>Acidente Loxoscélico</b> 
-- Acidente causado por aranhas-marrom, do gênero Loxosceles. 
-
-<hr>
-
-- <b>Aguilhão</b> 
-- O mesmo que ferrão. 
-
-<hr>
-
-- <b>Animais Peçonhentos</b> 
-- São aqueles que produzem peçonha e possuem um aparato para injetá-la em presas ou predadores. Esse aparato pode ser dentes modificados, aguilhão, ferrão, quelíceras, cerdas urticantes, nematocistos, entre outros. 
-
-<hr>
-
-- <b>Animais Venenosos</b> 
-- Animais que armazenam substâncias que, ao entrarem em contato com as mucosas de suas vítimas, produzem efeitos deletérios. São exemplos de animais venenosos os sapos, salamandras, peixe baiacu, etc. 
-
-<hr>
-
-- <b>Anticorpo</b> 
-- Globulina encontrada em fluidos teciduais e no soro, produzida em resposta ao estímulo de antígenos específicos, sendo capaz de se combinar com estes, neutralizando-os ou destruindo-os. 
-
-<hr>
-
-- <b>Antiveneno</b> 
-- Soro heterólogos utilizado para a neutralização de peçonha de animais peçonhentos. 
-
-<hr>
-
-- <b>Anúria</b> 
-- Diminuição ou supressão da secreção urinária. 
-
-<hr>
-
-- <b>Aranha viúva-negra</b> 
-- Aranha do gênero Latrodectus. 
-
-<hr>
-
-- <b>Aranha-armadeira</b> 
-- Aranha do gênero Phoneutria. Também chamada de aranha-da-bananeira ou aranha-macaca. 
-
-<hr>
-
-- <b>Aranha-marrom</b> 
-- Aranha do gênero Loxosceles. E conhecida também como aranha-violino e aranha-reclusa. 
-
-<hr>
-
-- <b>Cascavel</b> 
-- Serpente do gênero Crotalus. Conhecida também como boicininga. 
-
-<hr>
-
-- <b>Cerdas Urticantes</b> 
-- Estruturas pontiagudas que cobrem o corpo de algumas espécies de lagartas e que contém glândulas secretoras de toxinas. 
-
-<hr>
-
-- <b>Choque Anafilático</b> 
-- Reação alérgica ou de hipersensibilidade grave que envolve dois ou mais sítios/sistemas. Reações que envolvem o trato respiratório nas primeiras duas horas após qualquer vacinação, sendo mais frequentes nos primeiros 30 minutos. 
-
-<hr>
-
-- <b>Coral-Verdadeira</b> 
-- Serpente do gênero Micrurus ou Leptomicrurus. 
-
-<hr>
-
-- <b>Doença do Soro</b> 
-- Reação de hipersensibilidade em que há formação e deposição de complexos imunes. Sua ocorrência está relacionada à administração de soros heterólogos. 
-
-<hr>
-
-- <b>Edema</b> 
-- Acúmulo anormal de líquido no espaço intersticial (espaço localizado entre os vasos e as células dos tecidos); tumefação; inchaço. 
-
-<hr>
-
-- <b>Equimose</b> 
-- Mancha na pele, de coloração variável, produzida por extravasamento de sangue. 
-
-<hr>
-
-- <b>Eritema</b> 
-- Vermelhidão da pele devida à dilatação dos capilares cutâneos e que pode desaparecer temporariamente com a pressão dos dedos; rubor. 
-
-<hr>
-
-- <b>Escorpião Amarelo</b> 
-- Escorpião da espécie Tityus serrulatus, principal causador de acidentes e óbitos por escorpião no Brasil, sobretudo, mas não somente, nas regiões Sudeste, Centro-Oeste e na Bahia. 
-
-<hr>
-
-- <b>Escorpião-Amarelo-do-Nordeste</b> 
-- Escorpião da espécie Tityus stigmurus. Causa acidentes principalmente na região Nordeste. 
-
-<hr>
-
-- <b>Escorpião-Marrom</b> 
-- Escorpião da espécie Tityus bahiensis. 
-
-<hr>
-
-- <b>Escorpião-Preto-da-Amazônia</b> 
-- Escorpião da espécie Tityus obscurus, causador da maior parte dos acidentes na Região Norte, sobretudo no Pará. 
-
-<hr>
-
-- <b>Exantema</b> 
-- É o aparecimento de erupções cutâneas vermelhas em uma região específica ou por todo o corpo. Também chamada de rash cutâneo. 
-
-<hr>
-
-- <b>Ferrão</b> 
-- Aparato pontiagudo utilizado para a injeção da peçonha por alguns animais peçonhentos. Presente em escorpiões, arraias, bagres, abelhas, etc. 
-
-<hr>
-
-- <b>Hemorragia</b> 
-- Perda súbita de sangue, originada pelo rompimento de um ou mais vasos sanguíneos. 
-
-<hr>
-
-- <b>Imunobiológico</b> 
-- São produtos de origem biológica (soros e vacinas) usados na prevenção e tratamento de doenças. 
-
-<hr>
-
-- <b>Jararaca</b> 
-- Serpente do gênero Bothrops ou Botrocophias. São conhecias como jararacuçu, urutu, cruzeira, caiçaca ou comboia. 
-
-<hr>
-
-- <b>Lonomia</b> 
-- Forma larval (lagarta) de mariposas do gênero Lonomia (família Saturniidade). 
-
-<hr>
-
-- <b>Manifestações Locais</b> 
-- Sinais e sintomas que estão localizados na região anatômica acometida pela picada ou mordedura de animal peçonhento. 
-
-<hr>
-
-- <b>Manifestações Sistêmicas</b> 
-- Sinais e sintomas que não estão localizados no local acometido pela picada ou mordedura de animal peçonhento. Envolvem um ou vários sistemas do organismo. Exemplos: febre, convulsão, mialgia, náusea, exantema etc. 
-
-<hr>
-
-- <b>Mialgia</b> 
-- Dor muscular. 
-
-<hr>
-
-- <b>Necrose</b> 
-- Morte do tecido. 
-
-<hr>
-
-- <b>Nematocisto</b> 
-- Organela de defesa de águas-vivas e caravelas, presentes nos tentáculos e no corpo destes animais. 
-
-<hr>
-
-- <b>Parestesia</b> 
-- Alteração da sensibilidade da pele; formigamento; dormência. 
-
-<hr>
-
-- <b>Partenogênese</b> 
-- É o crescimento e desenvolvimento de um embrião sem a sua fertilização por um gameta masculino. 
-
-<hr>
-
-- <b>Peçonha</b> 
-- Coquetel de substâncias, principalmente proteínas e peptídeos, que produzem efeitos deletérios em outros organismos. Necessitam de um aparato para ser injetado na vítima, como dentes, ferrões, aguilhões, etc. 
-
-<hr>
-
-- <b>Priaprismo</b> 
-- Ereção prolongada e dolorosa do pênis, geralmente sem excitação sexual. 
-
-<hr>
-
-- <b>Ptose palpebral</b> 
-- Caimento ou fechamento anormal da pálpebra superior. 
-
-<hr>
-
-- <b>Quelíceras</b> 
-- Primeiro par de apêndices articulados de aracnídeos. Nas aranhas são utilizados para a inoculação da peçonha. 
-
-<hr>
-
-- <b>Reação Anafilática</b> 
-- Manifestação alérgica grave que provoca alterações na pele e/ou no aparelho respiratório e/ou no aparelho circulatório. 
-
-<hr>
-
-- <b>Soro Antiaracnídico (Loxosceles, Phoneutria e Tityus)</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com aranhas dos gêneros Phoneutria e Loxosceles, e escorpiões do gênero Tityus. 
-
-<hr>
-
-- <b>Soro Antibotrópico (pentavalente)</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Bothrops ou Bothrocophias. 
-
-<hr>
-
-- <b>Soro Antibotrópico (pentavalente) e anticrotálico</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Bothrops, Bothrocophias e Crotalus. 
-
-<hr>
-
-- <b>Soro Antibotrópico (pentavalente) e antilaquético</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Bothrops, Bothrocophias e Lachesis. 
-
-<hr>
-
-- <b>Soro Anticrotálico</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes do gênero Crotalus. 
-
-<hr>
-
-- <b>Soro Antielapídico</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com serpentes dos gêneros Micrurus ou Leptomicrurus. 
-
-<hr>
-
-- <b>Soro Antiescorpiônico</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com escorpiões do gênero Tityus. 
-
-<hr>
-
-- <b>Soro Antilonômico</b> 
-- Antiveneno utilizado para neutralizar a peçonha de acidentes com lagartas do gênero Lonomia. 
-
-<hr>
-
-- <b>Soro Heterólogos</b> 
-- Produto constituído por anticorpos específicos de origem animal, obtidos a partir do plasma de doador (principalmente equinos) de espécie diferente daquela do receptor (homem). 
-
-<hr>
-
-- <b>Sudorese</b> 
-- Secreção de suor, transpiração. 
-
-<hr>
-
-- <b>Surucucu</b> 
-- Serpente do gênero Lachesis. Também chamada de pico-de-jaca. 
-
-<hr>
-
-- <b>Toxina</b> 
-- Uma das proteínas ou peptídeos da peçonha e que podem ser letais para certos organismos. 
-
-<hr>
-
-- <b>Veneno</b> 
-- Compostos secundários ou metabólitos de micro-organismos, plantas e animais. Seu efeito deletério acontece após o contato destas substâncias com a mucosa das vítimas. 
-
->>[Capitulo]
->>Id: cap-5
->>Titulo: Rede de Saúde
->>Icone: fas fa-map-marked-alt
->>Hiperlink: https://meususdigital.saude.gov.br/publico/rede-saude
+- <b>Fase 1: Apresentação e Familiarização (1 - 2 horas)<b>: Apresentação do Framework, suas Vantagens e Benefícios, e o Guia de Componentes e Variáveis.
+- <b>Fase 2: Planejamento e Estruturação (3-6 horas)<b>: Definição do escopo, mapeamento da estrutura, e identificação da hierarquia (Capítulos → Seções → Pontos → Detalhes).
+- <b>Fase 3: Criação do Conteúdo Base (4-8 horas)<b>: Redação do conteúdo no formato TXT estruturado e inclusão de metadados (SEO, branding).
+- <b>Fase 4: Teste de Publicação (5 minutos)<b>: Copiar o arquivo `.txt` final e a pasta de imagens para o projeto e executar o comando de build em desenvolvimento (`npm run dev`).
+- <b>Fase 5: Homologação (1-3 horas)<b>: Homologar o mini-site para identificar possíveis erros, ajustar o conteúdo se necessário, e enviar o pacote final para a publicação pelo time de desenvolvimento [32].
 
 [Capitulo]
 Id: cap-5
-Titulo: Rede de Saúde
-Icone: fas fa-map-marked-alt
+Titulo: Conclusão
+Icone: fas fa-check-circle
+
 Texto:
-- Aqui você encontrará os links para conhecer e buscar a rede de estabelecimentos de saúde relacioanda ao apoio as pessoas vitimas de acidentes com animais peçonhentos.
+- O Framework representa uma mudança de paradigma na criação de conteúdo digital, focando em Padronização, Automação, Simplicidade e Escalabilidade.
+- O resultado é mais tempo dedicado à criação de conteúdo de qualidade para a saúde pública brasileira.
 
-[Secao]
-Id: cap-5-1
-Titulo: Consultar Centro de Informação e Assistência Toxicológica no site do Ministério da Saúde ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox
-
-[Secao]
-Id: cap-5-2
-Titulo: Consultar Hospitais de Referência para Atendimento site do Ministério da Saúde ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia
-
-[Secao]
-Id: cap-5-3
-Titulo: Consultar Centro de Informação e Assistência Toxicológica no Meus SUS Digital ↗
-Icone: fas fa-map-marked-alt
-Hiperlink: https://meususdigital.saude.gov.br/publico/estabelecimento-lista
-
->>[Secao]
->>Id: cap-5-4
->>Titulo: Consultar Estabelecimento com soro antiveneno Google Maps ↗ 
->>Icone: fas fa-map-marked-alt
->>Hiperlink: https://www.google.com/maps/search/Estabelecimentos+de+sa%C3%BAde+com+soro+antiofidico/@-15.2001503,-60.093404,5z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D
-
-
+Aspas: "Foco no conteúdo, não na tecnologia."

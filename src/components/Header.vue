@@ -8,7 +8,7 @@
               <img :src="getCurrentLogo()" :alt="`Logo ${site.Nome}`" />
               <span class="br-divider vertical" :aria-label="`Marca do ${site.Nome}`"></span>
             </router-link>
-            <div class="header-sign">Ministério da Saúde</div>
+            <div class="header-sign">Nome da Instituição</div>
           </div>
           <div class="header-actions noview-max-768">
             <!-- <div class="header-links dropdown respo-hidder-a">

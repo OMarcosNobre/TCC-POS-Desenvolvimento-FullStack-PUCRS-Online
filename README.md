@@ -1,3 +1,22 @@
+
+# TCC de Pós-graduação PUCRS (Desenvolvimento Full Stack)
+
+Autor: Marcos Paulo Rodrigues Nobre
+
+---
+
+## Introdução
+
+Antes de apresentar o projeto prático propriamente dito, acredito ser importante explicar resumidamente o contexto.
+
+Estando imerso no curso de Pós-graduação em Desenvolvimento Full Stack da PUCRS e em meu trabalho como líder de produtos digitais UX/UI no DataSUS/MS, me deparei com o desafio de melhorar o processo de criação, desenvolvimento e publicação dos chamados MiniApps ou Mini-Sites — muito utilizados para disseminação de conteúdos educacionais, formativos e informativos no âmbito da saúde pública.
+
+Diante disso, percebi a oportunidade de aplicar os conhecimentos adquiridos na pós-graduação da PUCRS, em conjunto com minha longa experiência como designer de produtos digitais, para criar uma ferramenta que atendesse a esse desafio, bem como às demandas de diversos setores da instituição, no que diz respeito à necessidade de criação, desenvolvimento e publicação digital de conteúdos educacionais fundamentais para a garantia da saúde dos brasileiros.
+
+Dito isso, abaixo disponibilizo toda a documentação necessária ao uso da ferramenta desenvolvida.
+
+---
+
 # Framework para criação de Mini-Sites
 
 ## 📋 Visão Geral
@@ -153,7 +172,7 @@ Organização das imagens na pasta /images   |                                  
 - Oficina para estruturação do conteúdo e levantamento de oportunidades: 2 a 3 dias
 - Sprint de configuração e deploy para hologação: 1/2 semana
 - Homologação final pelo time solicitante: 1 semana
-- Strint para Publicação do mini-site: 1/2 semana 
+- Sprint para Publicação do mini-site: 1/2 semana
 - **Total por projeto: Em média 3 semanas, tendo apenas o custo financeiro de uma sprint da fábrica**
 
 **Economia por projeto: Em média 15 semanas (82% de redução do tempo) fora os custos financeiros**
@@ -614,7 +633,7 @@ Texto: Conteúdo final que será exibido no site.
 
 ## 🧑‍🚀 Oficinas de Cocriação de Conteúdo
 
-Para tornar a extruturação dos conteúdos do documento txt mais agíl e simples foi elabora um estratégia de oficina de cocriação.
+Para tornar a estruturação dos conteúdos do documento txt mais ágil e simples foi elaborada uma estratégia de oficina de cocriação.
 Por meio dela os conteúdistas conseguirão se apropriar da ferramenta em grupo, além disso, essa estratégia permite formar mais pessoas capacitadas a trabalhar com o framework.
 
 ### 🔄 Fluxo de Trabalho Proposto
@@ -676,15 +695,15 @@ Texto:
 1. Copiar do arquivo final em txt para pasta /datatxt
 2. Copiar pasta imagens da pasta /images local para a pasta /images do projeto
 3. Execução do comando de build em desenvolvimento: npm run dev
-4. Observar logs de converção e estatísticas 
+4. Observar logs de conversão e estatísticas 
 5. Acessar localhost: http://localhost:5173/ (Ou porta informada)
 ```
 
 #### Fase 5: Homologação (1-3 horas)
 ```
-1. Homologar minisite para identificar possiveis erros da estruturação do conteúdo
+1. Homologar minisite para identificar possíveis erros na estruturação do conteúdo
 2. Caso necessário, ajustar conteúdo e repetir a fase 4
-3. Criar pacote com a pasta /images (Contendo as imagens) e arquivo txt final
+3. Criar pacote com a pasta /images (contendo as imagens) e arquivo txt final
 4. Enviar para o time de desenvolvimento realizar o processo de publicação
 ```
 
