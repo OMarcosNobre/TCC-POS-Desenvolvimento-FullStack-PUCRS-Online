@@ -72,111 +72,111 @@ Texto:
 [Galeria]
 Imagem: /images/primeiros-socorros/primeiros-socorros-01.png
 Alt: Em caso de acidente, procure atendimento médico imediatamente.
-DescricaoImagem: Em caso de acidente, procure atendimento médico imediatamente.
+DescricaoImagem: Imagem 01 - Em caso de acidente, procure atendimento médico imediatamente.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-02.png
 Alt: Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
-DescricaoImagem: Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
+DescricaoImagem: Imagem 02 - Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-03.png
 Alt: Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).
-DescricaoImagem: Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).
+DescricaoImagem: Imagem 03 - Lave o local da picada, mordida ou contato com água e sabão (exceto em acidentes por águas-vivas ou caravelas).
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-04.png
 Alt: Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.
-DescricaoImagem: Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.
+DescricaoImagem: Imagem 04 - Mantenha a vítima em repouso e com o membro acometido elevado até a chegada ao pronto-socorro.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-05.png
 Alt: Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
-DescricaoImagem: Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
+DescricaoImagem: Imagem 05 - Em acidentes nas extremidades do corpo, como braços, mãos, pernas e pés, retire acessórios como anéis, pulseiras, fitas amarradas e calçados apertados.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-09.png
-Alt: Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.
-DescricaoImagem:Imagem das Cerdas urticantes de uma lagarta DescricaoImagem: A remoção dos tentáculos de águas-vivas e caravelas aderidos à pele deve ser realizada com uso de pinça, lâmina ou cartão de banco.
+Alt: Imagem das Cerdas urticantes de uma lagarta 
+DescricaoImagem: Imagem 09 - Imagem das Cerdas urticantes de uma lagarta 
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-10.png
 Alt: Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.
-DescricaoImagem: Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.
+DescricaoImagem: Imagem 10 - Nos primeiros minutos após o acidente, para a remoção do ferrão de abelhas, fazer raspagem com lâminas, e não usar pinças.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-11.png
 Alt: Aplique vinagre para desativar os tentáculos aderidos à pele.
-DescricaoImagem: Aplique vinagre para desativar os tentáculos aderidos à pele.
+DescricaoImagem: Imagem 11 - Aplique vinagre para desativar os tentáculos aderidos à pele.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-12.png
 Alt: Compressas mornas podem ajudar a aliviar a dor.
-DescricaoImagem: Compressas mornas podem ajudar a aliviar a dor.
+DescricaoImagem: Imagem 12 - Compressas mornas podem ajudar a aliviar a dor.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-13.png
 Alt: compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
-DescricaoImagem: compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
+DescricaoImagem: Imagem 13 - compressas geladas de água do mar (ou pacotes fechados de gelo – cold packs – envoltos em panos, se disponível).
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-15.png
 Alt: Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
-DescricaoImagem: Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
+DescricaoImagem: Imagem 15 - Acondicionar lixo domiciliar em sacos plásticos ou outros recipientes que possam ser mantidos fechados.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-16.png
 Alt: Manter a grama aparada.
-DescricaoImagem: Manter a grama aparada.
+DescricaoImagem: Imagem 16 - Manter a grama aparada.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-17.png
 Alt: Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.
-DescricaoImagem: Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.
+DescricaoImagem: Imagem 17 - Manter jardins e quintais limpos, evitando o acúmulo de entulho, folhas secas e lixo doméstico nas proximidades das residências.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-18.png
 Alt: Sacudir e examinar roupas e sapatos antes de usá-los.
-DescricaoImagem: Sacudir e examinar roupas e sapatos antes de usá-los.
+DescricaoImagem: Imagem 18 - Sacudir e examinar roupas e sapatos antes de usá-los.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-19.png
 Alt: Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.
-DescricaoImagem: Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.
+DescricaoImagem: Imagem 19 - Utilizar calçados e luvas de couro nas tarefas de limpeza em jardins e quintais.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-20.png
 Alt: Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.
-DescricaoImagem: Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.
+DescricaoImagem: Imagem 20 - Nas casas e nos apartamentos utilizar soleiras nas portas e janelas, telas em ralos do chão, pias e tanques.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-21.png
 Alt: Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.
-DescricaoImagem: Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.
+DescricaoImagem: Imagem 21 - Evitar folhagens densas (plantas ornamentais, trepadeiras, arbusto, bananeiras e outras) junto a paredes e muros das casas.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-22.png
 Alt: Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.
-DescricaoImagem: Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.
+DescricaoImagem: Imagem 22 - Vedar frestas e buracos em paredes, assoalhos e vãos entre o forro e a parede. Consertar rodapés despregados.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-23.png
 Alt: Afastar as camas e os berços das paredes.
-DescricaoImagem: Afastar as camas e os berços das paredes.
+DescricaoImagem: Imagem 23 - Afastar as camas e os berços das paredes.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-24.png
 Alt: A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.
-DescricaoImagem: A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.
+DescricaoImagem: Imagem 24 - A raias de água doce são comumente pisadas em rios e lagos do interior do Brasil, e o simples fato de arrastar os pés (sem levantá-los) quando travessando correntes faz o peixe se afastar e evita acidentes.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-25.png
 Alt: Evitar que roupas de cama e mosquiteiros encostem no chão.
-DescricaoImagem: Evitar que roupas de cama e mosquiteiros encostem no chão.
+DescricaoImagem: Imagem 25 - Evitar que roupas de cama e mosquiteiros encostem no chão.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-26.png
 Alt: Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.
-DescricaoImagem: Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.
+DescricaoImagem: Imagem 26 - Alerte outros banhistas quanto à presença de águas-vivas e caravelas, e não mexa em animais encontrados na areia.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-27.png
 Alt: Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.
-DescricaoImagem:  Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.
+DescricaoImagem: Imagem 27 -  Usar botas de cano alto ou perneira de couro, botinas e sapatos durante trilhas em matas e atividades rurais.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-28.png
 Alt: Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.
-DescricaoImagem: Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.
+DescricaoImagem: Imagem 28 - Alertar crianças sobre a presença de lagartas em troncos de árvores, folhas e gravetos.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-29.png
 Alt: Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
-DescricaoImagem: Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
+DescricaoImagem: Imagem 29 - Verificar com guarda-vidas sobre a presença de águas-vivas, caravelas e ouriços do mar nas praias.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-31.png
 Alt: Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
-DescricaoImagem: Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
+DescricaoImagem: Imagem 31 - Ao coletar frutas no pomar, realizar atividades de jardinagem ou, em qualquer outra em ambientes silvestres, observar bem troncos, folhas e gravetos antes de manuseá-los, fazendo sempre o uso de luvas de raspa de couro.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-33.png
 Alt: Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
-DescricaoImagem: Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
+DescricaoImagem: Imagem 33 - Caso estejam em áreas de risco de acidente, contate a autoridade local competente para a remoção.
 
 Alt:
 DescricaoGaleria: 
@@ -193,27 +193,27 @@ Texto:
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-06.png
 Alt: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
-DescricaoImagem: Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
+DescricaoImagem: Imagem 06 - Não amarrar (torniquete) o membro acometido e, muito menos, corte, queime, esprema ou aplique qualquer tipo de substância (pó de café, álcool, terra, folhas, fezes, entre outros) no local da picada, mordedura ou contato.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-07.png
 Alt: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
-DescricaoImagem: Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
+DescricaoImagem: Imagem 07 - Não fazer curativo no local da picada, Fotografe ou informe ao profissional de saúde o máximo possível de características do animal, como: tipo de animal, cor, tamanho etc.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-08.png
 Alt: Não tentar “chupar o veneno”.
-DescricaoImagem: Não tentar “chupar o veneno”.
+DescricaoImagem: Imagem 08 - Não tentar “chupar o veneno”.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-14.png
 Alt: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
-DescricaoImagem: Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
+DescricaoImagem: Imagem 14 - Não utilizar urina, água-doce e gelo diretamente no local do acidente por caravelas ou águas-vivas.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-30.png
 Alt: Não pendurar roupas nas paredes.
-DescricaoImagem: Não pendurar roupas nas paredes.
+DescricaoImagem: Imagem 30 - Não pendurar roupas nas paredes.
 
 Imagem: /images/primeiros-socorros/primeiros-socorros-32.png
 Alt: Não mexer em colmeias e vespeiros.
-DescricaoImagem: Não mexer em colmeias e vespeiros.
+DescricaoImagem: Imagem 32 - Não mexer em colmeias e vespeiros.
 
 Alt:
 DescricaoGaleria: 
